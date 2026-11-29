@@ -58,9 +58,21 @@ Kapitel `daten` „Meine Daten gehören mir“ (7-8), in dieser Reihenfolge:
    `welche-personenbezogen` (multiple-choice), `wie-bekam-die-app` (matching mit Distraktor),
    `ohne-standort` (number: Standort der Karten-App aus, wie viele bleiben? 6; Fehler 7 und 5; Datenspur als `material`), `zusammen-mehr` (single-choice, Bens Training: regelmäßige Orte und Zeiten verraten Gewohnheiten). Die Übungen nutzen
    andere Angaben als das Bild, damit das Bild keine Lösung zeigt.
+3. `daten/app-einstellungen` (`eigene-daten-schuetzen`): „Ich kann sparsam mit meinen Daten umgehen und
+   Einstellungen wählen, die meine Privatsphäre schützen.“ Jonas Quiz-App will Standort, Kontakte, Mikrofon.
+   `definition` App-Berechtigung, Datensparsamkeit; drei Einstellungen (Profil nur für Freunde, Standort für Fotos
+   aus, Spielname); Link Passwort (#492). Übungen: `ablehnen-geht-nicht` (true-false), `was-braucht-quiz`
+   (multiple-choice), `einstellung-wirkung` (matching), `UrteilAufgabe` „Alles erlauben“ (`erlaubt: [1, 2]`).
+4. `daten/schutz-und-sicherheit` (`datenschutz-und-datensicherheit`): „Ich kann Datenschutz (Schutz von Personen)
+   und Datensicherheit (Schutz der Daten vor Verlust und Zugriff) unterscheiden.“ Bens Tablet im See (Sicherheit),
+   Toms Weiterleiten der Telefonliste an die 7c (Schutz: Weitergabe ohne Erlaubnis, kein Leck in der Technik).
+   `definition` Datenschutz, Datensicherheit; Datensicherung ist ein Mittel der Datensicherheit; „Datensicherheit
+   hilft dem Datenschutz“ (Passwort). Merke „Datenschutz schützt Menschen, Datensicherheit schützt Daten“, erster
+   Teil nach LfDI RLP. Übungen: `gleiches-problem` (true-false), `begriffe` (matching mit Datensicherung),
+   `fall-zuordnen` (matching, rechte Seiten mit Grund, weil `matching` keine doppelten rechten Einträge erlaubt),
+   `passwort-beides` (single-choice). Keine Aufgabe, in der das Passwort „nur“ Datensicherheit ist (Fachprüfer).
 
-Geplant, nicht gebaut: Kapitel `daten` weitere Seiten (eigene-daten-schuetzen,
-datenschutz-und-datensicherheit, recht-am-eigenen-bild), Kapitel 3 „Kommunizieren und urteilen im Netz“ (7-8:
+Geplant, nicht gebaut: Kapitel `daten` letzte Seite (recht-am-eigenen-bild), Kapitel 3 „Kommunizieren und urteilen im Netz“ (7-8:
 digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-digitaler-geraete), Kapitel 4
 „Recht, Lizenzen und große Datenmengen“ (9-10: datenschutzrecht, daten-in-datenbanken, big-data, lizenzmodelle).
 
@@ -206,6 +218,7 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
 
 ## Rules learned from mistakes
 
+- `matching` erlaubt keinen rechten Eintrag zweimal: bei zwei Klassen die rechte Seite mit dem Grund schreiben.
 - Text mit „: “, „?“ oder einem Komma in einer Flow-Map (`{ de: …, en: … }`) immer in Anführungszeichen (sechsmal
   brach der Build daran).
 - Die Rückmeldung (`warum`) einer UrteilAufgabe nennt nie die Einordnung („spricht dafür“), sondern stellt eine
