@@ -108,7 +108,10 @@ blocks:
           - left: { de: "Steht ein Name dabei, wer das geschrieben hat?", en: "Does it say who wrote it?" }
             right: { de: Quelle, en: source }
           - left:
-              { de: Schreibt die Schule auf ihrer Webseite dasselbe?, en: Does the school say the same on its website? }
+              {
+                de: "Schreibt die Schule auf ihrer Webseite dasselbe?",
+                en: "Does the school say the same on its website?",
+              }
             right: { de: Fakten, en: facts }
           - left: { de: Zeigt das Foto wirklich diese Schule?, en: Does the photo really show this school? }
             right: { de: Bilder, en: pictures }
@@ -140,8 +143,8 @@ blocks:
           - text: { de: die Webseite der Stadt, en: the town's website }
             correct: true
             info:
-              de: Die Stadt ist für die Schulen zuständig. Was dort steht, hat eine bekannte Quelle.
-              en: The town is in charge of the schools. What it says has a known source.
+              de: Eine Schließung würde die Stadt bekanntgeben. Was dort steht, hat eine bekannte Quelle.
+              en: The town would announce a closure. What it says has a known source.
           - text: { de: "ein Treffer mit dem Hinweis „Anzeige“", en: "a result marked “Ad”" }
             correct: false
             info:
@@ -154,8 +157,8 @@ blocks:
               de: Ohne Quelle und ohne Datum kannst du es nicht prüfen. Es hilft dir nicht weiter.
               en: With no source and no date, you cannot check it. It does not help you.
         explanation:
-          de: Gute Treffer haben eine bekannte, zuständige Quelle und ein Datum. Anzeigen sind Werbung, keine Belege.
-          en: Good results have a known source in charge of the matter and a date. Ads are advertising, not evidence.
+          de: Gute Treffer haben eine bekannte, passende Quelle und ein Datum. Anzeigen sind Werbung, keine Belege.
+          en: Good results have a known, fitting source and a date. Ads are advertising, not evidence.
       - type: vue-component
         component: UrteilAufgabe
         props:

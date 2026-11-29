@@ -86,7 +86,10 @@ blocks:
                 de: "Geht nur an die Adressen, die du eintippst. Gut für lange Texte und Anhänge.",
                 en: "Goes only to the addresses you type in. Good for long texts and attachments.",
               }
-            - { de: "Eine falsche Adresse, und Fremde lesen mit.", en: "One wrong address, and strangers read along." }
+            - {
+                de: "Eine falsche Adresse, und Fremde lesen mit. Jede Mail lässt sich weiterleiten.",
+                en: "One wrong address, and strangers read along. Any email can be forwarded.",
+              }
           - - { de: Messenger-Gruppe, en: messenger group }
             - {
                 de: Schnell. Alle Mitglieder lesen sofort mit und können antworten.,

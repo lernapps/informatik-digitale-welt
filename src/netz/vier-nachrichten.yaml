@@ -85,8 +85,8 @@ blocks:
         rows:
           - - { de: Phishing, en: phishing }
             - {
-                de: "allgemeine Anrede, Zeitdruck oder Drohung, Link zum Eingeben von Daten",
-                en: "general greeting, time pressure or threat, link for entering data",
+                de: "oft allgemeine Anrede, Zeitdruck oder Drohung, Link zum Eingeben von Daten",
+                en: "often a general greeting, time pressure or threat, link for entering data",
               }
             - {
                 de: "nicht klicken, nichts eingeben; im echten Konto selbst nachsehen",
@@ -128,8 +128,8 @@ blocks:
           de: Drittanbietersperre
           en: third-party billing block
         explanation:
-          de: Eine Sperre beim Mobilfunkanbieter. Fremde Firmen können dann nichts mehr über die Handyrechnung abrechnen. Käufe im App-Store stoppt sie nicht.
-          en: A block set up with the mobile phone provider. Other companies can then no longer charge anything to the phone bill. It does not stop purchases in the app store.
+          de: Eine Sperre beim Mobilfunkanbieter. Fremde Firmen können dann nichts mehr über die Handyrechnung abrechnen. Was du im App-Store mit Karte oder Guthaben bezahlst, stoppt sie nicht.
+          en: A block set up with the mobile phone provider. Other companies can then no longer charge anything to the phone bill. It does not stop what you pay for in the app store.
       - type: note
         title:
           de: Hilfe holen
@@ -137,8 +137,8 @@ blocks:
         blocks:
           - type: text
             text:
-              de: "Du musst so etwas nicht allein lösen. Sprich mit deinen Eltern, einer Lehrerin oder einem Lehrer. Die Nummer gegen Kummer erreichst du kostenlos und anonym unter 116 111. Ein zusätzlicher Code beim Anmelden (Zwei-Faktor-Anmeldung) schützt dein Konto, auch wenn jemand dein Passwort hat."
-              en: "You don't have to sort this out alone. Talk to your parents or a teacher. In Germany, the “Nummer gegen Kummer” helpline is free and anonymous on 116 111. An extra code when you sign in (two-factor sign-in) protects your account, even if someone has your password."
+              de: "Sucht ein Erwachsener über ein falsches Profil Kontakt zu Kindern, nennt man das Cybergrooming. Du musst so etwas nicht allein lösen. Sprich mit deinen Eltern, einer Lehrerin oder einem Lehrer. Die Nummer gegen Kummer erreichst du kostenlos und anonym unter 116 111. Ein zusätzlicher Code beim Anmelden (Zwei-Faktor-Anmeldung) schützt dein Konto viel besser, auch wenn jemand dein Passwort hat. Gib diesen Code nie weiter."
+              en: "When an adult uses a fake profile to make contact with children, it is called cybergrooming. You don't have to sort this out alone. Talk to your parents or a teacher. In Germany, the “Nummer gegen Kummer” helpline is free and anonymous on 116 111. An extra code when you sign in (two-factor sign-in) protects your account much better, even if someone has your password. Never pass this code on."
   - type: section
     id: uebung
     title:
@@ -235,8 +235,8 @@ blocks:
           - text: { de: Sie stoppt alle Käufe im App-Store., en: It stops all purchases in the app store. }
             correct: false
             info:
-              de: Käufe im App-Store laufen über einen anderen Weg. Die Sperre hält sie nicht auf.
-              en: App store purchases go another way. The block does not stop them.
+              de: Nicht unbedingt. Bezahlst du im App-Store mit Karte oder Guthaben, hält die Sperre das nicht auf.
+              en: Not necessarily. If you pay in the app store by card or with credit, the block does not stop it.
           - text:
               { de: "Sie kündigt Abos, die schon laufen.", en: "It cancels subscriptions that are already running." }
             correct: false
@@ -274,12 +274,12 @@ blocks:
                 de: Warum sollte jemand mit guten Absichten ein Geheimnis verlangen?
                 en: Why would someone with good intentions ask for a secret?
             - text:
-                de: Kim war bisher freundlich.
-                en: Kim has been friendly so far.
+                de: Lea schickt nur ein Foto und trifft Kim nicht.
+                en: Lea only sends a photo and does not meet Kim.
               zaehlt: dafuer
               warum:
-                de: Spricht Freundlichkeit ein wenig für Kim, auch wenn sie nichts beweist?
-                en: Does friendliness speak a little for Kim, even if it proves nothing?
+                de: Ist es ein kleiner Vorteil, dass es kein Treffen gibt, auch wenn das Foto dann bei Kim bleibt?
+                en: Is it a small advantage that there is no meeting, even if the photo then stays with Kim?
             - text:
                 de: Kim hat ein buntes Profilbild.
                 en: Kim has a colourful profile picture.

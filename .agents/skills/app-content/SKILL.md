@@ -97,11 +97,13 @@ Kapitel `netz` „Kommunizieren und urteilen im Netz“ (7-8), in dieser Reihenf
    Identitäten und Cybermobbing erkennen und weiß, wie ich mich verhalte.“ Vier Nachrichten an Lea (E-Mail von
    „Kundenservice“, Domain `spielkonto-hilfe.example`, keine E-Mail-Adresse, weil der Build sie als Link liest; SMS
    mit Gewinn; „Kim, 13“; Mobbing gegen Ben ohne ausformulierte Beleidigungen). Tabelle Gefahr/erkennen/tun nach
-   Verbraucherzentrale und klicksafe, `definition` Phishing, Drittanbietersperre (stoppt keine App-Store-Käufe, kein
-   laufendes Abo), Kasten Hilfe (Nummer gegen Kummer 116 111, Zwei-Faktor-Anmeldung). Nur Schutz, kein echt
+   Verbraucherzentrale und klicksafe, `definition` Phishing, Drittanbietersperre (stoppt nicht, was du im App-Store mit
+   Karte oder Guthaben bezahlst, und kein laufendes Abo), Kasten Hilfe (Begriff Cybergrooming, Nummer gegen Kummer
+   116 111, Zwei-Faktor-Anmeldung „schützt viel besser“, Code nie weitergeben). Nur Schutz, kein echt
    wirkendes Formular. Übungen: `was-ist-seltsam` (single-choice), `nachricht-gefahr` (matching mit neuen
    Nachrichten, Distraktor Schadsoftware), `was-hilft-ben` (multiple-choice), `was-sperrt-die-sperre`
-   (single-choice), `UrteilAufgabe` Lea schickt Kim ein Foto (`erlaubt: [1, 2]`).
+   (single-choice), `UrteilAufgabe` Lea schickt Kim ein Foto (`erlaubt: [1, 2]`; der Grund dafür ist „kein Treffen“, nicht
+   „Kim war freundlich“, denn „sehr nett“ ist laut Tabelle ein Warnzeichen).
 4. `netz/kettenmeldung` (`informationen-bewerten`): „Ich kann im Internet gezielt suchen und die Glaubwürdigkeit von
    Quellen und Suchergebnissen prüfen.“ Toms Eilmeldung „alle Schulen zu“ mit altem Foto aus einer anderen Stadt.
    Kasten „Prüfliste zum Mitnehmen (nach klicksafe)“, eigene Fassung: Quelle, Fakten, Bilder (auch KI), Aktualität;
@@ -239,8 +241,8 @@ daten-in-datenbanken, big-data, lizenzmodelle).
   neuen Kapitel den Stand neu lesen und dort ändern.
 - Kunsturhebergesetz (KUG), https://www.gesetze-im-internet.de/kunsturhg/, gelesen 2026-11-29: § 22 (Einwilligung),
   § 23 (Ausnahmen, Abs. 2 berechtigtes Interesse). Stand: zuletzt geändert durch Art. 3 § 31 G v. 16.2.2001 I 266.
-- LfDI Rheinland-Pfalz, https://www.datenschutz.rlp.de/buergerinnen-/-buerger/datenschutz, gelesen 2026-11-29:
-  „Datenschutz schützt Menschen, nicht Daten.“ Eine Behördenquelle, die Datenschutz und Datensicherheit ausdrücklich
+- LfDI Rheinland-Pfalz, Startseite https://www.datenschutz.rlp.de/ (Abschnitt Datenschutz), gelesen 2026-11-29:
+  „Datenschutz schützt Menschen, nicht Daten.“ Der Satz steht nicht auf der Unterseite „Datenschutz“ (Fachprüfung). Eine Behördenquelle, die Datenschutz und Datensicherheit ausdrücklich
   gegenüberstellt, fand sich nicht; die Unterscheidung folgt der Karte und dem Fachprüfer.
 - Creative Commons, gelesen 2026-11-26: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.de), CC0
   (https://creativecommons.org/publicdomain/zero/1.0/deed.de), die sechs Lizenzen

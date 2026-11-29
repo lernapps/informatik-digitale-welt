@@ -61,8 +61,8 @@ blocks:
           de: Datenschutz
           en: data protection
         explanation:
-          de: Schützt Menschen davor, dass andere ihre Daten ohne Erlaubnis sammeln, benutzen oder weitergeben.
-          en: Protects people from others collecting, using or passing on their data without permission.
+          de: Schützt Menschen davor, dass andere ihre Daten unerlaubt sammeln, benutzen oder weitergeben.
+          en: Protects people from others collecting, using or passing on their data when they are not allowed to.
       - type: definition
         term:
           de: Datensicherheit
