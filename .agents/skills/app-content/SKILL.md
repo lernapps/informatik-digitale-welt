@@ -6,8 +6,8 @@ description: Use for any content work in this app - researching, writing, extend
 # Content guide of this app
 
 Explainer „Leben in der digitalen Welt: Fälle und Urteile“ (lernapps/apps#505, Epic Informatik #509), Strang
-`informatik/gesellschaft`, Format 2, Sprachen `[de, en]`. Welle 1 ist Kapitel `ich` (Klasse 5-6). Kapitel 2 und 3
-(7-8) und Kapitel 4 (9-10) kommen später als Inkremente.
+`informatik/gesellschaft`, Format 2, Sprachen `[de, en]`. Welle 1 ist Kapitel `ich` (Klasse 5-6). Welle 2 sind
+Kapitel `daten` und `netz` (Klasse 7-8, Inkrement 7-8). Kapitel 4 (9-10) kommt später als Inkrement.
 
 ## Curriculum
 
@@ -45,7 +45,14 @@ Kapitel `ich` „Ich in der digitalen Welt“ (5-6), in dieser Reihenfolge:
    `UrteilAufgabe` Fall 3a (ganzen Text abgeben, `erlaubt: [1, 2]`) und Fall 3b (erklären lassen und prüfen,
    `erlaubt: [3, 4, 5]`). Abschnitt `rueckblick`: Tabelle der Fälle 1, 2, 3a, 3b mit dem, was am meisten wiegt (ohne Stufen, sonst verrät sie die Lösung vor „Prüfen“). Das Kapitel endet ohne Verweis auf ein noch nicht gebautes Kapitel.
 
-Geplant, nicht gebaut: Kapitel 2 „Meine Daten gehören mir“ (7-8: personenbezogene-daten, eigene-daten-schuetzen,
+Kapitel `daten` „Meine Daten gehören mir“ (7-8), in dieser Reihenfolge:
+
+1. `daten/das-brauchst-du`: Sammel-Wiederholung,
+   `recap: [informatik/information-und-daten, informatik/datensicherung, informatik/sicheres-passwort]`, mit Links
+   zu `lernapps.net/informatik-daten-codieren/information/daten/`, `…/informatik-dateien/schuetzen/datensicherung/`
+   und `…/schuetzen/passwort/` (en: `/en/` nach dem App-Namen). Übung: `zahl-ohne-deutung`.
+
+Geplant, nicht gebaut: Kapitel `daten` weitere Seiten (personenbezogene-daten, eigene-daten-schuetzen,
 datenschutz-und-datensicherheit, recht-am-eigenen-bild), Kapitel 3 „Kommunizieren und urteilen im Netz“ (7-8:
 digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-digitaler-geraete), Kapitel 4
 „Recht, Lizenzen und große Datenmengen“ (9-10: datenschutzrecht, daten-in-datenbanken, big-data, lizenzmodelle).
@@ -77,6 +84,18 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
     hat kein Smartphone.
   - Fall 3 (Seite 5): Jona soll einen Text über Igel im Winter schreiben und nutzt eine Chat-KI.
   - Pronomen: Für Jona, Ali und andere Kinder ohne festgelegtes Pronomen steht der Name, nicht „er“ oder „sie“.
+
+### Geschichte der 7b (Kapitel `daten` und `netz`)
+
+| Was | Festlegung |
+|---|---|
+| Klasse | 7b, alle 12: Jona, Selin, Mia, Tom, Ben, Ali, Lea; Klassenlehrerin Frau Berg, unterrichtet auch Informatik |
+| Form | Klassenchat der 7b als `text`-Block, eine Nachricht je Absatz (`**Selin:** …`), Leerzeile dazwischen; keine Szenenbilder |
+| Vorstellung | `daten/das-brauchst-du` stellt Klasse, Alter, Frau Berg und den Klassenchat vor |
+| Kapitel `daten` | Selins Tag mit Apps (Datenspur) → Jonas neue Quiz-App → Ben verliert Fotos, eine Klassenliste wird weitergeleitet → Toms Foto von Lea beim Schulfest |
+| Kapitel `netz` | Alis Geburtstagseinladung → vier Nachrichten an Lea → Kettenmeldung im Klassenchat → Mias Handy mit gesprungenem Bildschirm |
+| Geräte | Smartphones der Kinder, Bens Tablet; keine Marken |
+| Adressen, Absender | erfunden, Domain `.example`; nichts sieht aus wie eine echte Marke |
 
 ## Terminology
 

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Meine Daten gehören mir
+  en: My data belongs to me
+summary:
+  de: Fälle der Klasse 7b zu den eigenen Daten. Was Apps über dich erfahren, wie du sparsam einstellst, was Datenschutz und Datensicherheit sind und wann du ein Foto von anderen zeigen darfst.
+  en: Cases of class 7b about your own data. What apps find out about you, how to choose sparing settings, what data protection and data security are, and when you may share a photo of other people.
+pages: [das-brauchst-du]
