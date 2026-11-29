@@ -77,8 +77,7 @@ Ein Profil entsteht oft erst durch das Verknüpfen von Tabellen. Darum gelten Zw
 
 - Aufgabe `urteil-aufgabe` (unten)
 
-Erklär dein Urteil jemandem neben dir. Stufe 3 passt nur, wenn Lesetipps freiwillig sind und alte Ausleihen
-trotzdem gelöscht werden.
+Erklär dein Urteil jemandem neben dir.
 
 Die Bibliothek hat nur wenige Ausleihen. Was passiert bei viel größeren Datenmengen?
 

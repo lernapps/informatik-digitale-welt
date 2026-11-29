@@ -72,7 +72,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “Programs for the school newspaper”
 - “The parents' association wants data”
 - “What the loan database gives away”
-- “150,000 trips by city bike”
+- “Trips by city bike”
 
 ## The tasks of this self-assessment
 

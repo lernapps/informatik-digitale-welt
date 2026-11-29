@@ -72,7 +72,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “Programs for the school newspaper” · not asked
 - “The parents' association wants data” · not asked
 - “What the loan database gives away” · not asked
-- “150,000 trips by city bike” · not asked
+- “Trips by city bike” · not asked
 
 ## The tasks of this self-assessment
 

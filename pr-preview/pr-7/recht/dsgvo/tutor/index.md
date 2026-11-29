@@ -95,7 +95,7 @@ der Datenschutzaufsicht (Art. 77). Diese Seite ist keine Rechtsberatung.
 
 - Aufgabe `urteil-aufgabe` (unten)
 
-Erklär dein Urteil jemandem neben dir. Der Förderverein bittet die Eltern am Ende selbst um Spenden.
+Erklär dein Urteil jemandem neben dir.
 
 Als Nächstes geht es um die Datenbank der Schulbibliothek: Was verrät sie über die Leserinnen und Leser?
 

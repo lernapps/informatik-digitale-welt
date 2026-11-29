@@ -72,7 +72,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Programme für die Schülerzeitung“ · nicht abgefragt
 - „Der Förderverein will Daten“ · nicht abgefragt
 - „Was die Ausleihdatenbank verrät“ · nicht abgefragt
-- „150 000 Fahrten mit dem Stadtrad“ · nicht abgefragt
+- „Fahrten mit dem Stadtrad“ · nicht abgefragt
 
 ## Die Aufgaben dieser Selbsteinschätzung
 

@@ -93,8 +93,7 @@ data protection authority (Article 77). This page is not legal advice.
 
 - Exercise `urteil-aufgabe` (below)
 
-Explain your judgement to someone next to you. In the end, the parents' association asks the parents for
-donations itself.
+Explain your judgement to someone next to you.
 
 Next it is about the school library's database: what does it give away about its readers?
 

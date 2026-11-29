@@ -76,8 +76,7 @@ A profile often only appears when tables are linked. That is why purpose limitat
 
 - Exercise `urteil-aufgabe` (below)
 
-Explain your judgement to someone next to you. Step 3 only fits if reading tips are voluntary and old loans
-are still deleted.
+Explain your judgement to someone next to you.
 
 The library has only a few loans. What happens with much larger amounts of data?
 

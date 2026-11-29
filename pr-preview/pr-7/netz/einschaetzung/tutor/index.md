@@ -72,7 +72,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Programme für die Schülerzeitung“
 - „Der Förderverein will Daten“
 - „Was die Ausleihdatenbank verrät“
-- „150 000 Fahrten mit dem Stadtrad“
+- „Fahrten mit dem Stadtrad“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 

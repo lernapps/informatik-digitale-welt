@@ -202,8 +202,8 @@
     {
       "path": "recht/stadtrad/",
       "title": {
-        "de": "150 000 Fahrten mit dem Stadtrad",
-        "en": "150,000 trips by city bike"
+        "de": "Fahrten mit dem Stadtrad",
+        "en": "Trips by city bike"
       },
       "competencies": [
         "big-data"
