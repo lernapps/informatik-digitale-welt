@@ -7,7 +7,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 Explainer „Leben in der digitalen Welt: Fälle und Urteile“ (lernapps/apps#505, Epic Informatik #509), Strang
 `informatik/gesellschaft`, Format 2, Sprachen `[de, en]`. Welle 1 ist Kapitel `ich` (Klasse 5-6). Welle 2 sind
-Kapitel `daten` und `netz` (Klasse 7-8, Inkrement 7-8). Kapitel 4 (9-10) kommt später als Inkrement.
+Kapitel `daten` und `netz` (Klasse 7-8, Inkrement 7-8). Welle 3 ist Kapitel `recht` (Klasse 9-10, Inkrement 9-10).
 
 ## Curriculum
 
@@ -118,8 +118,14 @@ Kapitel `netz` „Kommunizieren und urteilen im Netz“ (7-8), in dieser Reihenf
    `altes-handy` (multiple-choice), `recyclingpapier` (single-choice), `UrteilAufgabe` neues Handy statt Reparatur
    (`erlaubt: [2, 3, 4]`: Sicherheit gegen Umwelt). `rueckblick`: Tabelle der vier Fälle ohne Stufen.
 
-Geplant, nicht gebaut: Kapitel 4 „Recht, Lizenzen und große Datenmengen“ (9-10: datenschutzrecht,
-daten-in-datenbanken, big-data, lizenzmodelle).
+Kapitel `recht` „Recht, Lizenzen und große Datenmengen“ (9-10), in dieser Reihenfolge:
+
+1. `recht/das-brauchst-du`: Sammel-Wiederholung, `recap: [informatik/datenbanken-im-alltag, informatik/sql-abfrage]`,
+   Links zu `lernapps.net/informatik-datenbanken/ordnen/datenbanken/` und `…/anlegen/abfragen/` (en: `/en/`), dazu
+   interne Links auf Kapitel `ich` und `daten`. Bild `klasse-9b.svg` (stellt die 9b vor). Übung: `was-macht-where`.
+
+Geplant: `schuelerzeitung` (lizenzmodelle), `dsgvo` (datenschutzrecht), `ausleihdaten` (daten-in-datenbanken),
+`stadtrad` (big-data).
 
 ## Content structure
 
@@ -160,6 +166,16 @@ daten-in-datenbanken, big-data, lizenzmodelle).
 | Kapitel `netz` | Alis Geburtstagseinladung → vier Nachrichten an Lea → Kettenmeldung im Klassenchat → Mias Handy mit gesprungenem Bildschirm |
 | Geräte | Smartphones der Kinder, Bens Tablet; keine Marken |
 | Adressen, Absender | erfunden, Domain `.example`; nichts sieht aus wie eine echte Marke |
+
+### Geschichte der 9b (Kapitel `recht`)
+
+| Was | Festlegung |
+|---|---|
+| Klasse | 9b, alle 14: Jona, Selin, Mia, Tom, Ben, Ali, Lea; Frau Berg Klassenlehrerin, Informatik, betreut die Schulbibliothek |
+| Bild | `klasse-9b.svg` aus `lernapps/informatik-datenbanken` (unverändert, Herkunft im Dateikopf), nur auf `recht/das-brauchst-du` |
+| Form | Klassenchat der 9b als `text`-Block, Leerzeile zwischen den Zeilen |
+| Fälle | Schülerzeitung (Lizenzen) → Förderverein will Daten (DSGVO) → Ausleihdatenbank der Schulbibliothek (Daten aus #498, gleiche Leser-ids) → Leihräder „Stadtrad“ (Big Data) |
+| Daten | `bibliothek`, `bibliothek-verdeckt` aus #498 (CC0); `leihrad`, `leihrad-verdeckt` erfunden, `scripts/datensaetze.mjs`, festes Seed, CC0 |
 
 ## Terminology
 
