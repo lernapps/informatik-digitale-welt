@@ -1,0 +1,359 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: 150 000 Fahrten mit dem Stadtrad
+  en: 150,000 trips by city bike
+description:
+  de: "Big Data: mit SQL in 150 000 erfundenen Leihrad-Fahrten eine Chance finden und sehen, wie wenige Merkmale eine Person verraten, und wie man solche Daten schützt."
+  en: "Big data: using SQL on 150,000 made-up bike-share trips to find an opportunity, to see how few features give a person away, and how to protect such data."
+competencies: [big-data]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: So viele Zeilen liest niemand
+      en: Nobody reads that many rows
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf der Seite davor hast du gesehen, was eine Ausleihdatenbank über Leser verrät. Nach dieser Seite kannst
+            du Chancen und Gefahren beurteilen, wenn sehr große Datenmengen gesammelt und ausgewertet werden.
+
+            **Frau Berg:** Ich habe erfundene Daten mitgebracht, aufgebaut wie die eines echten Leihrad-Systems.
+
+            **Ben:** Wie viele Fahrten sind das?
+
+            **Frau Berg:** Findet es heraus.
+
+            Die Datenbank *leihrad* hat zwei Tabellen. In **station** steht jede Station mit *station_id*, *name* und
+            *viertel*. In **fahrt** ist jede Zeile eine Fahrt: *nutzer_id* (die Kennnummer der Person), *start_id*,
+            *ziel_id*, *wochentag*, *stunde* (die Stunde, in der die Fahrt beginnt) und *dauer_min*.
+          en: |
+            On the page before, you saw what a library loan database gives away about readers. After this page you can
+            judge opportunities and dangers when very large amounts of data are collected and analysed.
+
+            **Ms Berg:** I've brought made-up data, built like that of a real bike-share system.
+
+            **Ben:** How many trips are there?
+
+            **Ms Berg:** Find out.
+
+            The database *leihrad* has two tables. In **station** each station has *station_id*, *name* and *viertel*
+            (district). In **fahrt** (trip) each row is one trip: *nutzer_id* (the person's ID number), *start_id*,
+            *ziel_id* (destination), *wochentag* (weekday), *stunde* (the hour the trip starts) and *dauer_min*
+            (minutes).
+      - type: vue-component
+        component: SqlUebung
+        props:
+          database: leihrad
+          hidden: leihrad-verdeckt
+          tasks:
+            - task:
+                de: Wie viele Fahrten stehen in der Tabelle fahrt? Gib ihre Anzahl aus.
+                en: How many trips are in the table fahrt? Give their number.
+              solution: SELECT COUNT(*) FROM fahrt;
+              mistakes:
+                - sql: SELECT COUNT(*) FROM station;
+                  message:
+                    de: Du zählst die Stationen. Die Fahrten stehen in der Tabelle fahrt.
+                    en: You are counting the stations. The trips are in the table fahrt.
+              tables: [fahrt]
+        examples:
+          accepted:
+            - { seed: 1, answer: "SELECT COUNT(*) FROM fahrt" }
+            - { seed: 1, answer: "SELECT COUNT(fahrt_id) FROM fahrt;" }
+          rejected:
+            - { seed: 1, answer: "SELECT COUNT(*) FROM station;" }
+            - { seed: 1, answer: "SELECT COUNT(*) FROM fahrt WHERE stunde = 7;" }
+  - type: section
+    id: idee
+    title:
+      de: Was Big Data ist
+      en: What big data is
+    blocks:
+      - type: definition
+        term:
+          de: Big Data
+          en: big data
+        explanation:
+          de: "Datenmengen, die so groß (Volume), so schnell neu (Velocity) und so verschieden (Variety) sind, dass nur Computer sie auswerten können."
+          en: "Amounts of data so large (volume), arriving so fast (velocity) and so varied (variety) that only computers can analyse them."
+      - type: definition
+        term:
+          de: pseudonym
+          en: pseudonymised
+        explanation:
+          de: Statt des Namens steht eine Kennnummer. Wer Zusatzwissen hat, findet die Person trotzdem. Darum bleiben es Personendaten.
+          en: An ID number stands in place of the name. Anyone with extra knowledge can still find the person. So it is still personal data.
+      - type: text
+        text:
+          de: |
+            150 000 Zeilen sind nur ein Modell: Echte Systeme sammeln Millionen Fahrten, laufend und mit anderen Daten
+            verknüpft. Die Kennnummer verbindet alle Fahrten einer Person. Die Daten sind **pseudonym**, nicht anonym.
+          en: |
+            150,000 rows are only a model: real systems collect millions of trips, constantly and linked with other
+            data. The ID number links all trips of one person. The data is **pseudonymised**, not anonymous.
+  - type: section
+    id: chance
+    title:
+      de: "Eine Chance: Wo werden Räder gebraucht?"
+      en: "An opportunity: where are bikes needed?"
+    blocks:
+      - type: text
+        text:
+          de: Die Stadt will wissen, wo morgens Räder fehlen.
+          en: The town wants to know where bikes are missing in the morning.
+      - type: vue-component
+        component: SqlUebung
+        props:
+          database: leihrad
+          hidden: leihrad-verdeckt
+          tasks:
+            - task:
+                de: Wie viele Fahrten starten am Bahnhof (start_id 1) in der Stunde ab 7 Uhr (stunde 7)? Gib die Anzahl aus.
+                en: How many trips start at the station Bahnhof (start_id 1) in the hour from 7 am (stunde 7)? Give the number.
+              solution: SELECT COUNT(*) FROM fahrt WHERE start_id = 1 AND stunde = 7;
+              mistakes:
+                - sql: SELECT COUNT(*) FROM fahrt WHERE start_id = 1;
+                  message:
+                    de: Du zählst alle Fahrten ab dem Bahnhof, zu jeder Uhrzeit. Nimm noch die Bedingung für die Stunde dazu.
+                    en: You are counting all trips from the station at any time. Add the condition for the hour.
+                - sql: SELECT COUNT(*) FROM fahrt WHERE ziel_id = 1 AND stunde = 7;
+                  message:
+                    de: Du zählst Fahrten, die am Bahnhof ankommen. Gefragt ist, wo sie starten.
+                    en: You are counting trips that arrive at the station. The question is where they start.
+                - sql: SELECT COUNT(*) FROM fahrt WHERE start_id = 1 OR stunde = 7;
+                  message:
+                    de: Mit OR zählst du Fahrten, die eine der beiden Bedingungen erfüllen. Beide sollen gelten.
+                    en: With OR you count trips that meet either condition. Both should hold.
+              tables: [fahrt]
+        examples:
+          accepted:
+            - { seed: 1, answer: "SELECT COUNT(*) FROM fahrt WHERE stunde = 7 AND start_id = 1" }
+            - { seed: 1, answer: "SELECT COUNT(fahrt_id) FROM fahrt WHERE start_id = 1 AND stunde = 7;" }
+          rejected:
+            - { seed: 1, answer: "SELECT COUNT(*) FROM fahrt WHERE start_id = 1;" }
+            - { seed: 1, answer: "SELECT COUNT(*) FROM fahrt WHERE start_id = 1 OR stunde = 7;" }
+  - type: section
+    id: gefahr
+    title:
+      de: "Eine Gefahr: Drei Merkmale reichen"
+      en: "A danger: three features are enough"
+    blocks:
+      - type: text
+        text:
+          de: |
+            Jemand weiß, dass eine Schülerin am Lindenweg (Station 12) wohnt und aufs Gymnasium Nord (Station 5) geht.
+            Mehr braucht es nicht: Ort, Ziel und Uhrzeit führen zu einer Kennnummer.
+          en: |
+            Someone knows that a student lives at Lindenweg (station 12) and goes to the Gymnasium Nord (station 5).
+            Nothing more is needed: place, destination and time lead to one ID number.
+      - type: vue-component
+        component: SqlUebung
+        props:
+          database: leihrad
+          hidden: leihrad-verdeckt
+          tasks:
+            - task:
+                de: Gib die nutzer_id aller Fahrten aus, die vom Lindenweg (start_id 12) zum Gymnasium Nord (ziel_id 5) gehen und um 7 Uhr (stunde 7) beginnen.
+                en: Give the nutzer_id of all trips that go from Lindenweg (start_id 12) to Gymnasium Nord (ziel_id 5) and start at 7 am (stunde 7).
+              solution: SELECT nutzer_id FROM fahrt WHERE start_id = 12 AND ziel_id = 5 AND stunde = 7;
+              mistakes:
+                - sql: SELECT nutzer_id FROM fahrt WHERE start_id = 12 AND ziel_id = 5;
+                  message:
+                    de: Ohne die Uhrzeit kommen auch Fahrten zu anderen Stunden dazu. Nimm stunde = 7 dazu.
+                    en: Without the time, trips at other hours are included too. Add stunde = 7.
+                - sql: SELECT nutzer_id FROM fahrt WHERE start_id = 5 AND ziel_id = 12 AND stunde = 7;
+                  message:
+                    de: Start und Ziel sind vertauscht. Der Weg geht vom Lindenweg (12) zum Gymnasium Nord (5).
+                    en: Start and destination are swapped. The route goes from Lindenweg (12) to Gymnasium Nord (5).
+              tables: [fahrt]
+        examples:
+          accepted:
+            - { seed: 1, answer: "SELECT nutzer_id FROM fahrt WHERE stunde = 7 AND ziel_id = 5 AND start_id = 12" }
+          rejected:
+            - { seed: 1, answer: "SELECT nutzer_id FROM fahrt WHERE start_id = 12 AND ziel_id = 5;" }
+            - { seed: 1, answer: "SELECT nutzer_id FROM fahrt WHERE start_id = 12 OR ziel_id = 5 OR stunde = 7;" }
+      - type: text
+        text:
+          de: |
+            Steht in jeder Zeile dieselbe Kennnummer? Wer sie kennt, findet unter ihr **alle** anderen Fahrten dieser
+            Person: in diesen Daten 381, davon 21 am Wochenende. So entsteht ein Bewegungsprofil, obwohl kein Name in
+            den Daten steht.
+          en: |
+            Does every row have the same ID number? Anyone who knows it finds **all** the other trips of this person
+            under it: 381 in this data, 21 of them at weekends. That creates a movement profile, even though there is
+            no name in the data.
+  - type: section
+    id: schuetzen
+    title:
+      de: So schützt man solche Daten
+      en: How to protect data like this
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Wiedererkennung klappt nur, weil eine Kennnummer alle Fahrten verbindet. Das hilft dagegen:
+
+            - **Zusammenfassen (Aggregation):** Nur Zahlen je Station und Stunde weitergeben, kleine Zahlen unter 5 weglassen.
+            - **Datenminimierung:** keine durchgehende Kennnummer speichern, höchstens eine neue je Fahrt.
+            - **Vergröbern:** Viertel statt Station, Zeitfenster statt Stunde.
+            - **Löschfristen:** einzelne Fahrten nach kurzer Zeit löschen.
+            - **Zweckbindung und Zugriff:** die Daten nur für die Planung nutzen, nur wenige dürfen sie sehen, Rohdaten nie
+              veröffentlichen.
+
+            Was zusammen vorkommt, verursacht sich nicht. Unausgewogene Daten führen leicht zu ungerechten Entscheidungen.
+          en: |
+            Re-identification only works because one ID number links all trips. These help against it:
+
+            - **Aggregation:** pass on only numbers per station and hour, and leave out small numbers under 5.
+            - **Data minimisation:** store no lasting ID number, at most a new one for each trip.
+            - **Coarsening:** district instead of station, time window instead of hour.
+            - **Deletion periods:** delete single trips after a short time.
+            - **Purpose limitation and access:** use the data only for planning, let only a few people see it, never
+              publish raw data.
+
+            And: things that happen together do not cause each other. Unbalanced data easily leads to unfair decisions.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: schutz-wirkung
+        text:
+          de: Was bewirkt jede Schutzmaßnahme? Ordne zu.
+          en: What does each protective measure do? Match them.
+        pairs:
+          - left: { de: Aggregation, en: aggregation }
+            right:
+              {
+                de: "Es gibt nur noch Zahlen je Station, keine einzelnen Fahrten.",
+                en: "There are only numbers per station, no single trips.",
+              }
+          - left: { de: keine durchgehende Kennnummer, en: no lasting ID number }
+            right:
+              {
+                de: Die Fahrten einer Person lassen sich nicht mehr verbinden.,
+                en: The trips of one person can no longer be linked.,
+              }
+          - left: { de: Löschfrist, en: deletion period }
+            right: { de: Alte Fahrten sind nach kurzer Zeit weg., en: Old trips are gone after a short time. }
+        distractors:
+          - { de: Die Abfragen laufen schneller., en: The queries run faster. }
+        hint:
+          de: Frag bei jeder Maßnahme, was danach in den Daten fehlt.
+          en: For each measure, ask what is missing from the data afterwards.
+        explanation:
+          de: Jede Maßnahme nimmt den Daten etwas, das zur Wiedererkennung nötig ist. Schneller werden Abfragen dadurch nicht unbedingt.
+          en: Each measure takes something away from the data that re-identification needs. It does not necessarily make queries faster.
+      - type: true-false
+        id: ohne-namen-anonym
+        text:
+          de: Daten ohne Namen sind immer anonym.
+          en: Data without names is always anonymous.
+        answer: false
+        hint:
+          de: Was hat die Kennnummer vom Lindenweg verraten?
+          en: What did the ID number from Lindenweg give away?
+        explanation:
+          de: Eine Kennnummer macht Daten nur pseudonym. Mit Zusatzwissen und wenigen Merkmalen lässt sich die Person wiederfinden.
+          en: An ID number only makes data pseudonymised. With extra knowledge and a few features, the person can be found again.
+      - type: vue-component
+        component: UrteilAufgabe
+        props:
+          fall:
+            de: "Fall: Die Stadt veröffentlicht alle Fahrten mit der nutzer_id für alle im Internet, damit Forschende Radwege besser planen."
+            en: "Case: the town publishes all trips with the nutzer_id for everyone on the internet, so that researchers can plan cycle paths better."
+          stufen:
+            - { de: geht nicht, en: not okay }
+            - { de: eher nicht, en: mostly not }
+            - { de: kommt darauf an, en: it depends }
+            - { de: eher okay, en: mostly okay }
+            - { de: ist okay, en: okay }
+          gruende:
+            - text:
+                de: Mit der Kennnummer lassen sich die Wege einzelner Menschen wiederfinden.
+                en: With the ID number, the routes of individual people can be found again.
+              zaehlt: dagegen
+              warum:
+                de: Was hat die Abfrage zum Lindenweg gezeigt?
+                en: What did the query about Lindenweg show?
+            - text:
+                de: Pseudonyme Daten bleiben Personendaten.
+                en: Pseudonymised data is still personal data.
+              zaehlt: dagegen
+              warum:
+                de: Wird eine Person anonym, nur weil ihr Name fehlt?
+                en: Does a person become anonymous just because the name is missing?
+            - text:
+                de: Forschende könnten Radwege besser planen.
+                en: Researchers could plan cycle paths better.
+              zaehlt: dafuer
+              warum:
+                de: Ist bessere Planung ein Nutzen, auch wenn es mit Zahlen je Station ginge?
+                en: Is better planning a benefit, even if numbers per station would do?
+            - text:
+                de: Die Datei ist nur 1,5 MB groß.
+                en: The file is only 1.5 MB.
+              zaehlt: nicht
+              warum:
+                de: Sagt die Größe der Datei etwas darüber, wen sie verrät?
+                en: Does the size of the file say anything about whom it gives away?
+          erlaubt: [1, 2]
+          gruendeTitel: { de: "Wie zählt jeder Grund?", en: "How does each reason count?" }
+          skalaTitel: { de: "Dein Urteil zum Fall der Stadt", en: "Your judgement on the town's case" }
+          dafuer: { de: zählt dafür, en: counts for }
+          dagegen: { de: zählt dagegen, en: counts against }
+          nicht: { de: zählt nicht, en: does not count }
+          positionFalsch:
+            de: "Die Gründe stimmen. Stufe {stufe} „{wort}“ passt aber nicht dazu: Mit der Kennnummer lässt sich jede Person in den Daten wiederfinden, und für die Planung reichen Zahlen je Station."
+            en: "The reasons are right. But step {stufe} “{wort}” does not fit them: with the ID number, every person in the data can be found again, and numbers per station are enough for planning."
+          fehltGrund: { de: Ordne noch jeden Grund ein., en: Sort every reason first. }
+          fehltStufe: { de: Wähle noch eine Stufe auf der Skala., en: Choose a step on the scale first. }
+        examples:
+          accepted:
+            - { answer: { stufe: 1, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 2, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 4, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 1, einordnung: [dafuer, dagegen, dafuer, nicht] }, seed: 1 }
+      - type: text
+        text:
+          de: "Erklär dein Urteil jemandem neben dir."
+          en: "Explain your judgement to someone next to you."
+  - type: section
+    id: rueckblick
+    title:
+      de: Rückblick auf das Kapitel
+      en: Looking back on the chapter
+    blocks:
+      - type: table
+        caption:
+          {
+            de: "Die Fälle des Kapitels und was in ihnen am meisten wiegt",
+            en: "The cases of the chapter and what weighs most in them",
+          }
+        header:
+          - { de: "Fall", en: "Case" }
+          - { de: "Was am meisten wiegt", en: "What weighs most" }
+        rows:
+          - - { de: "Testversion weiter nutzen", en: "Keep using a trial version" }
+            - {
+                de: "Die Lizenz erlaubt es nach der Testzeit nicht.",
+                en: "The licence does not allow it after the trial period.",
+              }
+          - - { de: "Liste für den Förderverein", en: "List for the parents' association" }
+            - { de: "Zweckbindung und keine Rechtsgrundlage", en: "Purpose limitation and no lawful basis" }
+          - - { de: "Ausleihen für immer speichern", en: "Storing loans forever" }
+            - { de: "Speicherbegrenzung und das Leseprofil", en: "Storage limitation and the reading profile" }
+          - - { de: "Alle Fahrten mit Kennnummer veröffentlichen", en: "Publishing all trips with ID numbers" }
+            - {
+                de: "Pseudonyme Daten machen Menschen wiedererkennbar.",
+                en: "Pseudonymised data makes people recognisable.",
+              }
+      - type: text
+        text:
+          de: "Dieselben Fragen helfen überall: Wer hat welche Rechte, wofür, wie viel und wie lange?"
+          en: "The same questions help everywhere: who has which rights, what for, how much and how long?"

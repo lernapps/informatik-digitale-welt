@@ -1,0 +1,31 @@
+station_id,name,viertel
+1,Bahnhof,Mitte
+2,Am Markt,Mitte
+3,Rathaus,Mitte
+4,Stadtbad,Mitte
+5,Gymnasium Nord,Nord
+6,Sportpark Nord,Nord
+7,Birkenweg,Nord
+8,Hafen,Ost
+9,Werftstraße,Ost
+10,Klinikum,Ost
+11,Seeufer,Ost
+12,Lindenweg,West
+13,Ahornplatz,West
+14,Mühlenbach,West
+15,Gesamtschule West,West
+16,Einkaufszentrum,Süd
+17,Uferpark,Süd
+18,Kastanienallee,Süd
+19,Gewerbepark,Süd
+20,Messe,Süd
+21,Bibliothek,Mitte
+22,Theaterplatz,Mitte
+23,Freibad,Nord
+24,Kirchplatz,West
+25,Hochschule,Ost
+26,Feldrand,Nord
+27,Brückenstraße,Mitte
+28,Zoo,Süd
+29,Sternwarte,West
+30,Busbahnhof,Mitte

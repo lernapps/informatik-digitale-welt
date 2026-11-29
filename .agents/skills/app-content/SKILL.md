@@ -132,8 +132,29 @@ Kapitel `recht` „Recht, Lizenzen und große Datenmengen“ (9-10), in dieser R
    (true-false), `modell-erlaubt` (matching), `cc-by-sa` (multiple-choice), `fehler-verbessern` (single-choice),
    `UrteilAufgabe` Testversion nach 30 Tagen weiter nutzen (`erlaubt: [1, 2]`; kein „Straftat“ oder „Diebstahl“).
 
-Geplant: `dsgvo` (datenschutzrecht), `ausleihdaten` (daten-in-datenbanken),
-`stadtrad` (big-data).
+3. `recht/dsgvo` (`datenschutzrecht`): „Ich kann Grundsätze des Datenschutzrechts nennen und beurteilen, ob
+   personenbezogene Daten in einem Fall erhoben und genutzt werden dürfen.“ Förderverein will Namen, Adressen, Noten.
+   Text mit Link auf EUR-Lex (ELI), kein Zitatblock; Tabelle Art. 5 (wofür / wie viel / wie lange); Rechenschaftspflicht;
+   Datenminimierung (Pflicht) und Datensparsamkeit (Kap. 2, eigenes Verhalten); Art. 6 (Schulen meist Schulgesetz),
+   Art. 7 Widerruf, Art. 8 („in Deutschland 16, weil Deutschland keine niedrigere Grenze festgelegt hat“, nur
+   Online-Dienste), Art. 15, 16, 17, 22 (verbietet Profiling nicht), 77; keine Rechtsberatung. Übungen:
+   `gehoert-zur-schule` (true-false: eigener Verantwortlicher), `fall-grundsatz` (matching), `mit-vierzehn`
+   (true-false), `welche-rechte` (multiple-choice), `UrteilAufgabe` (`erlaubt: [1, 2]`).
+4. `recht/ausleihdaten` (`daten-in-datenbanken`): „Ich kann Nutzen und Risiken beurteilen, wenn personenbezogene
+   Daten in Datenbanken gespeichert und ausgewertet werden.“ Datenbank `bibliothek` aus #498 (gleiche Leser-ids:
+   Lea = 7). `SqlUebung` mit JOIN (alle Titel von Lea, auch zurückgegebene); Leseprofil entsteht durch Verknüpfen;
+   Nutzen braucht nur offene Ausleihen. Übungen: SQL, `nutzen-risiko` (multiple-choice), `schutz-bibliothek`
+   (matching Maßnahme → Grundsatz), `UrteilAufgabe` für immer speichern (`erlaubt: [1, 2, 3]`, Stufe 3 nur mit
+   Einwilligung und Löschfrist).
+5. `recht/stadtrad` (`big-data`, zweite Musterseite): „Ich kann Chancen und Gefahren beurteilen, wenn sehr große
+   Datenmengen gesammelt, verknüpft und automatisch ausgewertet werden.“ Datenbank `leihrad` (150 000 Fahrten,
+   1,5 MB gz), pseudonyme `nutzer_id`, nie „anonymisiert“. Drei `SqlUebung`-Blöcke (mehr als drei auf einer Seite
+   überschreiten die Zeit der End-to-End-Tests): alle zählen, ab Bahnhof um 7 Uhr zählen (Chance), Kennnummern für
+   Lindenweg → Gymnasium Nord um 7 Uhr (Wiedererkennung); der dritte Schritt der Kette (381 Fahrten, 21 am
+   Wochenende) steht als Satz. Die Kennnummer steht in keinem Text vor „Prüfen“. Abschnitt `schuetzen`: Aggregation,
+   keine durchgehende Kennnummer, Vergröbern, Löschfrist, Zweckbindung und Zugriff; Korrelation ist keine Ursache.
+   Übungen: SQL ×3, `schutz-wirkung` (matching), `ohne-namen-anonym` (true-false), `UrteilAufgabe` Stadt
+   veröffentlicht alle Fahrten (`erlaubt: [1, 2]`). `rueckblick`: Tabelle der vier Fälle.
 
 ## Content structure
 
@@ -244,6 +265,12 @@ Geplant: `dsgvo` (datenschutzrecht), `ausleihdaten` (daten-in-datenbanken),
 - `src/images/hausaufgaben.svg`: Jona am Schreibtisch, Tablet mit zwei Sprechblasen ohne Text, Buch mit Igel.
 - `src/images/lebensweg.svg`: vier Kästen mit Pfeilen, Berg mit Gestein und Spitzhacke, Fabrik, Smartphone am
   Ladekabel, grüne Sammeltonne #2e7d6b mit Kreislaufpfeilen; Nummern und Namen in der Legende.
+- **SQL-Übung** (`SqlUebung.vue`/`.ts`/`.test.ts`, aus `lernapps/informatik-datenbanken` kopiert, Logik `sqlExercise`
+  der Plattform): Props `database`, `hidden`, `tasks` (je `task`, `solution`, `mistakes` mit `sql` oder `error`,
+  `tables`), `examples` als Abfragen. `engines: [sql]` in `app.yaml`, `@duckdb/duckdb-wasm` 1.32.0 exakt. Kein Code
+  in Texten (Backticks bricht der Build ab): Spaltennamen kursiv. Daten: `scripts/datensaetze.mjs` erzeugt
+  `leihrad` und `leihrad-verdeckt` (Seed 7 und 11); `bibliothek` und `bibliothek-verdeckt` sind aus #498 kopiert.
+  Jede Datenbank muss eine Komponente nutzen.
 - **Urteilsskala** (`Urteilsskala.vue` Anzeige, `UrteilAufgabe.vue` Übung, gemeinsames Aussehen in
   `Urteilsskala.ts`): fünf Stufen als Leiste, Farben 1 #b5473a, 2 #bf7537, 3 #a67c2a, 4 #7c9052, 5 #2e7d6b (jede
   ≥ 3:1 auf Weiß und auf #1a1a1a, getestet). Jede Stufe hat einen Kreis mit Zahl auf `--page-surface` und das Wort

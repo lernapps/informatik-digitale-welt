@@ -9,6 +9,7 @@
     "prepare": "lernapps hooks"
   },
   "devDependencies": {
+    "@duckdb/duckdb-wasm": "1.32.0",
     "@lernapps/app-templates": "^0.32.1",
     "@lernapps/tooling": "^0.20.6",
     "typescript": "6.0.3",

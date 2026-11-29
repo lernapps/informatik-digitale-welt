@@ -1,0 +1,273 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Der Förderverein will Daten
+  en: The parents' association wants data
+description:
+  de: "Datenschutzrecht: Grundsätze und Rechtsgrundlagen der DSGVO und die Rechte der betroffenen Personen an einem Fall beurteilen."
+  en: "Data protection law: judging a case with the principles and lawful bases of the GDPR and the rights of the people concerned."
+competencies: [datenschutzrecht]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Eine Liste für die Spendenaktion
+      en: A list for the fundraiser
+    blocks:
+      - type: text
+        text:
+          de: |
+            Aus Kapitel 2 kennst du [Datenschutz und Datensicherheit](/daten/schutz-und-sicherheit/). Nach dieser Seite
+            kannst du Grundsätze des Datenschutzrechts nennen und beurteilen, ob Daten in einem Fall erhoben werden
+            dürfen.
+
+            **Frau Berg:** Der Förderverein plant eine Spendenaktion. Er hätte gern eine Liste mit Namen, Adressen und
+            Zeugnisnoten aller Kinder.
+
+            **Selin:** Noten? Wofür denn?
+
+            **Tom:** Der Förderverein gehört doch zur Schule. Dann darf er alles haben, oder?
+          en: |
+            From chapter 2 you know [data protection and data security](/daten/schutz-und-sicherheit/). After this page
+            you can name principles of data protection law and judge whether data may be collected in a case.
+
+            **Ms Berg:** The parents' association is planning a fundraiser. It would like a list with the names,
+            addresses and report grades of all the children.
+
+            **Selin:** Grades? What for?
+
+            **Tom:** The parents' association belongs to the school. So it may have everything, right?
+      - type: true-false
+        id: gehoert-zur-schule
+        text:
+          de: "Tom meint: Weil der Förderverein zur Schule gehört, darf er alle Daten der Schule nutzen."
+          en: "Tom thinks: because the parents' association belongs to the school, it may use all the school's data."
+        answer: false
+        hint:
+          de: Wer entscheidet beim Förderverein, wofür Daten genutzt werden?
+          en: Who decides at the parents' association what data is used for?
+        explanation:
+          de: Der Förderverein ist ein eigener Verein und damit ein eigener Verantwortlicher. Die Schule darf ihm nicht einfach Daten der Kinder geben.
+          en: The parents' association is a club of its own and so a controller of its own. The school may not simply give it the children's data.
+  - type: section
+    id: idee
+    title:
+      de: Was die DSGVO verlangt
+      en: What the GDPR requires
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die **Datenschutz-Grundverordnung (DSGVO)** ist ein Gesetz der EU. Sie gilt seit dem 25. Mai 2018 in
+            allen EU-Ländern ([Text bei EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj)). Personenbezogene
+            Daten sind nach Art. 4 Nr. 1 alle Informationen über eine bestimmte oder bestimmbare Person. Wer über
+            ihre Verarbeitung entscheidet, ist der **Verantwortliche**, hier der Förderverein.
+          en: |
+            The **General Data Protection Regulation (GDPR)** is an EU law. It has applied in all EU countries since
+            25 May 2018 ([text on EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj)). Under Article 4(1),
+            personal data is any information about an identified or identifiable person. Whoever decides how it is
+            processed is the **controller**, here the parents' association.
+      - type: table
+        caption: { de: "Grundsätze nach Art. 5 DSGVO", en: "Principles under Article 5 GDPR" }
+        header:
+          - { de: "Grundsatz", en: "Principle" }
+          - { de: "In einfachen Worten", en: "In plain words" }
+        rowHeaders: true
+        rows:
+          - - { de: "Rechtmäßigkeit, Transparenz", en: "lawfulness, transparency" }
+            - {
+                de: "Nur mit einer Rechtsgrundlage und so, dass die Person es nachvollziehen kann",
+                en: "Only with a lawful basis, and so that the person can follow what happens",
+              }
+          - - { de: "Zweckbindung", en: "purpose limitation" }
+            - {
+                de: "Nur für den Zweck, für den die Daten erhoben wurden (wofür?)",
+                en: "Only for the purpose the data was collected for (what for?)",
+              }
+          - - { de: "Datenminimierung", en: "data minimisation" }
+            - {
+                de: "Nur so viele Daten wie für den Zweck nötig (wie viel?)",
+                en: "Only as much data as the purpose needs (how much?)",
+              }
+          - - { de: "Richtigkeit", en: "accuracy" }
+            - { de: "Die Daten müssen stimmen", en: "The data must be correct" }
+          - - { de: "Speicherbegrenzung", en: "storage limitation" }
+            - { de: "Nicht länger speichern als nötig (wie lange?)", en: "Do not store longer than needed (how long?)" }
+          - - { de: "Integrität und Vertraulichkeit", en: "integrity and confidentiality" }
+            - { de: "Die Daten sicher aufbewahren", en: "Keep the data secure" }
+      - type: text
+        text:
+          de: |
+            Der Verantwortliche muss zeigen können, dass er die Grundsätze einhält (Rechenschaftspflicht). Datenminimierung
+            ist seine Pflicht; [Datensparsamkeit](/daten/app-einstellungen/) ist dein eigenes Verhalten.
+
+            Erlaubt ist eine Verarbeitung nur mit einer **Rechtsgrundlage** nach Art. 6, zum Beispiel einer Einwilligung,
+            einem Vertrag oder einer gesetzlichen Aufgabe. Schulen arbeiten meist mit ihrer Aufgabe nach dem Schulgesetz.
+            Eine Einwilligung kannst du jederzeit widerrufen (Art. 7). Für Online-Dienste wie soziale Netzwerke darfst
+            du in Deutschland ab 16 selbst einwilligen, weil Deutschland keine niedrigere Grenze festgelegt hat; vorher
+            entscheiden deine Eltern (Art. 8).
+
+            Du hast **Rechte**: Auskunft (Art. 15), Berichtigung (Art. 16), Löschung, wenn kein Grund mehr besteht
+            (Art. 17), keine Entscheidung allein durch eine Maschine mit erheblicher Wirkung (Art. 22) und Beschwerde bei
+            der Datenschutzaufsicht (Art. 77). Diese Seite ist keine Rechtsberatung.
+          en: |
+            The controller must be able to show that it keeps to the principles (accountability). Data minimisation is
+            its duty; [being sparing with your data](/daten/app-einstellungen/), as in chapter 2, is your own behaviour.
+
+            Processing is only allowed with a **lawful basis** under Article 6, for example consent, a contract or a
+            task set by law. Schools mostly work on the basis of their task under the school law. You can withdraw
+            consent at any time (Article 7). For online services such as social networks, in Germany you may consent
+            yourself from 16, because Germany has set no lower age; before that your parents decide (Article 8).
+
+            You have **rights**: access (Article 15), correction (Article 16), erasure when there is no longer a reason
+            (Article 17), no decision made only by a machine with serious effects (Article 22) and a complaint to the
+            data protection authority (Article 77). This page is not legal advice.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: fall-grundsatz
+        text:
+          de: Gegen welchen Grundsatz verstößt jeder Fall? Ordne zu.
+          en: Which principle does each case break? Match them.
+        pairs:
+          - left: { de: Noten werden für eine Spendenaktion genutzt., en: Grades are used for a fundraiser. }
+            right: { de: Zweckbindung, en: purpose limitation }
+          - left:
+              {
+                de: "Die Anmeldung zum Sportfest fragt nach dem Lieblingsessen.",
+                en: "The sign-up for sports day asks for your favourite food.",
+              }
+            right: { de: Datenminimierung, en: data minimisation }
+          - left:
+              {
+                de: Fotos vom Sportfest stehen nach zehn Jahren noch im Netz.,
+                en: Photos from sports day are still online after ten years.,
+              }
+            right: { de: Speicherbegrenzung, en: storage limitation }
+        distractors:
+          - { de: Urheberrecht, en: copyright }
+        hint:
+          de: "Frag bei jedem Fall: wofür, wie viel oder wie lange?"
+          en: "For each case ask: what for, how much or how long?"
+        explanation:
+          de: Zweckbindung fragt nach dem Wofür, Datenminimierung nach dem Wie viel, Speicherbegrenzung nach dem Wie lange. Das Urheberrecht schützt Werke, keine Personendaten.
+          en: Purpose limitation asks what for, data minimisation how much, storage limitation how long. Copyright protects works, not personal data.
+      - type: true-false
+        id: mit-vierzehn
+        text:
+          de: "Mit 14 darfst du in Deutschland selbst einwilligen, dass eine Messenger-App deine Daten nutzt."
+          en: "At 14, in Germany you may consent yourself to a messenger app using your data."
+        answer: false
+        hint:
+          de: Welche Altersgrenze gilt in Deutschland für Online-Dienste?
+          en: Which age limit applies in Germany for online services?
+        explanation:
+          de: Für Online-Dienste gilt in Deutschland die Grenze von 16 Jahren, weil Deutschland keine niedrigere festgelegt hat. Mit 14 müssen die Eltern zustimmen.
+          en: For online services the limit in Germany is 16, because Germany has set no lower one. At 14, your parents must agree.
+      - type: multiple-choice
+        id: welche-rechte
+        text:
+          de: Selin will wissen, was der Förderverein über sie gespeichert hat. Was darf Selin?
+          en: Selin wants to know what the parents' association has stored about her. What may Selin do?
+        options:
+          - text: { de: Auskunft über die gespeicherten Daten verlangen, en: ask for access to the stored data }
+            correct: true
+            info:
+              de: Das ist das Auskunftsrecht nach Art. 15.
+              en: That is the right of access under Article 15.
+          - text:
+              {
+                de: "die Löschung verlangen, wenn kein Grund mehr besteht",
+                en: "ask for erasure if there is no longer a reason",
+              }
+            correct: true
+            info:
+              de: Das ist das Recht auf Löschung nach Art. 17. Es gilt nicht immer, etwa wenn ein Gesetz das Speichern verlangt.
+              en: That is the right to erasure under Article 17. It does not always apply, for example when a law requires storage.
+          - text: { de: sich bei der Datenschutzaufsicht beschweren, en: complain to the data protection authority }
+            correct: true
+            info:
+              de: Das erlaubt Art. 77.
+              en: Article 77 allows this.
+          - text: { de: die Daten der anderen Kinder einsehen, en: see the other children's data }
+            correct: false
+            info:
+              de: Das Auskunftsrecht gilt nur für die eigenen Daten. Die der anderen sind deren Daten.
+              en: The right of access only covers your own data. The others' data belongs to them.
+        explanation:
+          de: Die DSGVO gibt jeder Person Rechte an ihren eigenen Daten, nicht an den Daten anderer.
+          en: The GDPR gives every person rights over their own data, not over other people's data.
+      - type: vue-component
+        component: UrteilAufgabe
+        props:
+          fall:
+            de: "Fall: Die Schule gibt dem Förderverein eine Liste mit Namen, Adressen und Zeugnisnoten aller Kinder, ohne die Eltern zu fragen."
+            en: "Case: the school gives the parents' association a list with the names, addresses and report grades of all children, without asking the parents."
+          stufen:
+            - { de: geht nicht, en: not okay }
+            - { de: eher nicht, en: mostly not }
+            - { de: kommt darauf an, en: it depends }
+            - { de: eher okay, en: mostly okay }
+            - { de: ist okay, en: okay }
+          gruende:
+            - text:
+                de: Für eine Spendenaktion braucht niemand Noten.
+                en: Nobody needs grades for a fundraiser.
+              zaehlt: dagegen
+              warum:
+                de: Wofür wurden die Noten erhoben, und wie viele Daten braucht eine Spendenaktion?
+                en: What were the grades collected for, and how much data does a fundraiser need?
+            - text:
+                de: Die Eltern wurden nicht gefragt.
+                en: The parents were not asked.
+              zaehlt: dagegen
+              warum:
+                de: Welche Rechtsgrundlage hätte der Förderverein dann?
+                en: Which lawful basis would the parents' association have then?
+            - text:
+                de: Mit mehr Spenden kann die Schule mehr kaufen.
+                en: With more donations the school can buy more.
+              zaehlt: dafuer
+              warum:
+                de: Ist mehr Geld für die Schule ein Nutzen, auch wenn er wenig wiegt?
+                en: Is more money for the school a benefit, even if it weighs little?
+            - text:
+                de: Die Liste ist nach dem Alphabet sortiert.
+                en: The list is sorted alphabetically.
+              zaehlt: nicht
+              warum:
+                de: Sagt die Reihenfolge etwas darüber, ob die Daten weitergegeben werden dürfen?
+                en: Does the order say anything about whether the data may be passed on?
+          erlaubt: [1, 2]
+          gruendeTitel: { de: "Wie zählt jeder Grund?", en: "How does each reason count?" }
+          skalaTitel:
+            { de: "Dein Urteil zum Fall des Fördervereins", en: "Your judgement on the parents' association's case" }
+          dafuer: { de: zählt dafür, en: counts for }
+          dagegen: { de: zählt dagegen, en: counts against }
+          nicht: { de: zählt nicht, en: does not count }
+          positionFalsch:
+            de: "Die Gründe stimmen. Stufe {stufe} „{wort}“ passt aber nicht dazu: Die Noten sind für die Spendenaktion nicht nötig, und es gibt keine Einwilligung. Wiegen mehr Spenden das auf?"
+            en: "The reasons are right. But step {stufe} “{wort}” does not fit them: the grades are not needed for the fundraiser, and there is no consent. Do more donations make up for that?"
+          fehltGrund: { de: Ordne noch jeden Grund ein., en: Sort every reason first. }
+          fehltStufe: { de: Wähle noch eine Stufe auf der Skala., en: Choose a step on the scale first. }
+        examples:
+          accepted:
+            - { answer: { stufe: 1, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 2, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 3, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 1, einordnung: [dagegen, dafuer, dafuer, nicht] }, seed: 1 }
+      - type: text
+        text:
+          de: |
+            Erklär dein Urteil jemandem neben dir. Der Förderverein bittet die Eltern am Ende selbst um Spenden.
+
+            Als Nächstes geht es um die Datenbank der Schulbibliothek: Was verrät sie über die Leserinnen und Leser?
+          en: |
+            Explain your judgement to someone next to you. In the end, the parents' association asks the parents for
+            donations itself.
+
+            Next it is about the school library's database: what does it give away about its readers?
