@@ -1,0 +1,227 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Kettenmeldung
+  en: The chain message
+description:
+  de: "Informationen im Netz bewerten: eine Meldung mit der Prüfliste nach klicksafe prüfen und Suchergebnisse einschätzen."
+  en: "Evaluating online information: checking a news item with a checklist based on klicksafe, and judging search results."
+competencies: [informationen-bewerten]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Eilmeldung im Klassenchat
+      en: Breaking news in the class chat
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf der Seite davor hast du gefährliche Nachrichten erkannt. Nach dieser Seite kannst du prüfen, ob eine
+            Meldung glaubwürdig ist, und gezielt nach Belegen suchen.
+
+            **Tom:** EILMELDUNG!!! Ab Montag sind alle Schulen der Stadt eine Woche zu! Leitet das an alle weiter!!!
+            Dazu schickt Tom ein Foto von einem geschlossenen Schultor.
+
+            **Ali:** Echt jetzt? 🎉
+
+            **Selin:** Woher hast du das?
+
+            **Tom:** Weitergeleitet bekommen.
+          en: |
+            On the page before, you spotted dangerous messages. After this page you can check whether a news item is
+            believable, and search for evidence on purpose.
+
+            **Tom:** BREAKING NEWS!!! From Monday all schools in town are closed for a week! Forward this to everyone!!!
+            Tom adds a photo of a closed school gate.
+
+            **Ali:** Seriously? 🎉
+
+            **Selin:** Where did you get that?
+
+            **Tom:** Someone forwarded it to me.
+      - type: true-false
+        id: ausrufezeichen
+        text:
+          de: "Viele Ausrufezeichen und „Leitet das an alle weiter!“ machen eine Meldung glaubwürdiger."
+          en: "Lots of exclamation marks and “Forward this to everyone!” make a news item more believable."
+        answer: false
+        hint:
+          de: Sagt die Form etwas darüber, wer die Meldung geschrieben hat?
+          en: Does the form say anything about who wrote the news item?
+        explanation:
+          de: Druck und Aufregung sagen nichts über die Wahrheit. Sie sollen dich nur schnell weiterleiten lassen, bevor du nachdenkst.
+          en: Pressure and excitement say nothing about the truth. They only want you to forward it quickly, before you think.
+  - type: section
+    id: idee
+    title:
+      de: Vier Fragen vor dem Weiterleiten
+      en: Four questions before forwarding
+    blocks:
+      - type: note
+        title:
+          de: Prüfliste zum Mitnehmen (nach klicksafe)
+          en: Checklist to take away (based on klicksafe)
+        blocks:
+          - type: text
+            text:
+              de: |
+                1. **Quelle:** Wer hat das veröffentlicht? Steht ein Name oder ein Impressum dabei?
+                2. **Fakten:** Berichten auch verlässliche Stellen darüber, etwa die Schule oder die Stadt?
+                3. **Bilder:** Passt das Bild zur Meldung? Es kann alt sein, von einem anderen Ort stammen oder mit
+                   KI gemacht sein.
+                4. **Aktualität:** Von wann ist die Meldung?
+
+                Nach einer Prüfliste von [klicksafe](https://www.klicksafe.de/desinformation-und-meinung/fake-news),
+                in eigenen Worten.
+              en: |
+                1. **Source:** Who published it? Is there a name or an imprint (who runs the site)?
+                2. **Facts:** Do reliable places report it too, such as the school or the town?
+                3. **Pictures:** Does the picture fit the news? It may be old, from another place or made with AI.
+                4. **Up to date:** When is the news item from?
+
+                Based on a checklist by [klicksafe](https://www.klicksafe.de/desinformation-und-meinung/fake-news)
+                (German), in our own words.
+      - type: text
+        text:
+          de: |
+            Selin prüft. Die Meldung hat keine Quelle. Auf der Webseite der Schule und der Stadt steht nichts davon.
+            Dann sucht Selin gezielt: „Schulen geschlossen“ und der Name der Stadt. Die ersten Treffer sind mit
+            **Anzeige** markiert. Das ist Werbung, keine Information. Weiter unten findet Selin das Foto vom Schultor:
+            Es ist drei Jahre alt und stammt aus einer anderen Stadt.
+          en: |
+            Selin checks. The news item has no source. The websites of the school and the town say nothing about it.
+            Then Selin searches on purpose: “schools closed” and the name of the town. The first results are marked
+            **Ad**. That is advertising, not information. Further down, Selin finds the photo of the school gate: it
+            is three years old and comes from another town.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: frage-pruefschritt
+        text:
+          de: Zu welchem Schritt der Prüfliste gehört jede Frage? Ordne zu.
+          en: Which step of the checklist does each question belong to? Match them.
+        pairs:
+          - left: { de: "Steht ein Name dabei, wer das geschrieben hat?", en: "Does it say who wrote it?" }
+            right: { de: Quelle, en: source }
+          - left:
+              { de: Schreibt die Schule auf ihrer Webseite dasselbe?, en: Does the school say the same on its website? }
+            right: { de: Fakten, en: facts }
+          - left: { de: Zeigt das Foto wirklich diese Schule?, en: Does the photo really show this school? }
+            right: { de: Bilder, en: pictures }
+          - left:
+              {
+                de: Ist die Meldung von heute oder von vor drei Jahren?,
+                en: Is the news item from today or from three years ago?,
+              }
+            right: { de: Aktualität, en: up to date }
+        distractors:
+          - { de: Länge, en: length }
+        hint:
+          de: Lies die vier fett gedruckten Wörter der Prüfliste.
+          en: Read the four words in bold in the checklist.
+        explanation:
+          de: Jede Frage prüft etwas anderes. Erst alle vier zusammen zeigen, ob eine Meldung glaubwürdig ist. Wie lang sie ist, sagt nichts.
+          en: Each question checks something different. Only all four together show whether a news item is believable. Its length says nothing.
+      - type: multiple-choice
+        id: gute-treffer
+        text:
+          de: Welche Suchtreffer helfen Selin, die Meldung zu prüfen?
+          en: Which search results help Selin to check the news item?
+        options:
+          - text: { de: die Webseite der Schule, en: the school's website }
+            correct: true
+            info:
+              de: Die Schule weiß am besten, ob sie geschlossen ist. Sie ist eine verlässliche Stelle.
+              en: The school knows best whether it is closed. It is a reliable place.
+          - text: { de: die Webseite der Stadt, en: the town's website }
+            correct: true
+            info:
+              de: Die Stadt ist für die Schulen zuständig. Was dort steht, hat eine bekannte Quelle.
+              en: The town is in charge of the schools. What it says has a known source.
+          - text: { de: "ein Treffer mit dem Hinweis „Anzeige“", en: "a result marked “Ad”" }
+            correct: false
+            info:
+              de: Anzeigen sind bezahlte Werbung. Sie stehen oben, weil jemand dafür bezahlt hat, nicht weil sie stimmen.
+              en: Ads are paid advertising. They are at the top because someone paid for it, not because they are true.
+          - text:
+              { de: ein Video eines unbekannten Kontos ohne Datum, en: a video from an unknown account with no date }
+            correct: false
+            info:
+              de: Ohne Quelle und ohne Datum kannst du es nicht prüfen. Es hilft dir nicht weiter.
+              en: With no source and no date, you cannot check it. It does not help you.
+        explanation:
+          de: Gute Treffer haben eine bekannte, zuständige Quelle und ein Datum. Anzeigen sind Werbung, keine Belege.
+          en: Good results have a known source in charge of the matter and a date. Ads are advertising, not evidence.
+      - type: vue-component
+        component: UrteilAufgabe
+        props:
+          fall:
+            de: "Fall: Tom leitet die Eilmeldung ungeprüft an alle Kontakte weiter."
+            en: "Case: Tom forwards the breaking news to all contacts without checking it."
+          stufen:
+            - { de: geht nicht, en: not okay }
+            - { de: eher nicht, en: mostly not }
+            - { de: kommt darauf an, en: it depends }
+            - { de: eher okay, en: mostly okay }
+            - { de: ist okay, en: okay }
+          gruende:
+            - text:
+                de: Niemand weiß, ob die Meldung stimmt.
+                en: Nobody knows whether the news item is true.
+              zaehlt: dagegen
+              warum:
+                de: Was sagt die Prüfliste über eine Meldung ohne Quelle?
+                en: What does the checklist say about a news item with no source?
+            - text:
+                de: Eine falsche Meldung kann viele Menschen verunsichern.
+                en: A false news item can confuse a lot of people.
+              zaehlt: dagegen
+              warum:
+                de: Was passiert, wenn Eltern und Kinder glauben, dass die Schule zu ist?
+                en: What happens if parents and children believe the school is closed?
+            - text:
+                de: Falls sie stimmt, wissen alle schneller Bescheid.
+                en: If it is true, everyone knows sooner.
+              zaehlt: dafuer
+              warum:
+                de: Wäre eine schnelle Nachricht ein Vorteil, wenn sie stimmt?
+                en: Would a quick message be an advantage if it were true?
+            - text:
+                de: Die Meldung hat viele Ausrufezeichen.
+                en: The news item has lots of exclamation marks.
+              zaehlt: nicht
+              warum:
+                de: Sagen Ausrufezeichen etwas darüber, ob eine Meldung stimmt?
+                en: Do exclamation marks say anything about whether a news item is true?
+          erlaubt: [1, 2]
+          gruendeTitel: { de: "Wie zählt jeder Grund?", en: "How does each reason count?" }
+          skalaTitel: { de: "Dein Urteil zu Toms Fall", en: "Your judgement on Tom's case" }
+          dafuer: { de: zählt dafür, en: counts for }
+          dagegen: { de: zählt dagegen, en: counts against }
+          nicht: { de: zählt nicht, en: does not count }
+          positionFalsch:
+            de: "Die Gründe stimmen. Stufe {stufe} „{wort}“ passt aber nicht dazu: Die Meldung ist ungeprüft und kann viele verunsichern. Wiegt „schneller Bescheid wissen“ das auf?"
+            en: "The reasons are right. But step {stufe} “{wort}” does not fit them: the news item is unchecked and can confuse many people. Does “knowing sooner” make up for that?"
+          fehltGrund: { de: Ordne noch jeden Grund ein., en: Sort every reason first. }
+          fehltStufe: { de: Wähle noch eine Stufe auf der Skala., en: Choose a step on the scale first. }
+        examples:
+          accepted:
+            - { answer: { stufe: 1, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 2, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 3, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 2, einordnung: [dagegen, dagegen, dafuer, dafuer] }, seed: 1 }
+      - type: text
+        text:
+          de: |
+            Erklär dein Urteil jemandem neben dir. Selin schreibt in den Chat: „Stimmt nicht, das Foto ist alt.“
+
+            Zum Schluss geht es um das Gerät, auf dem all diese Nachrichten ankommen: Mias Handy hat einen Sprung.
+          en: |
+            Explain your judgement to someone next to you. Selin writes in the chat: “Not true, the photo is old.”
+
+            Finally, it is about the device on which all these messages arrive: Mia's phone has a cracked screen.
