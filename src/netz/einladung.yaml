@@ -19,7 +19,7 @@ blocks:
             Du weißt schon, dass E-Mail und Web verschiedene Dienste im Internet sind. Nach dieser Seite kannst du
             E-Mail, Messenger und soziale Netzwerke nach Chancen und Risiken vergleichen.
 
-            **Ali:** Party am Samstag um 15 Uhr bei mir, Birkenweg 7! Wie lade ich am besten alle ein?
+            **Ali:** Geburtstagsparty am Samstag um 15 Uhr bei mir, Birkenweg 7! Wie lade ich am besten alle ein?
 
             **Ben:** Mach einfach einen Beitrag für alle, dann sieht es jeder.
 
@@ -28,7 +28,7 @@ blocks:
             You already know that email and the web are different internet services. After this page you can compare
             email, messengers and social networks by their opportunities and risks.
 
-            **Ali:** Party on Saturday at 3 pm at my place, Birkenweg 7! What's the best way to invite everyone?
+            **Ali:** Birthday party on Saturday at 3 pm at my place, Birkenweg 7! What's the best way to invite everyone?
 
             **Ben:** Just make a post for everyone, then everybody sees it.
 
@@ -44,7 +44,7 @@ blocks:
             info:
               de: Einen öffentlichen Beitrag können auch Fremde sehen. Die Adresse wäre dann nicht nur in der Klasse.
               en: Strangers can see a public post too. Then the address would not stay in the class.
-          - text: { de: eine Nachricht in der Klassengruppe, en: a message in the class group }
+          - text: { de: eine Nachricht im Klassenchat, en: a message in the class chat }
             correct: false
             info:
               de: In der Gruppe sind nur die Mitglieder der 7b. Das passt, solange niemand weiterleitet.
@@ -118,7 +118,7 @@ blocks:
           en: "Put the ways in order of how many people can see the message: from few to many."
         items:
           - { de: E-Mail an eine Person, en: email to one person }
-          - { de: Nachricht in der Klassengruppe, en: message in the class group }
+          - { de: Nachricht im Klassenchat, en: message in the class chat }
           - { de: öffentlicher Beitrag im sozialen Netzwerk, en: public post on a social network }
         hint:
           de: Wer kann bei jedem Weg mitlesen?
@@ -208,10 +208,10 @@ blocks:
       - type: text
         text:
           de: |
-            Erklär dein Urteil jemandem neben dir. Ali lädt am Ende in der Klassengruppe ein.
+            Erklär dein Urteil jemandem neben dir. Ali lädt am Ende im Klassenchat ein.
 
             Kurz danach bekommt Lea vier seltsame Nachrichten. Welche davon sind gefährlich?
           en: |
-            Explain your judgement to someone next to you. In the end, Ali invites people in the class group.
+            Explain your judgement to someone next to you. In the end, Ali invites people in the class chat.
 
             Shortly afterwards, Lea gets four strange messages. Which of them are dangerous?

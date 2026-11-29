@@ -21,24 +21,24 @@ blocks:
 
             **Lea:** Ich hab heute vier komische Nachrichten bekommen. 😕
 
-            1. Eine E-Mail von „Kundenservice“, Absender-Domain spielkonto-hilfe.example: „Sehr geehrter Kunde, Ihr Konto
+            1. Eine E-Mail von „Kundenservice“ mit einer Absenderadresse, die Lea nicht kennt: „Sehr geehrter Kunde, Ihr Konto
                wird in 24 Stunden gesperrt. Bestätigen Sie jetzt Ihr Passwort über diesen Link.“
             2. Eine SMS: „Glückwunsch, du hast gewonnen! Tippe hier und hol dir deinen Preis.“
             3. Von „Kim, 13“, einem Profil, das Lea nicht kennt: „Du bist echt nett. Schick mir ein Foto von dir?
                Sag's aber niemandem.“
-            4. In einer Gruppe machen sich seit Wochen drei Kinder über Ben lustig.
+            4. In einer Gruppe, in der auch Lea ist, machen sich seit Wochen drei Kinder über Ben lustig.
           en: |
             On the page before, you compared ways in which messages travel. After this page you can spot online
             dangers and know what to do.
 
             **Lea:** I got four weird messages today. 😕
 
-            1. An email from “Customer service”, sender domain spielkonto-hilfe.example: “Dear customer, your account will
+            1. An email from “Customer service” with a sender address Lea does not know: “Dear customer, your account will
                be blocked in 24 hours. Confirm your password now using this link.”
             2. A text message: “Congratulations, you've won! Tap here to get your prize.”
             3. From “Kim, 13”, a profile Lea does not know: “You're really nice. Send me a photo of you? But don't
                tell anyone.”
-            4. In a group, three children have been making fun of Ben for weeks.
+            4. In a group that Lea is in too, three children have been making fun of Ben for weeks.
       - type: single-choice
         id: was-ist-seltsam
         text:
@@ -59,7 +59,7 @@ blocks:
             info:
               de: Die Uhrzeit sagt nichts darüber, ob eine Nachricht echt ist.
               en: The time says nothing about whether a message is real.
-          - text: { de: Sie ist auf Deutsch geschrieben., en: It is written in German. }
+          - text: { de: Sie ist auf Deutsch geschrieben., en: It is written in English. }
             correct: false
             info:
               de: Echte und falsche Nachrichten gibt es in jeder Sprache. Die Sprache verrät hier nichts.
@@ -157,16 +157,12 @@ blocks:
                 en: "“Your parcel is waiting. Enter your bank details here.”",
               }
             right: { de: Phishing, en: phishing }
-          - left:
-              {
-                de: "„Gratis-Klingelton! Nur Handynummer eingeben.“",
-                en: "“Free ringtone! Just enter your phone number.”",
-              }
+          - left: { de: "„Gratis-Klingelton! Einfach hier tippen.“", en: "“Free ringtone! Just tap here.”" }
             right: { de: Abofalle, en: subscription trap }
           - left:
               {
-                de: Ein fremdes Konto nutzt Fotos von Selin und schreibt der Klasse.,
-                en: An unknown account uses photos of Selin and writes to the class.,
+                de: "Ein unbekanntes Konto: „Ich bin 12 wie du. Schick mir Fotos, aber sag's keinem.“",
+                en: "An unknown account: “I'm 12 like you. Send me photos, but don't tell anyone.”",
               }
             right: { de: falsches Profil, en: fake profile }
           - left:
@@ -176,7 +172,7 @@ blocks:
               }
             right: { de: Cybermobbing, en: cyberbullying }
         distractors:
-          - { de: Schadsoftware, en: malware }
+          - { de: Schadprogramm, en: malware }
         hint:
           de: "Frag bei jeder Nachricht: Will sie Daten, Geld, Nähe, oder trifft sie jemanden immer wieder?"
           en: "For each message ask: does it want data, money, closeness, or does it hurt someone again and again?"

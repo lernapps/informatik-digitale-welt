@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Das brauchst du hier
-  en: What you need here
+  de: Das brauchst du für deine Daten
+  en: What you need for your data
 description:
   de: "Kurz wiederholt: Information und Daten, Datensicherung und sichere Passwörter."
   en: "A short recap: information and data, backups and secure passwords."
@@ -23,8 +23,8 @@ blocks:
             In diesem Kapitel geht es um deine eigenen Daten: Was verraten sie über dich, und wie schützt du sie?
           en: |
             Jona, Selin and Mia are now 12 and in class **7b**. Tom, Ben, Ali and Lea are there too. Their class
-            teacher is Ms Berg. She also teaches computing. Class 7b has a **class chat**. In it you see in this
-            chapter what the children go through.
+            teacher is Ms Berg. She also teaches computing. Class 7b has a **class chat**. In this chapter you read
+            in it what happens to the children.
 
             This chapter is about your own data: what does it give away about you, and how do you protect it?
   - type: section

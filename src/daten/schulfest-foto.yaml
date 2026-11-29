@@ -44,7 +44,7 @@ blocks:
             info:
               de: Lea ist auf dem Foto zu erkennen. Darum entscheidet Lea, ob andere es sehen.
               en: Lea can be recognised in the photo. So Lea decides whether others see it.
-          - text: { de: "Tom, weil Tom das Foto gemacht hat", en: "Tom, because Tom took the photo" }
+          - text: { de: "Tom, der das Foto gemacht hat", en: "Tom, who took the photo" }
             correct: false
             info:
               de: Wer ein Foto macht, hat das Urheberrecht daran. Über Lea im Bild entscheidet Tom damit nicht.
@@ -71,6 +71,13 @@ blocks:
         explanation:
           de: Du darfst selbst bestimmen, ob ein Bild, auf dem du zu erkennen bist, weitergegeben oder öffentlich gezeigt wird.
           en: You may decide yourself whether a picture in which you can be recognised is passed on or shown in public.
+      - type: definition
+        term:
+          de: Einwilligung
+          en: consent
+        explanation:
+          de: Die Erlaubnis, die eine Person vorher und freiwillig gibt.
+          en: Permission that a person gives beforehand and freely.
       - type: quote
         text:
           de: "Bildnisse dürfen nur mit Einwilligung des Abgebildeten verbreitet oder öffentlich zur Schau gestellt werden."
@@ -93,13 +100,6 @@ blocks:
         explanation:
           de: § 22 regelt das Verbreiten und das öffentliche Zeigen. Dafür braucht es die Einwilligung der Person auf dem Bild.
           en: Section 22 is about spreading a picture and showing it in public. For that, the person in the picture must give consent.
-      - type: definition
-        term:
-          de: Einwilligung
-          en: consent
-        explanation:
-          de: Die Erlaubnis, die eine Person vorher und freiwillig gibt.
-          en: Permission that a person gives beforehand and freely.
       - type: text
         text:
           de: |
@@ -144,7 +144,11 @@ blocks:
           en: Is consent needed, or does an exception apply? Match them.
         pairs:
           - left: { de: Lea groß im Bild im Klassenchat, en: Lea large in the picture in the class chat }
-            right: { de: "Einwilligung nötig: Lea steht im Mittelpunkt", en: "consent needed: Lea is the focus" }
+            right:
+              {
+                de: "Einwilligung nötig: eine Person steht im Mittelpunkt",
+                en: "consent needed: one person is the focus",
+              }
           - left: { de: "Foto vom Rathaus, ganz klein ein Fußgänger", en: "photo of the town hall, a tiny passer-by" }
             right: { de: "Ausnahme: die Person ist nur Beiwerk", en: "exception: the person is only incidental" }
           - left: { de: Die Menge beim Stadtlauf von weitem, en: The crowd at the town run from far away }
@@ -199,12 +203,12 @@ blocks:
                 de: Welches Recht hat Tom, weil Tom fotografiert hat, und um welches Recht geht es hier?
                 en: Which right does Tom have for taking the photo, and which right is this about?
             - text:
-                de: Es ist nur der Klassenchat, nicht das ganze Internet.
-                en: It is only the class chat, not the whole internet.
+                de: Das Foto ist scharf und gut gelungen.
+                en: The photo is sharp and well taken.
               zaehlt: nicht
               warum:
-                de: Ist das Schicken in eine Gruppe auch Verbreiten?
-                en: Is sending to a group also spreading?
+                de: Sagt die Qualität des Fotos etwas darüber, ob Lea es zeigen will?
+                en: Does the quality of the photo say anything about whether Lea wants it shown?
           erlaubt: [1, 2]
           gruendeTitel: { de: "Wie zählt jeder Grund?", en: "How does each reason count?" }
           skalaTitel: { de: "Dein Urteil zu Toms Fall", en: "Your judgement on Tom's case" }

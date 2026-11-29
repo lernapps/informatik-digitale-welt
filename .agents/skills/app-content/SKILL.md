@@ -80,7 +80,7 @@ Kapitel `daten` „Meine Daten gehören mir“ (7-8), in dieser Reihenfolge:
    „Zwei Rechte an einem Foto“ (Urheberrecht schützt Tom, Recht am eigenen Bild schützt Lea), keine Rechtsberatung,
    kein „strafbar“. Übungen: `wer-entscheidet` (single-choice), `fotografieren-verboten` (true-false, in `idee`
    direkt nach dem Zitat), `einwilligung-oder-ausnahme` (matching), `UrteilAufgabe` (`erlaubt: [1, 2]`, fünf Gründe,
-   zwei zählen nicht). `rueckblick`: Tabelle der drei Fälle ohne Stufen.
+   zwei zählen nicht: Tom hat fotografiert, das Foto ist gut gelungen). `rueckblick`: Tabelle der drei Fälle ohne Stufen.
 
 Kapitel `netz` „Kommunizieren und urteilen im Netz“ (7-8), in dieser Reihenfolge:
 
@@ -101,7 +101,7 @@ Kapitel `netz` „Kommunizieren und urteilen im Netz“ (7-8), in dieser Reihenf
    Karte oder Guthaben bezahlst, und kein laufendes Abo), Kasten Hilfe (Begriff Cybergrooming, Nummer gegen Kummer
    116 111, Zwei-Faktor-Anmeldung „schützt viel besser“, Code nie weitergeben). Nur Schutz, kein echt
    wirkendes Formular. Übungen: `was-ist-seltsam` (single-choice), `nachricht-gefahr` (matching mit neuen
-   Nachrichten, Distraktor Schadsoftware), `was-hilft-ben` (multiple-choice), `was-sperrt-die-sperre`
+   Nachrichten, die je nur zu einer Zeile der Tabelle passen; Distraktor Schadprogramm wie auf `schutz-und-sicherheit`), `was-hilft-ben` (multiple-choice), `was-sperrt-die-sperre`
    (single-choice), `UrteilAufgabe` Lea schickt Kim ein Foto (`erlaubt: [1, 2]`; der Grund dafür ist „kein Treffen“, nicht
    „Kim war freundlich“, denn „sehr nett“ ist laut Tabelle ein Warnzeichen).
 4. `netz/kettenmeldung` (`informationen-bewerten`): „Ich kann im Internet gezielt suchen und die Glaubwürdigkeit von
@@ -113,7 +113,8 @@ Kapitel `netz` „Kommunizieren und urteilen im Netz“ (7-8), in dieser Reihenf
    Entsorgung digitaler Geräte die Umwelt belasten, und das mit Papier vergleichen.“ Mias Handy mit Sprung. Bild
    `lebensweg.svg`, Fakten nur vom UBA (Herstellung größte Wirkung beim Smartphone, lange nutzen, nie Hausmüll,
    Sammelquote 2021 38,6 % von 65 %; Recyclingpapier „braucht nur“ etwa 50 % Energie und rund ein Drittel Wasser).
-   Übungen: `lebensweg-ordnen` (ordering, Einstieg vor dem Bild), `laden-groesste-last` (true-false),
+   Übungen: `laden-groesste-last` (true-false, Einstieg vor dem Bild; keine Reihenfolge-Übung, weil das Bild die
+   Reihenfolge zeigt und alle Abschnitte zugleich sichtbar sein können), Satz zu Sicherheits-Updates (Grund dafür im Urteil),
    `altes-handy` (multiple-choice), `recyclingpapier` (single-choice), `UrteilAufgabe` neues Handy statt Reparatur
    (`erlaubt: [2, 3, 4]`: Sicherheit gegen Umwelt). `rueckblick`: Tabelle der vier Fälle ohne Stufen.
 
@@ -269,6 +270,10 @@ daten-in-datenbanken, big-data, lizenzmodelle).
 
 ## Rules learned from mistakes
 
+- Lernenden-Prüfung ganze App: Eine Zuordnung darf rechts keinen Namen aus der linken Seite nennen (verrät das Paar);
+  jedes linke Beispiel passt nur zu einem Merkmal der Seite. Wiederholungsseiten heißen je Kapitel anders („Das
+  brauchst du für deine Daten“, „… fürs Netz“), sonst ist der Link „Weiter“ mehrdeutig. Für die 7b heißt die Gruppe
+  immer „Klassenchat“.
 - `matching` erlaubt keinen rechten Eintrag zweimal: bei zwei Klassen die rechte Seite mit dem Grund schreiben.
 - Text mit „: “, „?“ oder einem Komma in einer Flow-Map (`{ de: …, en: … }`) immer in Anführungszeichen (sechsmal
   brach der Build daran).

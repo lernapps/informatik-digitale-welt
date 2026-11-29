@@ -20,7 +20,9 @@ blocks:
             Meldung glaubwürdig ist, und gezielt nach Belegen suchen.
 
             **Tom:** EILMELDUNG!!! Ab Montag sind alle Schulen der Stadt eine Woche zu! Leitet das an alle weiter!!!
-            Dazu schickt Tom ein Foto von einem geschlossenen Schultor.
+
+            *Dazu schickt Tom ein Foto von einem geschlossenen Schultor. So eine Nachricht, die dich auffordert, sie an
+            alle weiterzuleiten, heißt **Kettenmeldung**.*
 
             **Ali:** Echt jetzt? 🎉
 
@@ -65,7 +67,7 @@ blocks:
           - type: text
             text:
               de: |
-                1. **Quelle:** Wer hat das veröffentlicht? Steht ein Name oder ein Impressum dabei?
+                1. **Quelle:** Wer hat das veröffentlicht? Steht ein Name oder ein Impressum (die Angabe, wer eine Seite betreibt) dabei?
                 2. **Fakten:** Berichten auch verlässliche Stellen darüber, etwa die Schule oder die Stadt?
                 3. **Bilder:** Passt das Bild zur Meldung? Es kann alt sein, von einem anderen Ort stammen oder mit
                    KI gemacht sein.
@@ -115,11 +117,7 @@ blocks:
             right: { de: Fakten, en: facts }
           - left: { de: Zeigt das Foto wirklich diese Schule?, en: Does the photo really show this school? }
             right: { de: Bilder, en: pictures }
-          - left:
-              {
-                de: Ist die Meldung von heute oder von vor drei Jahren?,
-                en: Is the news item from today or from three years ago?,
-              }
+          - left: { de: Wann wurde die Meldung geschrieben?, en: When was the news item written? }
             right: { de: Aktualität, en: up to date }
         distractors:
           - { de: Länge, en: length }
@@ -149,7 +147,7 @@ blocks:
             correct: false
             info:
               de: Anzeigen sind bezahlte Werbung. Sie stehen oben, weil jemand dafür bezahlt hat, nicht weil sie stimmen.
-              en: Ads are paid advertising. They are at the top because someone paid for it, not because they are true.
+              en: Ads are paid advertising. They are at the top because someone paid for them, not because they are true.
           - text:
               { de: ein Video eines unbekannten Kontos ohne Datum, en: a video from an unknown account with no date }
             correct: false

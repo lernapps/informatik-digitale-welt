@@ -17,7 +17,7 @@ blocks:
         text:
           de: |
             Auf den Seiten davor ging es um Nachrichten. Jetzt geht es um das Gerät selbst. Du weißt schon, dass ein
-            Handy aus Prozessor, Speicher, Bildschirm und Akku besteht. Nach dieser Seite kannst du beschreiben, wie
+            Handy einen Prozessor, Speicher und Ein- und Ausgabegeräte wie den Bildschirm hat. In diesen Teilen stecken Rohstoffe. Nach dieser Seite kannst du beschreiben, wie
             Herstellung, Nutzung und Entsorgung die Umwelt belasten, und das mit Papier vergleichen.
 
             **Mia:** Mein Handy ist runtergefallen, der Bildschirm hat einen Sprung. 😩
@@ -27,7 +27,7 @@ blocks:
             **Jona:** In den Müll? Da sind doch Rohstoffe drin.
           en: |
             The pages before were about messages. Now it is about the device itself. You already know that a phone is
-            made of a processor, memory, a screen and a battery. After this page you can describe how making, using
+            has a processor, memory and input and output devices such as the screen. These parts contain raw materials. After this page you can describe how making, using
             and disposing of it affect the environment, and compare that with paper.
 
             **Mia:** My phone fell down, the screen has a crack. 😩
@@ -35,22 +35,18 @@ blocks:
             **Ali:** Buy a new one, the old one goes in the bin!
 
             **Jona:** In the bin? There are raw materials in it.
-      - type: ordering
-        id: lebensweg-ordnen
+      - type: true-false
+        id: laden-groesste-last
         text:
-          de: Welchen Weg geht ein Handy? Bring die Stationen in die richtige Reihenfolge.
-          en: What path does a phone take? Put the stations in the right order.
-        items:
-          - { de: Rohstoffe aus Gestein gewinnen, en: getting raw materials from rock }
-          - { de: Das Handy in einer Fabrik herstellen, en: making the phone in a factory }
-          - { de: Das Handy nutzen und laden, en: using and charging the phone }
-          - { de: Das Handy zurückgeben und verwerten, en: returning and recycling the phone }
+          de: Beim Smartphone belastet das Laden die Umwelt mehr als alles andere im Lebensweg.
+          en: With a smartphone, charging affects the environment more than anything else in its life cycle.
+        answer: false
         hint:
-          de: Was muss es geben, bevor eine Fabrik etwas bauen kann?
-          en: What has to exist before a factory can build something?
+          de: Was muss passieren, bevor du ein Handy überhaupt laden kannst?
+          en: What has to happen before you can charge a phone at all?
         explanation:
-          de: Jedes Gerät beginnt mit Rohstoffen, wird hergestellt, genutzt und am Ende im besten Fall zurückgegeben, damit die Rohstoffe wieder genutzt werden.
-          en: Every device starts with raw materials, is made, used and at the end ideally returned, so that the raw materials can be used again.
+          de: Die größten Umweltwirkungen verursacht beim Smartphone die Herstellung. Darum zählt, wie lange du ein Gerät nutzt.
+          en: Making a smartphone causes the biggest environmental impact. That is why how long you use a device matters.
   - type: section
     id: idee
     title:
@@ -65,8 +61,8 @@ blocks:
           de: "Vier Kästen mit Pfeilen von links nach rechts: ein Berg mit Gestein und Spitzhacke, eine Fabrik mit Schornstein, ein Smartphone am Ladekabel, eine grüne Sammeltonne mit Kreislaufpfeilen."
           en: "Four boxes with arrows from left to right: a mountain with rock and a pickaxe, a factory with a chimney, a smartphone on a charging cable, a green collection bin with recycling arrows."
         caption:
-          de: Die vier Stationen im Leben eines Smartphones. Das Bild zeigt die Reihenfolge, keine Mengen.
-          en: The four stations in a smartphone's life. The picture shows the order, not amounts.
+          de: Die vier Stationen im Leben eines Smartphones. Station 4 ist die Sammelstelle, nicht der Hausmüll. Das Bild zeigt die Reihenfolge, keine Mengen.
+          en: The four stations in a smartphone's life. Station 4 is the collection point, not the household rubbish. The picture shows the order, not amounts.
         labels:
           - { x: 12.3, y: 9, text: { de: Rohstoffe, en: raw materials } }
           - { x: 37.7, y: 9, text: { de: Herstellung, en: making } }
@@ -80,10 +76,11 @@ blocks:
             ein gebrauchtes zu kaufen.
 
             Bei der **Nutzung** braucht das Handy Strom, und auch Videos und Nachrichten im Netz laufen über
-            Rechenzentren, die Strom brauchen.
+            Rechenzentren, die Strom brauchen. Ein altes Handy bekommt irgendwann keine Sicherheits-Updates mehr und ist dann
+            leichter angreifbar.
 
             Am Ende gehört ein Handy **nie in den Hausmüll**. Es enthält Rohstoffe wie Kupfer, Aluminium und Gold. Du
-            kannst es kostenlos beim Wertstoffhof abgeben, viele Geschäfte nehmen es zurück. Lösch vorher deine Daten.
+            kannst es kostenlos beim Wertstoffhof, der Sammelstelle deiner Stadt, abgeben, viele Geschäfte nehmen es zurück. Lösch vorher deine Daten.
             2021 wurden in Deutschland aber nur 38,6 % der alten Elektrogeräte gesammelt, Ziel waren 65 %.
           en: |
             According to the German Environment Agency, **making** a smartphone causes the biggest environmental
@@ -91,10 +88,11 @@ blocks:
             repaired or buying a used one.
 
             During **use** the phone needs electricity, and videos and messages online also run through data centres
-            that need electricity.
+            that need electricity. At some point an old phone no longer gets security updates and is then easier
+            to attack.
 
             At the end a phone **never** belongs **in the household rubbish**. It contains raw materials such as
-            copper, aluminium and gold. You can hand it in for free at a recycling centre, and many shops take it
+            copper, aluminium and gold. You can hand it in for free at a recycling centre, your town's collection point, and many shops take it
             back. Delete your data first. But in 2021 only 38.6 % of old electrical devices in Germany were collected;
             the target was 65 %.
       - type: note
@@ -112,18 +110,6 @@ blocks:
       de: Übung
       en: Practice
     blocks:
-      - type: true-false
-        id: laden-groesste-last
-        text:
-          de: Beim Smartphone belastet das Laden die Umwelt mehr als alles andere im Lebensweg.
-          en: With a smartphone, charging affects the environment more than anything else in its life cycle.
-        answer: false
-        hint:
-          de: Welche Station nennt das Umweltbundesamt?
-          en: Which station does the German Environment Agency name?
-        explanation:
-          de: Die größten Umweltwirkungen verursacht beim Smartphone die Herstellung. Darum zählt, wie lange du ein Gerät nutzt.
-          en: Making a smartphone causes the biggest environmental impact. That is why how long you use a device matters.
       - type: multiple-choice
         id: altes-handy
         text:

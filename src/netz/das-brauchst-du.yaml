@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Das brauchst du hier
-  en: What you need here
+  de: Das brauchst du fürs Netz
+  en: What you need for going online
 description:
   de: "Kurz wiederholt: Internetdienste, wie eine Webseite abgerufen wird und die Bestandteile eines Computers."
   en: "A short recap: internet services, how a web page is loaded and the parts of a computer."
@@ -20,7 +20,7 @@ blocks:
             Kapitel geht es darum, wie Jona, Selin, Mia, Tom, Ben, Ali und Lea im Netz kommunizieren, Gefahren
             erkennen und Nachrichten prüfen. Am Ende geht es um das Gerät selbst: Was kostet ein Handy die Umwelt?
           en: |
-            Class 7b writes to each other every day: in the class chat, by email and on social networks. This chapter
+            The children in class 7b write to each other every day: in the class chat, by email and on social networks. This chapter
             is about how Jona, Selin, Mia, Tom, Ben, Ali and Lea communicate online, spot dangers and check messages.
             At the end it is about the device itself: what does a phone cost the environment?
   - type: section
@@ -79,5 +79,5 @@ blocks:
           en: A web page is stored on a web server. The browser requests it, and the server sends it back.
       - type: text
         text:
-          de: "Jetzt geht es los: Ali hat bald Geburtstag und will die Klasse einladen. Aber auf welchem Weg?"
+          de: "Jetzt geht es los: Ali hat bald Geburtstag und will die Klasse zur Party einladen. Aber auf welchem Weg?"
           en: "Now it starts: Ali's birthday is coming up, and Ali wants to invite the class. But which way?"
