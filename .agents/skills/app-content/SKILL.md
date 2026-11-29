@@ -56,7 +56,7 @@ Kapitel `daten` „Meine Daten gehören mir“ (7-8), in dieser Reihenfolge:
    Aufgabe), Datenspur, `definition` personenbezogene Daten, „zusammen verraten Angaben mehr“, Merke zum Ort im Foto
    (Ausschalten erst auf der nächsten Seite). Übungen: `ohne-nachname` (true-false, Einstieg),
    `welche-personenbezogen` (multiple-choice), `wie-bekam-die-app` (matching mit Distraktor),
-   `wie-viele-gesammelt` (number, Datenspur als `material`, Fehler 5 und 8), `zusammen-mehr` (single-choice, Ben in neuem Zusammenhang). Die Übungen nutzen
+   `ohne-standort` (number: Standort der Karten-App aus, wie viele bleiben? 6; Fehler 7 und 5; Datenspur als `material`), `zusammen-mehr` (single-choice, Bens Training: regelmäßige Orte und Zeiten verraten Gewohnheiten). Die Übungen nutzen
    andere Angaben als das Bild, damit das Bild keine Lösung zeigt.
 
 Geplant, nicht gebaut: Kapitel `daten` weitere Seiten (eigene-daten-schuetzen,
@@ -168,8 +168,10 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
   durch Farbe allein. Die Anzeige kann den Fall, einen Zeiger und die Gründe dafür und dagegen zeigen.
 - **Datenspur** (`src/images/datenspur.svg`, ab Kapitel 2, `labelled-figure`, keine Komponente): links Selin (def
   `#selin`), rechts acht Fußspuren in zwei Reihen (1–4 oben, 5–8 unten), jede eine Angabe. Das Zeichen in der Spur
-  zeigt, wie die Angabe entstand: blauer Kreis #2f5fb3 = selbst eingetippt, oranges Quadrat #a4500f = selbst
-  geteilt, grünes Dreieck #23704a = beim Nutzen gesammelt. Die Angaben stehen in der Legende der Seite, nie im Bild.
+  zeigt, wie die Angabe entstand: blauer Kreis #2f5fb3 = ins eigene Konto oder Profil eingetippt, braunes Quadrat
+  #a4500f = geteilt, damit andere es sehen (Foto, Nachricht, Kommentar), grünes Dreieck #23704a = beim Nutzen
+  gesammelt. Die Zehen zeigen nach rechts; die Nummern sind die Reihenfolge von Selins Liste, die Bildunterschrift
+  nennt den Schlüssel der Zeichen. Die Angaben stehen in der Legende der Seite, nie im Bild.
   Unten rechts bleibt Platz für das Lizenz-Abzeichen (viewBox 520 × 340).
 
 ## Sources
@@ -213,4 +215,6 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
 - Geschmack („schön“, „cool“, „mag die Farbe nicht“) zählt nie; ein Wunsch der Beteiligten („Die Klasse wünscht
   sich …“) zählt dafür, wiegt aber wenig. Beispiel und Aufgaben müssen das gleich behandeln (Fachprüfung).
 - Nicht „für alles brauchst du Erlaubnis“ schreiben: Die Ausnahme für den Unterricht (§ 60a) gilt auch für Seite 2.
+- Lernenden-Prüfung Datenspur: Eine Übung darf nicht dieselben Angaben abfragen, die ein Bild der Seite schon
+  zeigt; ein Zählen im Bild ist nur Abhaken, besser eine Frage mit einem Schritt mehr (was bleibt, wenn …).
 - Ein Foto ist „geschützt“; nicht jedes Foto ist ein Werk im Sinn von § 2, einfache Fotos schützt § 72 als Lichtbilder.
