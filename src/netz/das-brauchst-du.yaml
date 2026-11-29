@@ -1,0 +1,83 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Kurz wiederholt: Internetdienste, wie eine Webseite abgerufen wird und die Bestandteile eines Computers."
+  en: "A short recap: internet services, how a web page is loaded and the parts of a computer."
+recap: [informatik/internetdienste, informatik/webseite-abrufen, informatik/computer-bestandteile]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die 7b ist online
+      en: Class 7b is online
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Klasse 7b schreibt sich jeden Tag: im Klassenchat, per E-Mail und in sozialen Netzwerken. In diesem
+            Kapitel geht es darum, wie Jona, Selin, Mia, Tom, Ben, Ali und Lea im Netz kommunizieren, Gefahren
+            erkennen und Nachrichten prüfen. Am Ende geht es um das Gerät selbst: Was kostet ein Handy die Umwelt?
+          en: |
+            Class 7b writes to each other every day: in the class chat, by email and on social networks. This chapter
+            is about how Jona, Selin, Mia, Tom, Ben, Ali and Lea communicate online, spot dangers and check messages.
+            At the end it is about the device itself: what does a phone cost the environment?
+  - type: section
+    id: idee
+    title:
+      de: Kannst du das schon?
+      en: Can you do this already?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Dafür brauchst du drei Dinge aus anderen Apps. Prüfe dich kurz selbst:
+
+            - **Internetdienste und Protokolle:** Ich kann Dienste des Internets wie das World Wide Web und E-Mail
+              unterscheiden und erklären, dass sie nach festen Regeln (Protokollen) kommunizieren.
+              [Internetdienste](https://lernapps.net/informatik-internet/webseite/dienste/)
+            - **Abruf einer Webseite:** Ich kann beschreiben, was passiert, wenn ein Browser eine Webseite von einem
+              Webserver abruft. [Abruf einer Webseite](https://lernapps.net/informatik-internet/webseite/abruf/)
+            - **Bestandteile eines Computers:** Ich kann die wichtigsten Bestandteile eines Computers wie Prozessor,
+              Arbeitsspeicher, Festspeicher sowie Ein- und Ausgabegeräte benennen und ihre Aufgaben beschreiben.
+              [Bestandteile](https://lernapps.net/informatik-computer/innen/bestandteile/)
+          en: |
+            For this you need three things from other apps. Check yourself quickly:
+
+            - **Internet services and protocols:** I can tell internet services such as the World Wide Web and email
+              apart, and explain that they communicate by fixed rules (protocols).
+              [Internet services](https://lernapps.net/informatik-internet/en/webseite/dienste/)
+            - **How a web page is loaded:** I can describe what happens when a browser loads a web page from a web
+              server. [Loading a web page](https://lernapps.net/informatik-internet/en/webseite/abruf/)
+            - **Computer components:** I can name the main parts of a computer, such as the processor, memory,
+              storage and input and output devices, and describe what they do.
+              [Components](https://lernapps.net/informatik-computer/en/innen/bestandteile/)
+      - type: single-choice
+        id: wer-liefert-webseite
+        text:
+          de: Mia öffnet die Webseite der Schule. Woher kommt die Seite?
+          en: Mia opens the school's web page. Where does the page come from?
+        options:
+          - text: { de: von einem Webserver im Internet, en: from a web server on the internet }
+            correct: true
+            info:
+              de: Der Browser fragt beim Webserver an, und der schickt die Seite zurück.
+              en: The browser asks the web server, and the server sends the page back.
+          - text: { de: aus dem Festspeicher von Mias Handy, en: from the storage of Mia's phone }
+            correct: false
+            info:
+              de: Auf dem Handy liegt die Seite nicht von Anfang an. Der Browser holt sie erst aus dem Netz.
+              en: The page is not on the phone to begin with. The browser first fetches it from the network.
+          - text: { de: vom Handy der Schulleitung, en: from the head teacher's phone }
+            correct: false
+            info:
+              de: Webseiten liegen auf Webservern, die immer erreichbar sind, nicht auf einem Handy.
+              en: Web pages are stored on web servers that can always be reached, not on a phone.
+        explanation:
+          de: Eine Webseite liegt auf einem Webserver. Der Browser ruft sie ab, und der Server schickt sie zurück.
+          en: A web page is stored on a web server. The browser requests it, and the server sends it back.
+      - type: text
+        text:
+          de: "Jetzt geht es los: Ali hat bald Geburtstag und will die Klasse einladen. Aber auf welchem Weg?"
+          en: "Now it starts: Ali's birthday is coming up, and Ali wants to invite the class. But which way?"

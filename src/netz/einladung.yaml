@@ -1,0 +1,214 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Alis Einladung
+  en: Ali's invitation
+description:
+  de: "Digitale Kommunikation: E-Mail, Messenger-Gruppe und soziales Netzwerk nach Chancen und Risiken vergleichen."
+  en: "Digital communication: comparing email, messenger groups and social networks by their opportunities and risks."
+competencies: [digitale-kommunikation]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wie lädt Ali ein?
+      en: How does Ali invite people?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Du weißt schon, dass E-Mail und Web verschiedene Dienste im Internet sind. Nach dieser Seite kannst du
+            E-Mail, Messenger und soziale Netzwerke nach Chancen und Risiken vergleichen.
+
+            **Ali:** Party am Samstag um 15 Uhr bei mir, Birkenweg 7! Wie lade ich am besten alle ein?
+
+            **Ben:** Mach einfach einen Beitrag für alle, dann sieht es jeder.
+
+            **Mia:** Jeder? Auch Leute, die du gar nicht kennst?
+          en: |
+            You already know that email and the web are different internet services. After this page you can compare
+            email, messengers and social networks by their opportunities and risks.
+
+            **Ali:** Party on Saturday at 3 pm at my place, Birkenweg 7! What's the best way to invite everyone?
+
+            **Ben:** Just make a post for everyone, then everybody sees it.
+
+            **Mia:** Everybody? Even people you don't know at all?
+      - type: single-choice
+        id: nur-die-klasse
+        text:
+          de: Ali will, dass nur die 7b die Adresse erfährt. Welcher Weg passt dafür am wenigsten?
+          en: Ali wants only class 7b to learn the address. Which way suits this least?
+        options:
+          - text: { de: ein Beitrag im sozialen Netzwerk für alle, en: a public post on a social network }
+            correct: true
+            info:
+              de: Einen öffentlichen Beitrag können auch Fremde sehen. Die Adresse wäre dann nicht nur in der Klasse.
+              en: Strangers can see a public post too. Then the address would not stay in the class.
+          - text: { de: eine Nachricht in der Klassengruppe, en: a message in the class group }
+            correct: false
+            info:
+              de: In der Gruppe sind nur die Mitglieder der 7b. Das passt, solange niemand weiterleitet.
+              en: Only members of class 7b are in the group. That works as long as nobody forwards it.
+          - text: { de: eine E-Mail an jedes Kind der Klasse, en: an email to each child in the class }
+            correct: false
+            info:
+              de: Die E-Mail geht nur an die Adressen, die Ali eintippt. Das ist mühsam, aber genau.
+              en: The email only goes to the addresses Ali types in. That is more work, but exact.
+        explanation:
+          de: Ein öffentlicher Beitrag erreicht viele, auch Fremde. Für eine Adresse ist das zu viel.
+          en: A public post reaches many people, strangers too. That is too many for an address.
+  - type: section
+    id: idee
+    title:
+      de: Drei Wege im Vergleich
+      en: Three ways compared
+    blocks:
+      - type: text
+        text:
+          de: |
+            Bei jedem Weg helfen zwei Fragen: **Wer kann mitlesen?** Und **wie leicht wird es weitergegeben?** Was
+            einmal im Netz ist, kannst du schwer zurückholen.
+          en: |
+            For every way, two questions help: **who can read along?** And **how easily is it passed on?** Once
+            something is online, it is hard to get back.
+      - type: table
+        caption:
+          de: E-Mail, Messenger-Gruppe und öffentlicher Beitrag
+          en: Email, messenger group and public post
+        header:
+          - { de: Weg, en: Way }
+          - { de: Chance, en: Opportunity }
+          - { de: Risiko, en: Risk }
+        rowHeaders: true
+        rows:
+          - - { de: E-Mail, en: email }
+            - {
+                de: "Geht nur an die Adressen, die du eintippst. Gut für lange Texte und Anhänge.",
+                en: "Goes only to the addresses you type in. Good for long texts and attachments.",
+              }
+            - { de: "Eine falsche Adresse, und Fremde lesen mit.", en: "One wrong address, and strangers read along." }
+          - - { de: Messenger-Gruppe, en: messenger group }
+            - {
+                de: Schnell. Alle Mitglieder lesen sofort mit und können antworten.,
+                en: Fast. All members read it at once and can reply.,
+              }
+            - {
+                de: Jedes Mitglied kann weiterleiten. Wichtiges geht zwischen vielen Nachrichten unter.,
+                en: Every member can forward it. Important things get lost among many messages.,
+              }
+          - - { de: "öffentlicher Beitrag im sozialen Netzwerk", en: "public post on a social network" }
+            - { de: Erreicht sehr viele auf einmal., en: Reaches a great many people at once. }
+            - {
+                de: "Auch Fremde sehen ihn, teilen ihn weiter und finden ihn noch lange.",
+                en: "Strangers see it too, share it on and can find it for a long time.",
+              }
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: wer-sieht-es
+        text:
+          de: "Ordne die Wege danach, wie viele Menschen die Nachricht sehen können: von wenigen zu vielen."
+          en: "Put the ways in order of how many people can see the message: from few to many."
+        items:
+          - { de: E-Mail an eine Person, en: email to one person }
+          - { de: Nachricht in der Klassengruppe, en: message in the class group }
+          - { de: öffentlicher Beitrag im sozialen Netzwerk, en: public post on a social network }
+        hint:
+          de: Wer kann bei jedem Weg mitlesen?
+          en: Who can read along with each way?
+        explanation:
+          de: Die E-Mail erreicht nur die eingetippte Adresse, die Gruppe ihre Mitglieder, der öffentliche Beitrag alle.
+          en: The email reaches only the address typed in, the group its members, and the public post everyone.
+      - type: matching
+        id: weg-eigenschaft
+        text:
+          de: Was passt zu welchem Weg? Ordne zu.
+          en: What goes with which way? Match them.
+        pairs:
+          - left: { de: E-Mail, en: email }
+            right: { de: kommt nur bei den eingetippten Adressen an, en: only arrives at the addresses typed in }
+          - left: { de: Messenger-Gruppe, en: messenger group }
+            right: { de: alle Mitglieder lesen sofort mit, en: all members read along at once }
+          - left: { de: öffentlicher Beitrag, en: public post }
+            right: { de: auch Fremde können ihn finden, en: strangers can find it too }
+        distractors:
+          - { de: verschwindet nach dem Lesen von selbst, en: disappears by itself after reading }
+        hint:
+          de: Denk an die Spalte „Chance“ und „Risiko“ in der Tabelle.
+          en: Think of the columns “Opportunity” and “Risk” in the table.
+        explanation:
+          de: Jeder Weg hat eine eigene Reichweite. Eine Nachricht verschwindet nicht von selbst, auch wenn es so aussieht. Jemand kann sie vorher speichern.
+          en: Each way has its own reach. A message does not disappear by itself, even if it looks like it. Someone can save it first.
+      - type: vue-component
+        component: UrteilAufgabe
+        props:
+          fall:
+            de: "Fall: Ali lädt mit einem öffentlichen Beitrag ein, mit Adresse und Uhrzeit."
+            en: "Case: Ali invites people with a public post, with the address and time."
+          stufen:
+            - { de: geht nicht, en: not okay }
+            - { de: eher nicht, en: mostly not }
+            - { de: kommt darauf an, en: it depends }
+            - { de: eher okay, en: mostly okay }
+            - { de: ist okay, en: okay }
+          gruende:
+            - text:
+                de: Fremde erfahren, wo Ali wohnt und wann dort gefeiert wird.
+                en: Strangers find out where Ali lives and when the party is.
+              zaehlt: dagegen
+              warum:
+                de: Wer kann einen öffentlichen Beitrag sehen?
+                en: Who can see a public post?
+            - text:
+                de: Der Beitrag lässt sich weiterteilen und schwer zurückholen.
+                en: The post can be shared on and is hard to get back.
+              zaehlt: dagegen
+              warum:
+                de: Was passiert mit einem Beitrag, wenn ihn jemand teilt?
+                en: What happens to a post when someone shares it?
+            - text:
+                de: Alle Kinder der 7b sehen die Einladung auf einmal.
+                en: All the children in class 7b see the invitation at once.
+              zaehlt: dafuer
+              warum:
+                de: Ist es ein Vorteil, wenn die ganze Klasse die Einladung schnell bekommt?
+                en: Is it an advantage if the whole class gets the invitation quickly?
+            - text:
+                de: Der Beitrag hat ein schönes Bild.
+                en: The post has a nice picture.
+              zaehlt: nicht
+              warum:
+                de: Sagt das Bild etwas darüber, wer die Adresse sieht?
+                en: Does the picture say anything about who sees the address?
+          erlaubt: [1, 2]
+          gruendeTitel: { de: "Wie zählt jeder Grund?", en: "How does each reason count?" }
+          skalaTitel: { de: "Dein Urteil zu Alis Fall", en: "Your judgement on Ali's case" }
+          dafuer: { de: zählt dafür, en: counts for }
+          dagegen: { de: zählt dagegen, en: counts against }
+          nicht: { de: zählt nicht, en: does not count }
+          positionFalsch:
+            de: "Die Gründe stimmen. Stufe {stufe} „{wort}“ passt aber nicht dazu: Fremde erfahren Alis Adresse, und der Beitrag lässt sich kaum zurückholen. Wiegt das schnelle Einladen das auf?"
+            en: "The reasons are right. But step {stufe} “{wort}” does not fit them: strangers learn Ali's address, and the post can hardly be taken back. Does quick inviting make up for that?"
+          fehltGrund: { de: Ordne noch jeden Grund ein., en: Sort every reason first. }
+          fehltStufe: { de: Wähle noch eine Stufe auf der Skala., en: Choose a step on the scale first. }
+        examples:
+          accepted:
+            - { answer: { stufe: 1, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 2, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 4, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 2, einordnung: [dagegen, nicht, dafuer, nicht] }, seed: 1 }
+      - type: text
+        text:
+          de: |
+            Erklär dein Urteil jemandem neben dir. Ali lädt am Ende in der Klassengruppe ein.
+
+            Kurz danach bekommt Lea vier seltsame Nachrichten. Welche davon sind gefährlich?
+          en: |
+            Explain your judgement to someone next to you. In the end, Ali invites people in the class group.
+
+            Shortly afterwards, Lea gets four strange messages. Which of them are dangerous?

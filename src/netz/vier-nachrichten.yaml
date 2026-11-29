@@ -1,0 +1,317 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Vier Nachrichten an Lea
+  en: Four messages to Lea
+description:
+  de: "Gefahren im Netz erkennen: Phishing, Abofalle, falsches Profil und Cybermobbing, und wie du dich schützt."
+  en: "Spotting online dangers: phishing, subscription traps, fake profiles and cyberbullying, and how to protect yourself."
+competencies: [gefahren-im-netz]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Seltsame Post
+      en: Strange messages
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf der Seite davor hast du Wege verglichen, auf denen Nachrichten reisen. Nach dieser Seite kannst du
+            Gefahren im Netz erkennen und weißt, wie du dich verhältst.
+
+            **Lea:** Ich hab heute vier komische Nachrichten bekommen. 😕
+
+            1. Eine E-Mail von „Kundenservice“, Absender-Domain spielkonto-hilfe.example: „Sehr geehrter Kunde, Ihr Konto
+               wird in 24 Stunden gesperrt. Bestätigen Sie jetzt Ihr Passwort über diesen Link.“
+            2. Eine SMS: „Glückwunsch, du hast gewonnen! Tippe hier und hol dir deinen Preis.“
+            3. Von „Kim, 13“, einem Profil, das Lea nicht kennt: „Du bist echt nett. Schick mir ein Foto von dir?
+               Sag's aber niemandem.“
+            4. In einer Gruppe machen sich seit Wochen drei Kinder über Ben lustig.
+          en: |
+            On the page before, you compared ways in which messages travel. After this page you can spot online
+            dangers and know what to do.
+
+            **Lea:** I got four weird messages today. 😕
+
+            1. An email from “Customer service”, sender domain spielkonto-hilfe.example: “Dear customer, your account will
+               be blocked in 24 hours. Confirm your password now using this link.”
+            2. A text message: “Congratulations, you've won! Tap here to get your prize.”
+            3. From “Kim, 13”, a profile Lea does not know: “You're really nice. Send me a photo of you? But don't
+               tell anyone.”
+            4. In a group, three children have been making fun of Ben for weeks.
+      - type: single-choice
+        id: was-ist-seltsam
+        text:
+          de: Was ist an der E-Mail vom „Kundenservice“ am verdächtigsten?
+          en: What is most suspicious about the email from “Customer service”?
+        options:
+          - text:
+              {
+                de: Sie droht mit einer Sperre und will das Passwort.,
+                en: It threatens to block the account and asks for the password.,
+              }
+            correct: true
+            info:
+              de: Druck und die Frage nach dem Passwort sind typische Zeichen für einen Betrug. Ein echter Anbieter fragt so nicht.
+              en: Pressure and asking for the password are typical signs of a scam. A real provider does not ask like this.
+          - text: { de: Sie kommt am Nachmittag., en: It arrives in the afternoon. }
+            correct: false
+            info:
+              de: Die Uhrzeit sagt nichts darüber, ob eine Nachricht echt ist.
+              en: The time says nothing about whether a message is real.
+          - text: { de: Sie ist auf Deutsch geschrieben., en: It is written in German. }
+            correct: false
+            info:
+              de: Echte und falsche Nachrichten gibt es in jeder Sprache. Die Sprache verrät hier nichts.
+              en: Real and fake messages exist in every language. The language gives nothing away here.
+        explanation:
+          de: Wer Druck macht und nach dem Passwort fragt, will meist an dein Konto. Echte Anbieter fragen nie per E-Mail nach dem Passwort.
+          en: Someone who puts on pressure and asks for your password usually wants your account. Real providers never ask for your password by email.
+  - type: section
+    id: idee
+    title:
+      de: Erkennen und richtig handeln
+      en: Spot it and act right
+    blocks:
+      - type: table
+        caption:
+          de: Vier Gefahren, woran du sie erkennst und was du tust
+          en: Four dangers, how to spot them and what to do
+        header:
+          - { de: Gefahr, en: Danger }
+          - { de: Woran du sie erkennst, en: How to spot it }
+          - { de: Was du tust, en: What to do }
+        rowHeaders: true
+        rows:
+          - - { de: Phishing, en: phishing }
+            - {
+                de: "allgemeine Anrede, Zeitdruck oder Drohung, Link zum Eingeben von Daten",
+                en: "general greeting, time pressure or threat, link for entering data",
+              }
+            - {
+                de: "nicht klicken, nichts eingeben; im echten Konto selbst nachsehen",
+                en: "don't click, enter nothing; check in your real account yourself",
+              }
+          - - { de: Abofalle, en: subscription trap }
+            - { de: "Gewinn oder Gratis-Angebot, ein Tippen genügt", en: "a prize or free offer, one tap is enough" }
+            - {
+                de: "nicht tippen; mit den Eltern eine Drittanbietersperre einrichten",
+                en: "don't tap; set up a third-party billing block with your parents",
+              }
+          - - { de: falsches Profil, en: fake profile }
+            - {
+                de: "unbekannt, sehr nett, will Fotos, ein Treffen oder ein Geheimnis",
+                en: "unknown, very nice, wants photos, a meeting or a secret",
+              }
+            - {
+                de: "Kontakt abbrechen, blockieren und melden, einer Vertrauensperson erzählen",
+                en: "break off contact, block and report, tell someone you trust",
+              }
+          - - { de: Cybermobbing, en: cyberbullying }
+            - {
+                de: "jemand wird über längere Zeit beleidigt, bloßgestellt oder ausgeschlossen",
+                en: "someone is insulted, shown up or left out over a long time",
+              }
+            - {
+                de: "nicht zurückschreiben, Bildschirmfotos als Beweis, blockieren und melden, Erwachsenen Bescheid sagen",
+                en: "don't write back, take screenshots as proof, block and report, tell adults",
+              }
+      - type: definition
+        term:
+          de: Phishing
+          en: phishing
+        explanation:
+          de: Eine gefälschte Nachricht oder Seite soll dich dazu bringen, Passwörter oder andere Daten preiszugeben.
+          en: A fake message or page tries to get you to give away passwords or other data.
+      - type: definition
+        term:
+          de: Drittanbietersperre
+          en: third-party billing block
+        explanation:
+          de: Eine Sperre beim Mobilfunkanbieter. Fremde Firmen können dann nichts mehr über die Handyrechnung abrechnen. Käufe im App-Store stoppt sie nicht.
+          en: A block set up with the mobile phone provider. Other companies can then no longer charge anything to the phone bill. It does not stop purchases in the app store.
+      - type: note
+        title:
+          de: Hilfe holen
+          en: Getting help
+        blocks:
+          - type: text
+            text:
+              de: "Du musst so etwas nicht allein lösen. Sprich mit deinen Eltern, einer Lehrerin oder einem Lehrer. Die Nummer gegen Kummer erreichst du kostenlos und anonym unter 116 111. Ein zusätzlicher Code beim Anmelden (Zwei-Faktor-Anmeldung) schützt dein Konto, auch wenn jemand dein Passwort hat."
+              en: "You don't have to sort this out alone. Talk to your parents or a teacher. In Germany, the “Nummer gegen Kummer” helpline is free and anonymous on 116 111. An extra code when you sign in (two-factor sign-in) protects your account, even if someone has your password."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: nachricht-gefahr
+        text:
+          de: Welche Gefahr steckt in welcher Nachricht? Ordne zu.
+          en: Which danger is in which message? Match them.
+        pairs:
+          - left:
+              {
+                de: "„Dein Paket wartet. Gib hier deine Bankdaten ein.“",
+                en: "“Your parcel is waiting. Enter your bank details here.”",
+              }
+            right: { de: Phishing, en: phishing }
+          - left:
+              {
+                de: "„Gratis-Klingelton! Nur Handynummer eingeben.“",
+                en: "“Free ringtone! Just enter your phone number.”",
+              }
+            right: { de: Abofalle, en: subscription trap }
+          - left:
+              {
+                de: Ein fremdes Konto nutzt Fotos von Selin und schreibt der Klasse.,
+                en: An unknown account uses photos of Selin and writes to the class.,
+              }
+            right: { de: falsches Profil, en: fake profile }
+          - left:
+              {
+                de: Seit Wochen posten Kinder gemeine Bilder von Tom.,
+                en: For weeks children have been posting nasty pictures of Tom.,
+              }
+            right: { de: Cybermobbing, en: cyberbullying }
+        distractors:
+          - { de: Schadsoftware, en: malware }
+        hint:
+          de: "Frag bei jeder Nachricht: Will sie Daten, Geld, Nähe, oder trifft sie jemanden immer wieder?"
+          en: "For each message ask: does it want data, money, closeness, or does it hurt someone again and again?"
+        explanation:
+          de: Phishing will Daten, eine Abofalle Geld, ein falsches Profil gibt sich als jemand anderes aus, Cybermobbing verletzt jemanden über längere Zeit.
+          en: Phishing wants data, a subscription trap wants money, a fake profile pretends to be someone else, and cyberbullying hurts someone over a long time.
+      - type: multiple-choice
+        id: was-hilft-ben
+        text:
+          de: Ben wird in der Gruppe gemobbt. Was hilft Ben?
+          en: Ben is being bullied in the group. What helps Ben?
+        options:
+          - text: { de: Bildschirmfotos der Nachrichten machen, en: taking screenshots of the messages }
+            correct: true
+            info:
+              de: Bildschirmfotos sind Beweise. Damit können Erwachsene und die Plattform helfen.
+              en: Screenshots are proof. With them, adults and the platform can help.
+          - text: { de: einem Erwachsenen davon erzählen, en: telling an adult about it }
+            correct: true
+            info:
+              de: Erwachsene wie Eltern oder Frau Berg können eingreifen. Ben muss das nicht allein schaffen.
+              en: Adults such as parents or Ms Berg can step in. Ben does not have to manage this alone.
+          - text: { de: die Kinder blockieren und melden, en: blocking and reporting the children }
+            correct: true
+            info:
+              de: Blockieren stoppt neue Nachrichten. Melden zeigt der Plattform, was passiert.
+              en: Blocking stops new messages. Reporting shows the platform what is happening.
+          - text: { de: genauso gemein zurückschreiben, en: writing back just as nastily }
+            correct: false
+            info:
+              de: Das macht den Streit meist größer. Besser nicht antworten.
+              en: That usually makes the fight bigger. Better not to reply.
+          - text: { de: alles löschen und niemandem etwas sagen, en: deleting everything and telling nobody }
+            correct: false
+            info:
+              de: Dann fehlen die Beweise, und niemand kann helfen.
+              en: Then the proof is gone, and nobody can help.
+        explanation:
+          de: Bei Cybermobbing helfen Beweise sichern, blockieren und melden und Erwachsene einbeziehen. Zurückschreiben oder schweigen hilft nicht.
+          en: With cyberbullying, saving proof, blocking and reporting, and involving adults help. Writing back or keeping quiet does not.
+      - type: single-choice
+        id: was-sperrt-die-sperre
+        text:
+          de: Leas Eltern richten eine Drittanbietersperre ein. Was bewirkt sie?
+          en: Lea's parents set up a third-party billing block. What does it do?
+        options:
+          - text:
+              {
+                de: Fremde Firmen können nichts mehr über die Handyrechnung abrechnen.,
+                en: Other companies can no longer charge anything to the phone bill.,
+              }
+            correct: true
+            info:
+              de: Genau das sperrt sie. Eine Abofalle per SMS kann dann nicht mehr über die Handyrechnung kassieren.
+              en: That is exactly what it blocks. A text-message subscription trap can then no longer collect money through the phone bill.
+          - text: { de: Sie stoppt alle Käufe im App-Store., en: It stops all purchases in the app store. }
+            correct: false
+            info:
+              de: Käufe im App-Store laufen über einen anderen Weg. Die Sperre hält sie nicht auf.
+              en: App store purchases go another way. The block does not stop them.
+          - text:
+              { de: "Sie kündigt Abos, die schon laufen.", en: "It cancels subscriptions that are already running." }
+            correct: false
+            info:
+              de: Ein laufendes Abo bleibt. Es muss extra gekündigt werden.
+              en: A running subscription stays. It has to be cancelled separately.
+        explanation:
+          de: Die Drittanbietersperre sperrt nur den Bezahlweg über die Handyrechnung. Jeder Mobilfunkanbieter muss sie auf Wunsch einrichten.
+          en: The third-party billing block only blocks payment through the phone bill. Every mobile provider must set it up on request.
+      - type: vue-component
+        component: UrteilAufgabe
+        props:
+          fall:
+            de: "Fall: Lea schickt „Kim, 13“ ein Foto von sich, weil Kim so nett wirkt."
+            en: "Case: Lea sends “Kim, 13” a photo of Lea, because Kim seems so nice."
+          stufen:
+            - { de: geht nicht, en: not okay }
+            - { de: eher nicht, en: mostly not }
+            - { de: kommt darauf an, en: it depends }
+            - { de: eher okay, en: mostly okay }
+            - { de: ist okay, en: okay }
+          gruende:
+            - text:
+                de: Lea weiß nicht, wer wirklich hinter dem Profil steckt.
+                en: Lea does not know who is really behind the profile.
+              zaehlt: dagegen
+              warum:
+                de: Kann jemand im Netz ein falsches Alter und einen falschen Namen angeben?
+                en: Can someone online give a false age and a false name?
+            - text:
+                de: Kim will, dass Lea es niemandem sagt.
+                en: Kim wants Lea to tell nobody.
+              zaehlt: dagegen
+              warum:
+                de: Warum sollte jemand mit guten Absichten ein Geheimnis verlangen?
+                en: Why would someone with good intentions ask for a secret?
+            - text:
+                de: Kim war bisher freundlich.
+                en: Kim has been friendly so far.
+              zaehlt: dafuer
+              warum:
+                de: Spricht Freundlichkeit ein wenig für Kim, auch wenn sie nichts beweist?
+                en: Does friendliness speak a little for Kim, even if it proves nothing?
+            - text:
+                de: Kim hat ein buntes Profilbild.
+                en: Kim has a colourful profile picture.
+              zaehlt: nicht
+              warum:
+                de: Sagt ein Profilbild etwas darüber, wer wirklich schreibt?
+                en: Does a profile picture say anything about who is really writing?
+          erlaubt: [1, 2]
+          gruendeTitel: { de: "Wie zählt jeder Grund?", en: "How does each reason count?" }
+          skalaTitel: { de: "Dein Urteil zu Leas Fall", en: "Your judgement on Lea's case" }
+          dafuer: { de: zählt dafür, en: counts for }
+          dagegen: { de: zählt dagegen, en: counts against }
+          nicht: { de: zählt nicht, en: does not count }
+          positionFalsch:
+            de: "Die Gründe stimmen. Stufe {stufe} „{wort}“ passt aber nicht dazu: Lea kennt Kim nicht, und Kim will ein Geheimnis. Wiegt Freundlichkeit das auf?"
+            en: "The reasons are right. But step {stufe} “{wort}” does not fit them: Lea does not know Kim, and Kim wants a secret. Does friendliness make up for that?"
+          fehltGrund: { de: Ordne noch jeden Grund ein., en: Sort every reason first. }
+          fehltStufe: { de: Wähle noch eine Stufe auf der Skala., en: Choose a step on the scale first. }
+        examples:
+          accepted:
+            - { answer: { stufe: 1, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 2, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 3, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 1, einordnung: [dagegen, dafuer, dafuer, nicht] }, seed: 1 }
+      - type: text
+        text:
+          de: |
+            Erklär dein Urteil jemandem neben dir. Lea bricht den Kontakt ab, blockiert Kim und erzählt es zu Hause.
+
+            Am nächsten Tag geht im Klassenchat eine aufregende Meldung herum. Stimmt sie?
+          en: |
+            Explain your judgement to someone next to you. Lea breaks off contact, blocks Kim and tells someone at home.
+
+            The next day an exciting news item goes round the class chat. Is it true?
