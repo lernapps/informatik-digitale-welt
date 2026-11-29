@@ -51,8 +51,15 @@ Kapitel `daten` „Meine Daten gehören mir“ (7-8), in dieser Reihenfolge:
    `recap: [informatik/information-und-daten, informatik/datensicherung, informatik/sicheres-passwort]`, mit Links
    zu `lernapps.net/informatik-daten-codieren/information/daten/`, `…/informatik-dateien/schuetzen/datensicherung/`
    und `…/schuetzen/passwort/` (en: `/en/` nach dem App-Namen). Übung: `zahl-ohne-deutung`.
+2. `daten/datenspur` (`personenbezogene-daten`, Musterseite Kapitel 2): „Ich kann erklären, was personenbezogene
+   Daten sind, und an Beispielen beschreiben, wo sie gesammelt und genutzt werden.“ Chat (Frau Berg gibt die
+   Aufgabe), Datenspur, `definition` personenbezogene Daten, „zusammen verraten Angaben mehr“, Merke zum Ort im Foto
+   (Ausschalten erst auf der nächsten Seite). Übungen: `ohne-nachname` (true-false, Einstieg),
+   `welche-personenbezogen` (multiple-choice), `wie-bekam-die-app` (matching mit Distraktor),
+   `wie-viele-gesammelt` (number, Datenspur als `material`, Fehler 5 und 8), `zusammen-mehr` (single-choice, Ben in neuem Zusammenhang). Die Übungen nutzen
+   andere Angaben als das Bild, damit das Bild keine Lösung zeigt.
 
-Geplant, nicht gebaut: Kapitel `daten` weitere Seiten (personenbezogene-daten, eigene-daten-schuetzen,
+Geplant, nicht gebaut: Kapitel `daten` weitere Seiten (eigene-daten-schuetzen,
 datenschutz-und-datensicherheit, recht-am-eigenen-bild), Kapitel 3 „Kommunizieren und urteilen im Netz“ (7-8:
 digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-digitaler-geraete), Kapitel 4
 „Recht, Lizenzen und große Datenmengen“ (9-10: datenschutzrecht, daten-in-datenbanken, big-data, lizenzmodelle).
@@ -159,9 +166,11 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
   ≥ 3:1 auf Weiß und auf #1a1a1a, getestet). Jede Stufe hat einen Kreis mit Zahl auf `--page-surface` und das Wort
   darunter auf dem Seitenhintergrund, nie Text auf Farbe. Ein Urteil ist durch Rahmen und Zeiger markiert, nicht
   durch Farbe allein. Die Anzeige kann den Fall, einen Zeiger und die Gründe dafür und dagegen zeigen.
-- **Datenspur** (ab Kapitel 2, Skizze `.vibe/sketches/datenspur.svg`): eine Figur und Fußabdrücke mit je einer
-  Angabe; Farbe und Form je Art (Steckbrief, Posten, Spielen); neue Angaben gestrichelt; Zählung „bekannt: n
-  Angaben“. Wird eine Komponente `Datenspur` mit Texten als Props und einer Liste für `nojs`.
+- **Datenspur** (`src/images/datenspur.svg`, ab Kapitel 2, `labelled-figure`, keine Komponente): links Selin (def
+  `#selin`), rechts acht Fußspuren in zwei Reihen (1–4 oben, 5–8 unten), jede eine Angabe. Das Zeichen in der Spur
+  zeigt, wie die Angabe entstand: blauer Kreis #2f5fb3 = selbst eingetippt, oranges Quadrat #a4500f = selbst
+  geteilt, grünes Dreieck #23704a = beim Nutzen gesammelt. Die Angaben stehen in der Legende der Seite, nie im Bild.
+  Unten rechts bleibt Platz für das Lizenz-Abzeichen (viewBox 520 × 340).
 
 ## Sources
 

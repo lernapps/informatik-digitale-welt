@@ -1,0 +1,290 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Selins Datenspur
+  en: Selin's data trail
+description:
+  de: "Personenbezogene Daten erkennen: Was Selins Apps an einem Tag über sie erfahren und warum Angaben zusammen mehr verraten."
+  en: "Recognising personal data: what Selin's apps find out about her in one day, and why details together give away more."
+competencies: [personenbezogene-daten]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Tag im Klassenchat
+      en: One day in the class chat
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du erklären, was personenbezogene Daten sind, und an Beispielen zeigen, wo Apps
+            sie sammeln. Du brauchst dafür, was du über Daten und Information weißt.
+
+            **Frau Berg:** Aufgabe bis Freitag: Schreibt einen Tag lang auf, welche Angaben eure Apps über euch
+            bekommen.
+
+            **Selin:** Ich mache mit. Ich glaube aber, das sind nicht viele. Meinen Nachnamen kennt keine App.
+
+            **Mia:** Abwarten! 😄
+          en: |
+            After this page you can explain what personal data is, and show with examples where apps collect it. For
+            this you need what you know about data and information.
+
+            **Ms Berg:** Task for Friday: for one day, write down which details your apps get about you.
+
+            **Selin:** I'm in. But I don't think it's many. No app knows my surname.
+
+            **Mia:** Wait and see! 😄
+      - type: true-false
+        id: ohne-nachname
+        text:
+          de: "Selin meint: Ohne meinen Nachnamen weiß keine App, wer ich bin. Stimmt das?"
+          en: "Selin thinks: without my surname, no app knows who I am. Is that true?"
+        answer: false
+        hint:
+          de: Denk an ein Foto von dir. Steht dein Nachname darauf?
+          en: Think of a photo of you. Is your surname on it?
+        explanation:
+          de: Auch ohne Nachnamen kann man herausfinden, wer gemeint ist, zum Beispiel über ein Foto, die Handynummer oder den Ort, an dem du jeden Abend bist.
+          en: Even without a surname, people can find out who is meant, for example from a photo, a phone number or the place where you are every evening.
+  - type: section
+    id: idee
+    title:
+      de: Die Spur eines Tages
+      en: The trail of one day
+    blocks:
+      - type: text
+        text:
+          de: |
+            Am Freitag zeigt Selin ihre Liste als **Datenspur**. Jede Fußspur ist eine Angabe, die eine App an diesem
+            Tag bekommen hat. Das Zeichen in der Spur zeigt, wie die App sie bekam:
+
+            - **Kreis:** Selin hat die Angabe selbst eingetippt, zum Beispiel beim Anmelden.
+            - **Quadrat:** Selin hat etwas selbst geteilt, zum Beispiel ein Foto.
+            - **Dreieck:** Die App hat die Angabe beim Nutzen gesammelt, ohne dass Selin etwas eintippt.
+          en: |
+            On Friday Selin shows her list as a **data trail**. Each footprint is a detail that an app got that day.
+            The sign in the footprint shows how the app got it:
+
+            - **Circle:** Selin typed the detail in herself, for example when signing up.
+            - **Square:** Selin shared something herself, for example a photo.
+            - **Triangle:** The app collected the detail while she used it, without Selin typing anything.
+      - type: labelled-figure
+        image: images/datenspur.svg
+        source: { de: "eigene Zeichnung, Oliver Jägle", en: "own drawing, Oliver Jägle" }
+        licence: CC-BY-4.0
+        alt:
+          de: "Links Selin. Rechts von ihr acht Fußspuren in zwei Reihen, oben 1 bis 4, unten 5 bis 8, jede mit einem Zeichen: Spur 1, 2 und 7 haben einen blauen Kreis, Spur 3 und 5 ein oranges Quadrat, Spur 4, 6 und 8 ein grünes Dreieck."
+          en: "On the left Selin. To her right eight footprints in two rows, 1 to 4 at the top, 5 to 8 below, each with a sign: footprints 1, 2 and 7 have a blue circle, 3 and 5 an orange square, 4, 6 and 8 a green triangle."
+        caption:
+          de: Selins Datenspur an einem Schultag, von morgens bis abends.
+          en: Selin's data trail on one school day, from morning to evening.
+        labels:
+          - {
+              x: 32.7,
+              y: 7.6,
+              text: { de: "Vorname und Geburtstag (Lern-App)", en: "first name and birthday (learning app)" },
+            }
+          - { x: 50.4, y: 16.5, text: { de: "Handynummer (Messenger)", en: "phone number (messenger)" } }
+          - {
+              x: 68.1,
+              y: 7.6,
+              text:
+                { de: "Kommentar unter einem Tanzvideo (Video-App)", en: "comment under a dance video (video app)" },
+            }
+          - { x: 85.8, y: 16.5, text: { de: "7:40 Uhr an der Schule (Karten-App)", en: "7:40 am at school (map app)" } }
+          - {
+              x: 32.7,
+              y: 45.3,
+              text: { de: "Foto vom Schulhof (Klassenchat)", en: "photo of the schoolyard (class chat)" },
+            }
+          - { x: 50.4, y: 54.1, text: { de: "9200 Schritte (Schrittzähler)", en: "9,200 steps (step counter)" } }
+          - { x: 68.1, y: 45.3, text: { de: "Spielname Sternfuchs12 (Spiel)", en: "game name Sternfuchs12 (game)" } }
+          - { x: 85.8, y: 54.1, text: { de: "18 Uhr im Ahornweg (Karten-App)", en: "6 pm on Ahornweg (map app)" } }
+      - type: definition
+        term:
+          de: personenbezogene Daten
+          en: personal data
+        explanation:
+          de: Angaben, die zu einer bestimmten Person gehören oder mit denen man herausfinden kann, wer gemeint ist.
+          en: Details that belong to a particular person, or that can be used to find out who is meant.
+      - type: text
+        text:
+          de: |
+            Alle acht Spuren gehören zu Selin. Darum sind es personenbezogene Daten. Manche zeigen sofort, wer gemeint
+            ist, etwa ein Foto mit Selins Gesicht. Andere erst **zusammen**: Wer jeden Morgen an derselben Schule und
+            jeden Abend im selben Weg ist, wohnt wahrscheinlich dort.
+
+            Nicht personenbezogen sind Angaben, die zu keiner Person führen, etwa das Wetter in der Stadt.
+          en: |
+            All eight footprints belong to Selin. So they are personal data. Some show at once who is meant, such as a
+            photo with Selin's face. Others only **together**: someone who is at the same school every morning and in
+            the same street every evening probably lives there.
+
+            Details that lead to no person are not personal data, such as the weather in the town.
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: "Ein Foto kann mehr verraten, als du darauf siehst: Viele Kameras speichern im Foto auch den Ort, an dem es aufgenommen wurde. Wie du das ausschaltest, kommt auf der nächsten Seite."
+              en: "A photo can give away more than you see in it: many cameras also store in the photo the place where it was taken. How to switch that off comes on the next page."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: welche-personenbezogen
+        text:
+          de: Welche dieser Angaben sind personenbezogene Daten über Selin?
+          en: Which of these details are personal data about Selin?
+        options:
+          - text: { de: Selins Stimme in einer Sprachnachricht, en: Selin's voice in a voice message }
+            correct: true
+            info:
+              de: Wer Selin kennt, erkennt sie an der Stimme. Die Nachricht gehört außerdem zu ihrem Konto.
+              en: Anyone who knows Selin recognises her by her voice. The message also belongs to her account.
+          - text: { de: Selins E-Mail-Adresse, en: Selin's email address }
+            correct: true
+            info:
+              de: Die Adresse gehört zu Selin. Über sie erreicht man genau Selin.
+              en: The address belongs to Selin. It reaches exactly Selin.
+          - text:
+              {
+                de: Selins Schuhgröße in ihrem Konto eines Online-Shops,
+                en: Selin's shoe size in her online shop account,
+              }
+            correct: true
+            info:
+              de: Allein sagt die Größe wenig. Im Konto gehört sie aber zu Selin.
+              en: On its own the size says little. But in the account it belongs to Selin.
+          - text: { de: Die Zahl der Kinder an Selins Schule, en: The number of children at Selin's school }
+            correct: false
+            info:
+              de: Diese Zahl gehört zu keiner einzelnen Person. Sie verrät nichts über Selin.
+              en: This number belongs to no single person. It tells nothing about Selin.
+          - text: { de: Das Wetter in Selins Stadt, en: The weather in Selin's town }
+            correct: false
+            info:
+              de: Das Wetter ist für alle in der Stadt gleich. Es führt zu keiner Person.
+              en: The weather is the same for everyone in the town. It leads to no person.
+        explanation:
+          de: Personenbezogen ist eine Angabe, wenn sie zu einer bestimmten Person gehört oder zeigt, wer gemeint ist.
+          en: A detail is personal when it belongs to a particular person or shows who is meant.
+      - type: matching
+        id: wie-bekam-die-app
+        text:
+          de: Wie hat die App diese Angaben über Selin bekommen? Ordne zu.
+          en: How did the app get these details about Selin? Match them.
+        pairs:
+          - left: { de: Lieblingsessen im Steckbrief eines Spiels, en: favourite food in a game profile }
+            right: { de: selbst eingetippt, en: typed in by herself }
+          - left: { de: Sprachnachricht an Mia, en: voice message to Mia }
+            right: { de: selbst geteilt, en: shared by herself }
+          - left: { de: "wie lange Selin ein Video anschaut", en: "how long Selin watches a video" }
+            right: { de: beim Nutzen gesammelt, en: collected during use }
+        distractors:
+          - { de: von Frau Berg eingetragen, en: entered by Ms Berg }
+        hint:
+          de: Frag bei jeder Angabe, ob Selin dafür etwas getan hat und was.
+          en: For each detail, ask whether Selin did something for it, and what.
+        explanation:
+          de: Du tippst Daten ein, du teilst sie, oder die App sammelt sie beim Nutzen. Den dritten Weg bemerkst du am wenigsten.
+          en: You type data in, you share it, or the app collects it during use. You notice the third way least.
+      - type: number
+        id: wie-viele-gesammelt
+        text:
+          de: Wie viele Angaben in Selins Datenspur hat eine App beim Nutzen gesammelt, ohne dass Selin etwas eingetippt oder geteilt hat?
+          en: How many details in Selin's data trail did an app collect during use, without Selin typing in or sharing anything?
+        material:
+          - type: labelled-figure
+            image: images/datenspur.svg
+            source: { de: "eigene Zeichnung, Oliver Jägle", en: "own drawing, Oliver Jägle" }
+            licence: CC-BY-4.0
+            alt:
+              de: "Links Selin. Rechts von ihr acht Fußspuren in zwei Reihen, oben 1 bis 4, unten 5 bis 8, jede mit einem Zeichen: Spur 1, 2 und 7 haben einen blauen Kreis, Spur 3 und 5 ein oranges Quadrat, Spur 4, 6 und 8 ein grünes Dreieck."
+              en: "On the left Selin. To her right eight footprints in two rows, 1 to 4 at the top, 5 to 8 below, each with a sign: footprints 1, 2 and 7 have a blue circle, 3 and 5 an orange square, 4, 6 and 8 a green triangle."
+            caption:
+              de: Selins Datenspur an einem Schultag, von morgens bis abends.
+              en: Selin's data trail on one school day, from morning to evening.
+            labels:
+              - {
+                  x: 32.7,
+                  y: 7.6,
+                  text: { de: "Vorname und Geburtstag (Lern-App)", en: "first name and birthday (learning app)" },
+                }
+              - { x: 50.4, y: 16.5, text: { de: "Handynummer (Messenger)", en: "phone number (messenger)" } }
+              - {
+                  x: 68.1,
+                  y: 7.6,
+                  text:
+                    {
+                      de: "Kommentar unter einem Tanzvideo (Video-App)",
+                      en: "comment under a dance video (video app)",
+                    },
+                }
+              - {
+                  x: 85.8,
+                  y: 16.5,
+                  text: { de: "7:40 Uhr an der Schule (Karten-App)", en: "7:40 am at school (map app)" },
+                }
+              - {
+                  x: 32.7,
+                  y: 45.3,
+                  text: { de: "Foto vom Schulhof (Klassenchat)", en: "photo of the schoolyard (class chat)" },
+                }
+              - { x: 50.4, y: 54.1, text: { de: "9200 Schritte (Schrittzähler)", en: "9,200 steps (step counter)" } }
+              - {
+                  x: 68.1,
+                  y: 45.3,
+                  text: { de: "Spielname Sternfuchs12 (Spiel)", en: "game name Sternfuchs12 (game)" },
+                }
+              - { x: 85.8, y: 54.1, text: { de: "18 Uhr im Ahornweg (Karten-App)", en: "6 pm on Ahornweg (map app)" } }
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - answer: 5
+            message:
+              de: Du hast auch die Quadrate gezählt. Ein Foto oder einen Kommentar hat Selin aber selbst geteilt.
+              en: You also counted the squares. But Selin shared a photo or a comment herself.
+          - answer: 8
+            message:
+              de: Du hast alle Spuren gezählt. Zähl nur die mit dem Zeichen für „beim Nutzen gesammelt“.
+              en: You counted all the footprints. Count only the ones with the sign for “collected during use”.
+        hint:
+          de: Zähl die Dreiecke.
+          en: Count the triangles.
+        explanation:
+          de: Drei Angaben hat eine App selbst gesammelt, die beiden Orte und die Schritte. Selin hat dafür nichts getan, nur die Apps genutzt.
+          en: An app collected three details by itself, the two places and the steps. Selin did nothing for this except use the apps.
+      - type: single-choice
+        id: zusammen-mehr
+        text:
+          de: "Bens Lauf-App speichert jeden Tag: 7:30 Uhr an der Schule, 17 Uhr im Lindenweg 4. Was kann man daraus ablesen?"
+          en: "Ben's running app stores every day: 7:30 am at school, 5 pm at Lindenweg 4. What can someone read from this?"
+        options:
+          - text: { de: Wo Ben wahrscheinlich wohnt, en: Where Ben probably lives }
+            correct: true
+            info:
+              de: "Jeden Abend am selben Ort: Dort ist Ben wahrscheinlich zu Hause. Zusammen verraten die Angaben mehr als jede allein."
+              en: "Every evening at the same place: that is probably Ben's home. Together the details give away more than each one alone."
+          - text: { de: Bens Lieblingsfach, en: Ben's favourite subject }
+            correct: false
+            info:
+              de: Orte und Uhrzeiten sagen nichts darüber, welches Fach Ben mag.
+              en: Places and times say nothing about which subject Ben likes.
+          - text: { de: "Nichts, weil kein Name dabei ist", en: "Nothing, because there is no name" }
+            correct: false
+            info:
+              de: Die App gehört zu Bens Konto. Auch ohne Namen führen die Orte zu Ben.
+              en: The app belongs to Ben's account. Even without a name, the places lead to Ben.
+        explanation:
+          de: Angaben, die einzeln harmlos wirken, ergeben zusammen ein Bild von einer Person. Das macht sie wertvoll und schützenswert.
+          en: Details that seem harmless one by one give a picture of a person together. That makes them valuable and worth protecting.
+      - type: text
+        text:
+          de: "Als Nächstes lädt Jona eine neue Quiz-App herunter. Sie fragt nach vielen Angaben. Welche braucht sie wirklich?"
+          en: "Next, Jona downloads a new quiz app. It asks for many details. Which does it really need?"
