@@ -71,8 +71,18 @@ Kapitel `daten` „Meine Daten gehören mir“ (7-8), in dieser Reihenfolge:
    Teil nach LfDI RLP. Übungen: `gleiches-problem` (true-false), `begriffe` (matching mit Datensicherung),
    `fall-zuordnen` (matching, rechte Seiten mit Grund, weil `matching` keine doppelten rechten Einträge erlaubt),
    `passwort-beides` (single-choice). Keine Aufgabe, in der das Passwort „nur“ Datensicherheit ist (Fachprüfer).
+5. `daten/schulfest-foto` (`recht-am-eigenen-bild`): „Ich kann erklären, was das Recht am eigenen Bild bedeutet, und
+   beachten, wann ich Fotos anderer veröffentlichen darf.“ Toms Foto von Lea mit Sahne im Gesicht. `quote` § 22 Satz 1
+   KUG (gemeinfrei, Link `…/kunsturhg/__22.html`), `definition` Recht am eigenen Bild, Einwilligung. Recht so gesagt:
+   Das Gesetz regelt Verbreiten und öffentliches Zeigen, nicht das Fotografieren; in eine Chatgruppe schicken ist
+   Verbreiten; „Fragst du vorher und die Person sagt ja, ist es in Ordnung“; Eltern; Schulhomepage mit schriftlicher
+   Einwilligung. § 23 nur mit eindeutigen Fällen (Beiwerk, Menge bei einem Umzug), Abs. 2 einmal genannt. Kasten
+   „Zwei Rechte an einem Foto“ (Urheberrecht schützt Tom, Recht am eigenen Bild schützt Lea), keine Rechtsberatung,
+   kein „strafbar“. Übungen: `wer-entscheidet` (single-choice), `fotografieren-verboten` (true-false, in `idee`
+   direkt nach dem Zitat), `einwilligung-oder-ausnahme` (matching), `UrteilAufgabe` (`erlaubt: [1, 2]`, fünf Gründe,
+   zwei zählen nicht). `rueckblick`: Tabelle der drei Fälle ohne Stufen.
 
-Geplant, nicht gebaut: Kapitel `daten` letzte Seite (recht-am-eigenen-bild), Kapitel 3 „Kommunizieren und urteilen im Netz“ (7-8:
+Geplant, nicht gebaut: Kapitel 3 „Kommunizieren und urteilen im Netz“ (7-8:
 digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-digitaler-geraete), Kapitel 4
 „Recht, Lizenzen und große Datenmengen“ (9-10: datenschutzrecht, daten-in-datenbanken, big-data, lizenzmodelle).
 
@@ -193,6 +203,11 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
   und Lehre), § 63 (Quellenangabe), § 64 (70 Jahre nach dem Tod), § 72 (Lichtbilder, 50 Jahre). Stand: zuletzt
   geändert durch Art. 2 G v. 26.5.2026 (BGBl. 2026 I Nr. 157); steht in `src/app.yaml` unter `sources`. Bei einem
   neuen Kapitel den Stand neu lesen und dort ändern.
+- Kunsturhebergesetz (KUG), https://www.gesetze-im-internet.de/kunsturhg/, gelesen 2026-11-29: § 22 (Einwilligung),
+  § 23 (Ausnahmen, Abs. 2 berechtigtes Interesse). Stand: zuletzt geändert durch Art. 3 § 31 G v. 16.2.2001 I 266.
+- LfDI Rheinland-Pfalz, https://www.datenschutz.rlp.de/buergerinnen-/-buerger/datenschutz, gelesen 2026-11-29:
+  „Datenschutz schützt Menschen, nicht Daten.“ Eine Behördenquelle, die Datenschutz und Datensicherheit ausdrücklich
+  gegenüberstellt, fand sich nicht; die Unterscheidung folgt der Karte und dem Fachprüfer.
 - Creative Commons, gelesen 2026-11-26: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.de), CC0
   (https://creativecommons.org/publicdomain/zero/1.0/deed.de), die sechs Lizenzen
   (https://creativecommons.org/share-your-work/cclicenses/), Empfehlung TASL
