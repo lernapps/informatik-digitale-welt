@@ -1,0 +1,317 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Programme für die Schülerzeitung
+  en: Programs for the school newspaper
+description:
+  de: "Lizenzmodelle vergleichen: proprietäre Software mit Freeware, Shareware und Freemium, freie Software, Open Source und Creative-Commons-Lizenzen."
+  en: "Comparing licence models: proprietary software with freeware, shareware and freemium, free software, open source and Creative Commons licences."
+competencies: [lizenzmodelle]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Frei oder kostenlos?
+      en: Free as in freedom, or free of charge?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Aus Kapitel 1 weißt du, dass das Urheberrecht Werke schützt. Nach dieser Seite kannst du Lizenzmodelle
+            für Software und Bilder vergleichen.
+
+            **Ben:** Für die Schülerzeitung hab ich ein Layout-Programm gefunden. Testversion, 30 Tage gratis!
+
+            **Mia:** Es gibt auch freie Software dafür.
+
+            **Ali:** Frei heißt doch kostenlos, oder?
+
+            **Lea:** Und die Fotos nehmen wir mit CC-Lizenz.
+          en: |
+            From chapter 1 you know that copyright protects works. After this page you can compare licence models for
+            software and pictures.
+
+            **Ben:** I've found a layout program for the school newspaper. Trial version, free for 30 days!
+
+            **Mia:** There's free software for that too.
+
+            **Ali:** Free means it costs nothing, right?
+
+            **Lea:** And we'll use photos with a CC licence.
+      - type: true-false
+        id: frei-gleich-kostenlos
+        text:
+          de: "Ali meint: Bei Software heißt „frei“ dasselbe wie „kostenlos“."
+          en: "Ali thinks: with software, “free” means the same as “costs nothing”."
+        answer: false
+        hint:
+          de: Kann etwas nichts kosten und trotzdem verboten sein, es zu ändern?
+          en: Can something cost nothing and still be forbidden to change?
+        explanation:
+          de: "„Frei“ meint bei freier Software Freiheit: Du darfst das Programm untersuchen, ändern und weitergeben. Freie Software darf trotzdem etwas kosten, und kostenlose Software ist oft nicht frei."
+          en: "With free software, “free” means freedom: you may study, change and pass on the program. Free software may still cost money, and software that costs nothing is often not free."
+  - type: section
+    id: idee
+    title:
+      de: Was eine Lizenz erlaubt
+      en: What a licence allows
+    blocks:
+      - type: definition
+        term:
+          de: Lizenz
+          en: licence
+        explanation:
+          de: Die Erlaubnis der Rechteinhaber, wie du ein Programm oder ein Werk nutzen darfst. Du kaufst die Nutzung, nicht das Programm selbst.
+          en: The permission from the rights holders that says how you may use a program or a work. You buy the right to use it, not the program itself.
+      - type: definition
+        term:
+          de: Quellcode
+          en: source code
+        explanation:
+          de: Der Text eines Programms, den Menschen lesen und ändern können.
+          en: The text of a program that people can read and change.
+      - type: table
+        caption: { de: "Lizenzmodelle für Software", en: "Licence models for software" }
+        header:
+          - { de: "Modell", en: "Model" }
+          - { de: "Was du darfst", en: "What you may do" }
+        rowHeaders: true
+        rows:
+          - - { de: "proprietäre Software", en: "proprietary software" }
+            - {
+                de: "Nutzen, wie die Lizenz es erlaubt. Der Quellcode ist geheim, ändern und weitergeben ist meist verboten.",
+                en: "Use it as the licence allows. The source code is secret; changing and passing it on are usually forbidden.",
+              }
+          - - { de: "freie Software", en: "free software" }
+            - {
+                de: "Nutzen, untersuchen, ändern und weitergeben (vier Freiheiten). Der Quellcode ist offen.",
+                en: "Use, study, change and pass it on (four freedoms). The source code is open.",
+              }
+          - - { de: "Open Source", en: "open source" }
+            - {
+                de: "Der Quellcode ist offen, und die Lizenz erlaubt Weitergeben und Ändern.",
+                en: "The source code is open, and the licence allows passing it on and changing it.",
+              }
+      - type: text
+        text:
+          de: |
+            **Freeware, Shareware und Freemium** sind keine eigenen Lizenzen, sondern Arten, proprietäre Software
+            anzubieten: Freeware kostet nichts, Shareware darfst du eine Zeit lang testen und musst dann zahlen oder
+            aufhören, bei Freemium ist die Grundversion gratis und Extras kosten, oft als In-App-Kauf.
+
+            Manche freie Software hat ein **Copyleft**, zum Beispiel die GPL: Wer eine veränderte Fassung weitergibt,
+            muss sie unter derselben Lizenz weitergeben.
+          en: |
+            **Freeware, shareware and freemium** are not licences of their own but ways of offering proprietary
+            software: freeware costs nothing, shareware you may test for a while and must then pay for or stop using,
+            and with freemium the basic version is free and extras cost money, often as in-app purchases.
+
+            Some free software has a **copyleft**, for example the GPL: anyone who passes on a changed version must
+            pass it on under the same licence.
+      - type: table
+        caption:
+          {
+            de: "Creative-Commons-Lizenzen für Bilder und Texte",
+            en: "Creative Commons licences for pictures and texts",
+          }
+        header:
+          - { de: "Kürzel", en: "Code" }
+          - { de: "Bedeutung", en: "Meaning" }
+        rowHeaders: true
+        rows:
+          - - { de: "BY", en: "BY" }
+            - { de: "Urheberin oder Urheber nennen, Lizenz angeben", en: "Name the creator, state the licence" }
+          - - { de: "SA", en: "SA" }
+            - {
+                de: "Eine Bearbeitung nur unter derselben Lizenz weitergeben",
+                en: "Pass on an adaptation only under the same licence",
+              }
+          - - { de: "NC", en: "NC" }
+            - { de: "Nicht für kommerzielle Zwecke", en: "Not for commercial purposes" }
+          - - { de: "ND", en: "ND" }
+            - { de: "Keine bearbeitete Fassung weitergeben", en: "Do not pass on a changed version" }
+          - - { de: "CC0", en: "CC0" }
+            - {
+                de: "Die Rechteinhaber verzichten, so weit es geht, auf ihre Rechte",
+                en: "The rights holders give up their rights as far as possible",
+              }
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: "Creative-Commons-Lizenzen sind für Bilder, Texte und Musik gedacht, nicht für Software. Die Quellenangabe kennst du aus [Kapitel 1](/ich/bild-fuers-plakat/): Titel, Urheber, Quelle, Lizenz. Diese Seite ist keine Rechtsberatung."
+              en: "Creative Commons licences are meant for pictures, texts and music, not for software. You know how to credit a source from [chapter 1](/ich/bild-fuers-plakat/): title, creator, source, licence. This page is not legal advice."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: modell-erlaubt
+        text:
+          de: Was gilt für welches Angebot? Ordne zu.
+          en: What applies to which offer? Match them.
+        pairs:
+          - left: { de: Freeware, en: freeware }
+            right: { de: "kostenlos nutzen, aber nicht ändern", en: "use it for free, but not change it" }
+          - left: { de: Shareware, en: shareware }
+            right: { de: "testen, dann zahlen oder löschen", en: "test it, then pay or delete it" }
+          - left: { de: freie Software, en: free software }
+            right: { de: "nutzen, untersuchen, ändern, weitergeben", en: "use, study, change, pass on" }
+          - left: { de: Freemium, en: freemium }
+            right: { de: "Grundversion gratis, Extras kosten", en: "basic version free, extras cost money" }
+        distractors:
+          - {
+              de: "Quellcode kopieren und verkaufen, ohne zu fragen",
+              en: "copy the source code and sell it without asking",
+            }
+        hint:
+          de: Drei der Angebote sind proprietär. Nur eines gibt dir alle vier Freiheiten.
+          en: Three of the offers are proprietary. Only one gives you all four freedoms.
+        explanation:
+          de: Freeware, Shareware und Freemium sind Arten, proprietäre Software anzubieten. Nur freie Software erlaubt dir, sie zu ändern und weiterzugeben.
+          en: Freeware, shareware and freemium are ways of offering proprietary software. Only free software lets you change it and pass it on.
+      - type: multiple-choice
+        id: cc-by-sa
+        text:
+          de: "Lea findet ein Foto mit der Lizenz CC BY-SA. Die 9b schneidet es zu und druckt es in der Zeitung. Was muss die 9b tun?"
+          en: "Lea finds a photo with the licence CC BY-SA. Class 9b crops it and prints it in the newspaper. What must class 9b do?"
+        options:
+          - text: { de: die Urheberin oder den Urheber nennen, en: name the creator }
+            correct: true
+            info:
+              de: Das verlangt BY.
+              en: BY requires this.
+          - text: { de: die Lizenz angeben, en: state the licence }
+            correct: true
+            info:
+              de: Auch das gehört zu BY, damit andere wissen, was sie mit dem Bild dürfen.
+              en: This is part of BY too, so that others know what they may do with the picture.
+          - text:
+              { de: das zugeschnittene Foto unter CC BY-SA weitergeben, en: pass on the cropped photo under CC BY-SA }
+            correct: true
+            info:
+              de: Zuschneiden ist eine Bearbeitung. SA verlangt dafür dieselbe Lizenz.
+              en: Cropping is an adaptation. SA requires the same licence for it.
+          - text: { de: das Foto gar nicht verändern, en: not change the photo at all }
+            correct: false
+            info:
+              de: Das verlangt ND. Bei BY-SA darfst du es bearbeiten.
+              en: ND requires that. With BY-SA you may adapt it.
+          - text: { de: "nichts, weil CC-Fotos frei sind", en: "nothing, because CC photos are free" }
+            correct: false
+            info:
+              de: Auch freie Lizenzen haben Bedingungen. Bei BY musst du mindestens die Urheberin oder den Urheber nennen.
+              en: Free licences have conditions too. With BY you must at least name the creator.
+        explanation:
+          de: BY heißt nennen, SA heißt gleiche Lizenz für die Bearbeitung. Zuschneiden ist eine Bearbeitung.
+          en: BY means naming, SA means the same licence for the adaptation. Cropping is an adaptation.
+      - type: single-choice
+        id: fehler-verbessern
+        text:
+          de: Mia findet einen Fehler im freien Layout-Programm. Was darf Mia?
+          en: Mia finds a bug in the free layout program. What may Mia do?
+        options:
+          - text:
+              {
+                de: den Quellcode verbessern und die verbesserte Fassung weitergeben,
+                en: improve the source code and pass on the improved version,
+              }
+            correct: true
+            info:
+              de: Ändern und Weitergeben sind zwei der vier Freiheiten freier Software.
+              en: Changing and passing on are two of the four freedoms of free software.
+          - text:
+              {
+                de: "den Fehler nur melden, ändern darf nur der Hersteller",
+                en: "only report the bug; only the maker may change it",
+              }
+            correct: false
+            info:
+              de: So ist es bei proprietärer Software. Freie Software darfst du selbst ändern.
+              en: That is how it works with proprietary software. You may change free software yourself.
+          - text:
+              {
+                de: "den Fehler nur für den eigenen Gebrauch beheben, nicht weitergeben",
+                en: "fix the bug only for Mia's own use, but not pass it on",
+              }
+            correct: false
+            info:
+              de: Freie Software erlaubt auch das Weitergeben. Bei einem Copyleft unter derselben Lizenz.
+              en: Free software also allows passing it on. With a copyleft, under the same licence.
+        explanation:
+          de: Bei freier Software darfst du den Quellcode untersuchen, ändern und die Verbesserung weitergeben.
+          en: With free software you may study the source code, change it and pass on the improvement.
+      - type: vue-component
+        component: UrteilAufgabe
+        props:
+          fall:
+            de: "Fall: Die Testversion des Layout-Programms läuft nach 30 Tagen einfach weiter. Die Lizenz sagt: nach 30 Tagen kaufen oder löschen. Die 9b nutzt es weiter, ohne zu zahlen."
+            en: "Case: the trial version of the layout program simply keeps running after 30 days. The licence says: buy or delete after 30 days. Class 9b keeps using it without paying."
+          stufen:
+            - { de: geht nicht, en: not okay }
+            - { de: eher nicht, en: mostly not }
+            - { de: kommt darauf an, en: it depends }
+            - { de: eher okay, en: mostly okay }
+            - { de: ist okay, en: okay }
+          gruende:
+            - text:
+                de: Die Lizenz verlangt, nach 30 Tagen zu kaufen oder zu löschen.
+                en: The licence requires buying or deleting after 30 days.
+              zaehlt: dagegen
+              warum:
+                de: Was erlaubt die Lizenz nach der Testzeit?
+                en: What does the licence allow after the trial period?
+            - text:
+                de: Wer das Programm gemacht hat, lebt vom Verkauf.
+                en: The people who made the program live from selling it.
+              zaehlt: dagegen
+              warum:
+                de: Wer bezahlt die Arbeit am Programm, wenn niemand kauft?
+                en: Who pays for the work on the program if nobody buys it?
+            - text:
+                de: Die Zeitung muss bis Freitag fertig sein.
+                en: The newspaper has to be finished by Friday.
+              zaehlt: dafuer
+              warum:
+                de: Ist es ein kleiner Vorteil für die 9b, jetzt nicht wechseln zu müssen?
+                en: Is it a small advantage for class 9b not to have to switch now?
+            - text:
+                de: Das Programm hat schöne Schriften.
+                en: The program has nice fonts.
+              zaehlt: nicht
+              warum:
+                de: Sagen die Schriften etwas darüber, was die Lizenz erlaubt?
+                en: Do the fonts say anything about what the licence allows?
+          erlaubt: [1, 2]
+          gruendeTitel: { de: "Wie zählt jeder Grund?", en: "How does each reason count?" }
+          skalaTitel: { de: "Dein Urteil zum Fall der 9b", en: "Your judgement on class 9b's case" }
+          dafuer: { de: zählt dafür, en: counts for }
+          dagegen: { de: zählt dagegen, en: counts against }
+          nicht: { de: zählt nicht, en: does not count }
+          positionFalsch:
+            de: "Die Gründe stimmen. Stufe {stufe} „{wort}“ passt aber nicht dazu: Die Lizenz erlaubt die Nutzung nach 30 Tagen nur, wenn man kauft. Dass das Programm weiterläuft, ist keine Erlaubnis."
+            en: "The reasons are right. But step {stufe} “{wort}” does not fit them: the licence only allows use after 30 days if you buy it. That the program keeps running is no permission."
+          fehltGrund: { de: Ordne noch jeden Grund ein., en: Sort every reason first. }
+          fehltStufe: { de: Wähle noch eine Stufe auf der Skala., en: Choose a step on the scale first. }
+        examples:
+          accepted:
+            - { answer: { stufe: 1, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 2, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 3, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 1, einordnung: [dagegen, nicht, dafuer, nicht] }, seed: 1 }
+      - type: text
+        text:
+          de: |
+            Erklär dein Urteil jemandem neben dir. Die 9b nimmt am Ende ein freies Layout-Programm.
+
+            Als Nächstes will der Förderverein der Schule Daten aller Kinder sammeln. Was erlaubt das Datenschutzrecht?
+          en: |
+            Explain your judgement to someone next to you. In the end, class 9b uses a free layout program.
+
+            Next, the school's parents' association wants to collect data about all the children. What does data
+            protection law allow?

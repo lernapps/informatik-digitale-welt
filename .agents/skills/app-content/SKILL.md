@@ -124,7 +124,15 @@ Kapitel `recht` „Recht, Lizenzen und große Datenmengen“ (9-10), in dieser R
    Links zu `lernapps.net/informatik-datenbanken/ordnen/datenbanken/` und `…/anlegen/abfragen/` (en: `/en/`), dazu
    interne Links auf Kapitel `ich` und `daten`. Bild `klasse-9b.svg` (stellt die 9b vor). Übung: `was-macht-where`.
 
-Geplant: `schuelerzeitung` (lizenzmodelle), `dsgvo` (datenschutzrecht), `ausleihdaten` (daten-in-datenbanken),
+2. `recht/schuelerzeitung` (`lizenzmodelle`, Musterseite ohne SQL): „Ich kann Lizenzmodelle wie proprietäre
+   Software, freie Software und Creative-Commons-Lizenzen vergleichen.“ Ben findet eine Testversion, Ali hält „frei“
+   für „kostenlos“. `definition` Lizenz, Quellcode; Tabelle Modelle (proprietär, frei, Open Source); Freeware,
+   Shareware, Freemium als Arten, proprietäre Software anzubieten; Copyleft (GPL); Tabelle CC (BY, SA, NC, ND, CC0);
+   Merke: CC nicht für Software, Quellenangabe wie Kapitel 1, keine Rechtsberatung. Übungen: `frei-gleich-kostenlos`
+   (true-false), `modell-erlaubt` (matching), `cc-by-sa` (multiple-choice), `fehler-verbessern` (single-choice),
+   `UrteilAufgabe` Testversion nach 30 Tagen weiter nutzen (`erlaubt: [1, 2]`; kein „Straftat“ oder „Diebstahl“).
+
+Geplant: `dsgvo` (datenschutzrecht), `ausleihdaten` (daten-in-datenbanken),
 `stadtrad` (big-data).
 
 ## Content structure

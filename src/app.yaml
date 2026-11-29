@@ -98,3 +98,23 @@ sources:
       de: "Umweltbundesamt: Recyclingpapier ist gut für die Umwelt, gelesen am 29.11.2026"
       en: "German Environment Agency: Recycled paper is good for the environment, German, read on 29 Nov 2026"
     url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/recyclingpapier-ist-gut-fuer-die-umwelt"
+  - title:
+      de: "GNU-Projekt: Freie Software. Was ist das? (vier Freiheiten), gelesen am 29.11.2026"
+      en: "GNU Project: What is free software? (four freedoms), read on 29 Nov 2026"
+    url: "https://www.gnu.org/philosophy/free-sw.de.html"
+  - title:
+      de: "Open Source Initiative: The Open Source Definition"
+      en: "Open Source Initiative: The Open Source Definition"
+    url: "https://opensource.org/osd"
+  - title:
+      de: "Bundeszentrale für politische Bildung: Glossar Open Source (proprietäre Software, Freeware, Shareware)"
+      en: "Federal Agency for Civic Education: Open source glossary (German)"
+    url: "https://www.bpb.de/themen/digitalisierung/opensource/63954/glossar/"
+  - title:
+      de: "Creative Commons: Namensnennung-Nicht kommerziell-Weitergabe unter gleichen Bedingungen 4.0 (BY, NC, SA)"
+      en: "Creative Commons: Attribution-NonCommercial-ShareAlike 4.0 (BY, NC, SA)"
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de"
+  - title:
+      de: "Creative Commons: Namensnennung-Keine Bearbeitungen 4.0 (ND)"
+      en: "Creative Commons: Attribution-NoDerivatives 4.0 (ND)"
+    url: "https://creativecommons.org/licenses/by-nd/4.0/deed.de"
