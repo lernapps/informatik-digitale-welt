@@ -67,12 +67,12 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ### Chapter “Law, licences and big data”
 
-- no self-assessment
+- self-assessment of the chapter
 - “What you need for law and data”
-- “Programs for the school newspaper” · not asked
-- “The parents' association wants data” · not asked
-- “What the loan database gives away” · not asked
-- “Trips by city bike” · not asked
+- “Programs for the school newspaper” · Tasks A25, A26
+- “The parents' association wants data” · Tasks A27, A28
+- “What the loan database gives away” · Tasks A29, A30
+- “Trips by city bike” · Tasks A31, A32
 
 ## The tasks of this self-assessment
 
@@ -100,3 +100,11 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A22: exercise gute-treffer of the page “The chain message” (always the same task, on its page too: right may be remembered)
 - A23: exercise recyclingpapier of the page “A new phone?” (always the same task, on its page too: right may be remembered)
 - A24: exercise altes-handy of the page “A new phone?” (always the same task, on its page too: right may be remembered)
+- A25: exercise modell-erlaubt of the page “Programs for the school newspaper” (always the same task, on its page too: right may be remembered)
+- A26: exercise cc-by-sa of the page “Programs for the school newspaper” (always the same task, on its page too: right may be remembered)
+- A27: exercise fall-grundsatz of the page “The parents' association wants data” (always the same task, on its page too: right may be remembered)
+- A28: exercise mit-vierzehn of the page “The parents' association wants data” (always the same task, on its page too: right may be remembered)
+- A29: exercise sql-uebung of the page “What the loan database gives away”
+- A30: exercise nutzen-risiko of the page “What the loan database gives away” (always the same task, on its page too: right may be remembered)
+- A31: exercise sql-uebung-2 of the page “Trips by city bike”
+- A32: exercise schutz-wirkung of the page “Trips by city bike” (always the same task, on its page too: right may be remembered)

@@ -67,7 +67,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ### Chapter “Law, licences and big data”
 
-- no self-assessment
+- self-assessment of the chapter
 - “What you need for law and data”
 - “Programs for the school newspaper”
 - “The parents' association wants data”

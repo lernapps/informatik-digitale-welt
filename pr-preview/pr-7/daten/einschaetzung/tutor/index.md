@@ -67,7 +67,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ### Kapitel „Recht, Lizenzen und große Datenmengen“
 
-- keine Selbsteinschätzung
+- Selbsteinschätzung des Kapitels
 - „Das brauchst du für Recht und Daten“
 - „Programme für die Schülerzeitung“
 - „Der Förderverein will Daten“
