@@ -121,16 +121,16 @@ blocks:
         distractors:
           - { de: Länge, en: length }
         hint:
-          de: Lies die vier fett gedruckten Wörter der Prüfliste.
-          en: Read the four words in bold in the checklist.
+          de: Frag bei jeder Frage, was sie prüft, wer, was, welches Bild oder wann.
+          en: For each question ask what it checks, who, what, which picture or when.
         explanation:
           de: Jede Frage prüft etwas anderes. Erst alle vier zusammen zeigen, ob eine Meldung glaubwürdig ist. Wie lang sie ist, sagt nichts.
           en: Each question checks something different. Only all four together show whether a news item is believable. Its length says nothing.
       - type: multiple-choice
         id: gute-treffer
         text:
-          de: Welche Suchtreffer helfen Selin, die Meldung zu prüfen?
-          en: Which search results help Selin to check the news item?
+          de: Selin will prüfen, ob die Schulen der Stadt wirklich eine Woche zu sind. Welche Suchtreffer helfen dabei?
+          en: Selin wants to check whether the town's schools are really closed for a week. Which search results help with this?
         options:
           - text: { de: die Webseite der Schule, en: the school's website }
             correct: true

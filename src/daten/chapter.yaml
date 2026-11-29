@@ -6,3 +6,17 @@ summary:
   de: Fälle der Klasse 7b zu den eigenen Daten. Was Apps über dich erfahren, wie du sparsam einstellst, was Datenschutz und Datensicherheit sind und wann du ein Foto von anderen zeigen darfst.
   en: Cases of class 7b about your own data. What apps find out about you, how to choose sparing settings, what data protection and data security are, and when you may share a photo of other people.
 pages: [das-brauchst-du, datenspur, app-einstellungen, schutz-und-sicherheit, schulfest-foto]
+selfAssessment:
+  pages:
+    - exercises:
+        - /daten/datenspur/#welche-personenbezogen
+        - /daten/datenspur/#ohne-standort
+    - exercises:
+        - /daten/app-einstellungen/#was-braucht-quiz
+        - /daten/app-einstellungen/#einstellung-wirkung
+    - exercises:
+        - /daten/schutz-und-sicherheit/#begriffe
+        - /daten/schutz-und-sicherheit/#fall-zuordnen
+    - exercises:
+        - /daten/schulfest-foto/#fotografieren-verboten
+        - /daten/schulfest-foto/#einwilligung-oder-ausnahme

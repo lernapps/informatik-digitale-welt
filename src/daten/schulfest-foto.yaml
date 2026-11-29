@@ -88,8 +88,8 @@ blocks:
           en: "Section 22 of the KUG is mainly about whether you may take a photo of someone."
         answer: false
         hint:
-          de: Lies im Zitat nach, welche zwei Dinge eine Einwilligung brauchen.
-          en: Look in the quote for the two things that need consent.
+          de: Welche zwei Dinge brauchen nach § 22 eine Einwilligung?
+          en: Which two things need consent under section 22?
         explanation:
           de: § 22 regelt das Verbreiten und das öffentliche Zeigen. Dafür braucht es die Einwilligung der Person auf dem Bild.
           en: Section 22 is about spreading a picture and showing it in public. For that, the person in the picture must give consent.

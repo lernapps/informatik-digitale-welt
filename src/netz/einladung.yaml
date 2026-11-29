@@ -138,8 +138,8 @@ blocks:
         distractors:
           - { de: verschwindet nach dem Lesen von selbst, en: disappears by itself after reading }
         hint:
-          de: Denk an die Spalte „Chance“ und „Risiko“ in der Tabelle.
-          en: Think of the columns “Opportunity” and “Risk” in the table.
+          de: Frag bei jedem Weg, wer mitlesen kann.
+          en: For each way, ask who can read along.
         explanation:
           de: Jeder Weg hat eine eigene Reichweite. Eine Nachricht verschwindet nicht von selbst, auch wenn es so aussieht. Jemand kann sie vorher speichern.
           en: Each way has its own reach. A message does not disappear by itself, even if it looks like it. Someone can save it first.
