@@ -6,17 +6,16 @@ title:
   en: "Life in the digital world: cases and judgements"
 intro:
   de: >-
-    Jona, Selin und Mia, alle 11, aus der Klasse 6b erleben Fälle aus der digitalen Welt: ein Foto aus dem Netz für ein
-    Plakat, einen Berufsbesuch und eine KI, die Hausaufgaben schreiben kann. Du lernst, was du mit fremden Werken tun
-    darfst, wo Informatik in Alltag und Beruf steckt und welche Chancen und Risiken KI hat. Am Ende jedes Falls fällst
-    du dein eigenes Urteil auf der Urteilsskala.
+    Jona, Selin, Mia und ihre Klasse erleben Fälle aus der digitalen Welt. In der 6b geht es um ein Foto aus dem Netz,
+    einen Berufsbesuch und eine KI bei den Hausaufgaben. In der 7b geht es um ihre eigenen Daten und darum, wie sie im
+    Netz kommunizieren und Informationen prüfen. Am Ende jedes Falls fällst du dein eigenes Urteil auf der Urteilsskala.
   en: >-
-    Jona, Selin and Mia, all aged 11, from class 6b meet cases from the digital world: a photo from the internet for a
-    poster, a visit from people at work and an AI that can write homework. You learn what you may do with other people's
-    work, where computing is part of everyday life and work, and what the opportunities and risks of AI are. At the end
-    of each case you make your own judgement on the judgement scale.
+    Jona, Selin, Mia and their class meet cases from the digital world. In class 6b it is about a photo from the
+    internet, a visit from people at work and an AI for homework. In class 7b it is about their own data, and about how
+    they communicate online and check information. At the end of each case you make your own judgement on the
+    judgement scale.
 languages: [de, en]
-chapters: [ich]
+chapters: [ich, daten, netz]
 sources:
   - title:
       de: "Gesetz über Urheberrecht und verwandte Schutzrechte (Urheberrechtsgesetz), §§ 2, 15, 60a, 63, 72; Stand: zuletzt geändert durch Art. 2 G v. 26.5.2026 (BGBl. 2026 I Nr. 157), gelesen am 26.11.2026"
@@ -50,3 +49,51 @@ sources:
       de: "Gesellschaft für Informatik: Bildungsstandards Informatik für die Sekundarstufe I (2025), Abschnitt 5.5"
       en: "German Informatics Society: Educational standards in computer science, lower secondary (2025), section 5.5"
     url: "https://www.mnu.de/images/fachbereiche/Informatik/Bildungsstandards_Sek_I_2025__pdf-A_.pdf"
+  - title:
+      de: "Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz: Startseite, Abschnitt Datenschutz („Datenschutz schützt Menschen, nicht Daten.“), gelesen am 29.11.2026"
+      en: "Data protection authority of Rhineland-Palatinate: home page, section Data protection (“Data protection protects people, not data.”), German, read on 29 Nov 2026"
+    url: "https://www.datenschutz.rlp.de/"
+  - title:
+      de: "Gesetz betreffend das Urheberrecht an Werken der bildenden Künste und der Photographie (Kunsturhebergesetz, KUG), §§ 22, 23; Stand: zuletzt geändert durch Art. 3 § 31 G v. 16.2.2001 (BGBl. I S. 266), gelesen am 29.11.2026"
+      en: "German Art Copyright Act (Kunsturhebergesetz, KUG), sections 22, 23; as last amended by Art. 3 § 31 of the Act of 16 Feb 2001 (BGBl. I p. 266), read on 29 Nov 2026"
+    url: "https://www.gesetze-im-internet.de/kunsturhg/"
+  - title:
+      de: "Verbraucherzentrale: Phishing-Mails – Woran Sie sie erkennen und worauf Sie achten müssen, gelesen am 29.11.2026"
+      en: "Verbraucherzentrale (consumer advice centre): How to recognise phishing emails, German, read on 29 Nov 2026"
+    url: "https://www.verbraucherzentrale.de/wissen/digitale-welt/phishingradar/phishingmails-woran-sie-sie-erkennen-und-worauf-sie-achten-muessen-6073"
+  - title:
+      de: "Verbraucherzentrale: Drittanbietersperre – Schutz vor ungewollten Abos (Stand 19.08.2026), gelesen am 29.11.2026"
+      en: "Verbraucherzentrale (consumer advice centre): Third-party billing block, German (as of 19 Aug 2026), read on 29 Nov 2026"
+    url: "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/drittanbietersperre-schutz-vor-ungewollten-abos-12613"
+  - title:
+      de: "klicksafe: Cybermobbing"
+      en: "klicksafe: Cyberbullying (German)"
+    url: "https://www.klicksafe.de/cybermobbing"
+  - title:
+      de: "klicksafe: Cybergrooming"
+      en: "klicksafe: Cybergrooming (German)"
+    url: "https://www.klicksafe.de/cybergrooming"
+  - title:
+      de: "Nummer gegen Kummer: Kinder- und Jugendtelefon 116 111"
+      en: "Nummer gegen Kummer: helpline for children and young people, 116 111 (German)"
+    url: "https://www.nummergegenkummer.de/"
+  - title:
+      de: "klicksafe: Fake News (Prüfliste: Quelle, Fakten, Bilder, Aktualität)"
+      en: "klicksafe: Fake news (checklist: source, facts, pictures, up to date), German"
+    url: "https://www.klicksafe.de/desinformation-und-meinung/fake-news"
+  - title:
+      de: "Umweltbundesamt: Smartphones und Tablets (Umwelttipps), gelesen am 29.11.2026"
+      en: "German Environment Agency: Smartphones and tablets (environmental tips), German, read on 29 Nov 2026"
+    url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/smartphones-tablets"
+  - title:
+      de: "Umweltbundesamt: Wohin mit dem Elektroschrott? Alte Elektrogeräte richtig entsorgen, gelesen am 29.11.2026"
+      en: "German Environment Agency: Where to take electronic waste, German, read on 29 Nov 2026"
+    url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/wohin-dem-elektroschrott-alte-elektrogeraete"
+  - title:
+      de: "Umweltbundesamt: Grüne Informationstechnik (Green IT), gelesen am 29.11.2026"
+      en: "German Environment Agency: Green information technology (Green IT), German, read on 29 Nov 2026"
+    url: "https://www.umweltbundesamt.de/themen/digitalisierung/gruene-informationstechnik-green-it"
+  - title:
+      de: "Umweltbundesamt: Recyclingpapier ist gut für die Umwelt, gelesen am 29.11.2026"
+      en: "German Environment Agency: Recycled paper is good for the environment, German, read on 29 Nov 2026"
+    url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/recyclingpapier-ist-gut-fuer-die-umwelt"

@@ -1,0 +1,197 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Weg oder weitergegeben
+  en: Lost or passed on
+description:
+  de: "Datenschutz und Datensicherheit unterscheiden: an zwei Fällen der 7b, mit Merksatz."
+  en: "Telling data protection and data security apart: with two cases of class 7b and a rule to remember."
+competencies: [datenschutz-und-datensicherheit]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Zwei Pannen in einer Woche
+      en: Two mishaps in one week
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf der Seite davor ging es darum, Daten mit Einstellungen zu schützen. Nach dieser Seite kannst du
+            Datenschutz und Datensicherheit unterscheiden.
+
+            **Ben:** Mein Tablet ist beim Ausflug in den See gefallen. Alle Fotos sind weg. 😭
+
+            **Mia:** Hattest du keine Sicherungskopie?
+
+            **Lea:** Und wer hat unsere Telefonliste in die Gruppe der 7c geschickt? Da stehen meine Nummer und meine
+            Adresse drauf!
+
+            **Tom:** Sorry, das war ich. Die 7c wollte uns zum Turnier einladen.
+          en: |
+            The page before was about protecting data with settings. After this page you can tell data protection
+            and data security apart.
+
+            **Ben:** My tablet fell into the lake on the trip. All the photos are gone. 😭
+
+            **Mia:** Didn't you have a backup?
+
+            **Lea:** And who sent our phone list to the 7c group? My number and my address are on it!
+
+            **Tom:** Sorry, that was me. Class 7c wanted to invite us to the tournament.
+      - type: true-false
+        id: gleiches-problem
+        text:
+          de: Mit Bens Fotos und mit Leas Telefonnummer ist dasselbe passiert.
+          en: The same thing has happened to Ben's photos and to Lea's phone number.
+        answer: false
+        hint:
+          de: Sind die Daten noch da? Und wer hat sie?
+          en: Is the data still there? And who has it?
+        explanation:
+          de: Bens Fotos sind weg. Die Telefonliste ist noch da, aber jetzt haben sie Menschen, die sie nicht haben sollten.
+          en: Ben's photos are gone. The phone list still exists, but now people have it who should not have it.
+  - type: section
+    id: idee
+    title:
+      de: Menschen schützen, Daten schützen
+      en: Protecting people, protecting data
+    blocks:
+      - type: definition
+        term:
+          de: Datenschutz
+          en: data protection
+        explanation:
+          de: Schützt Menschen davor, dass andere ihre Daten unerlaubt sammeln, benutzen oder weitergeben.
+          en: Protects people from others collecting, using or passing on their data when they are not allowed to.
+      - type: definition
+        term:
+          de: Datensicherheit
+          en: data security
+        explanation:
+          de: Schützt Daten davor, verloren zu gehen, verändert zu werden oder in fremde Hände zu kommen.
+          en: Protects data from being lost, changed or getting into the wrong hands.
+      - type: text
+        text:
+          de: |
+            Bei Lea geht es um **Datenschutz**: Leas Daten wurden ohne Erlaubnis weitergegeben. Kein Gerät ist kaputt,
+            ein Mensch hat etwas weitergeschickt. Tom hätte vorher fragen müssen.
+
+            Bei Ben geht es um **Datensicherheit**: Bens Fotos sind verloren. Eine **Datensicherung**, also eine Kopie
+            an einem anderen Ort, hätte sie gerettet. Sie ist eine Maßnahme der Datensicherheit.
+
+            Beides hängt zusammen: Ein sicheres Passwort schützt die Daten und damit auch die Menschen, zu denen sie
+            gehören. Datensicherheit hilft dem Datenschutz.
+          en: |
+            Lea's case is about **data protection**: Lea's data was passed on without permission. No device is broken; a
+            person sent something on. Tom should have asked first.
+
+            Ben's case is about **data security**: Ben's photos are lost. A **backup**, a copy in another place, would
+            have saved them. It is one way of keeping data secure.
+
+            The two are linked: a secure password protects the data and so also the people it belongs to. Data
+            security helps data protection.
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: "**Datenschutz schützt Menschen, Datensicherheit schützt Daten.** Den ersten Teil sagt die Datenschutzaufsicht von Rheinland-Pfalz so: „Datenschutz schützt Menschen, nicht Daten.“"
+              en: "**Data protection protects people, data security protects data.** The data protection authority of Rhineland-Palatinate puts the first part like this: “Data protection protects people, not data.”"
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: begriffe
+        text:
+          de: Welcher Begriff passt zu welcher Beschreibung?
+          en: Which term goes with which description?
+        pairs:
+          - left: { de: Datenschutz, en: data protection }
+            right:
+              { de: schützt Menschen vor dem Missbrauch ihrer Daten, en: protects people from misuse of their data }
+          - left: { de: Datensicherheit, en: data security }
+            right:
+              {
+                de: "schützt Daten vor Verlust, Veränderung und fremdem Zugriff",
+                en: "protects data from loss, change and access by others",
+              }
+          - left: { de: Datensicherung, en: backup }
+            right: { de: "eine Kopie, um verlorene Daten zurückzuholen", en: "a copy to get lost data back" }
+        distractors:
+          - { de: löscht alle Daten nach einem Jahr, en: deletes all data after a year }
+        hint:
+          de: Eine Datensicherung ist ein Werkzeug. Für welches der beiden Ziele?
+          en: A backup is a tool. For which of the two goals?
+        explanation:
+          de: Datenschutz und Datensicherheit sind zwei Ziele. Die Datensicherung ist ein Mittel für das zweite.
+          en: Data protection and data security are two goals. A backup is a way to reach the second one.
+      - type: matching
+        id: fall-zuordnen
+        text:
+          de: Geht es um Datenschutz oder um Datensicherheit? Ordne jeden Fall zu.
+          en: Is it about data protection or data security? Match each case.
+        pairs:
+          - left:
+              {
+                de: "Eine Spiele-App wertet Standorte aus, ohne zu fragen.",
+                en: "A game app analyses locations without asking.",
+              }
+            right: { de: "Datenschutz: ohne Erlaubnis genutzt", en: "data protection: used without permission" }
+          - left:
+              {
+                de: Ein Schadprogramm verändert Dateien auf dem Schulcomputer.,
+                en: Malware changes files on the school computer.,
+              }
+            right: { de: "Datensicherheit: Daten verändert", en: "data security: data changed" }
+          - left:
+              {
+                de: "Mia schickt Fotos einer Freundin herum, ohne zu fragen.",
+                en: "Mia sends photos of a friend around without asking.",
+              }
+            right:
+              { de: "Datenschutz: ohne Erlaubnis weitergegeben", en: "data protection: passed on without permission" }
+          - left:
+              {
+                de: Ein Stromausfall löscht eine nicht gespeicherte Datei.,
+                en: A power cut wipes a file that was not saved.,
+              }
+            right: { de: "Datensicherheit: Daten verloren", en: "data security: data lost" }
+        hint:
+          de: "Frag bei jedem Fall: Sind die Daten weg oder kaputt? Oder hat sie jemand ohne Erlaubnis bekommen?"
+          en: "For each case ask: is the data gone or damaged? Or did someone get it without permission?"
+        explanation:
+          de: Werden Daten ohne Erlaubnis genutzt oder weitergegeben, geht es um Datenschutz. Gehen Daten verloren oder werden verändert, geht es um Datensicherheit.
+          en: When data is used or passed on without permission, it is about data protection. When data is lost or changed, it is about data security.
+      - type: single-choice
+        id: passwort-beides
+        text:
+          de: Selin schützt den Klassenchat mit einem sicheren Passwort. Wozu gehört das?
+          en: Selin protects the class chat with a secure password. What does that belong to?
+        options:
+          - text: { de: "zu beidem: Datensicherheit und Datenschutz", en: "to both: data security and data protection" }
+            correct: true
+            info:
+              de: Das Passwort hält Fremde von den Daten fern. Damit schützt es auch die Menschen im Chat.
+              en: The password keeps strangers away from the data. So it also protects the people in the chat.
+          - text: { de: nur zur Datensicherheit, en: only to data security }
+            correct: false
+            info:
+              de: Es schützt die Daten, ja. Aber im Chat stehen Nachrichten von Menschen. Die schützt es mit.
+              en: It protects the data, yes. But the chat holds messages from people. It protects them too.
+          - text: { de: nur zum Datenschutz, en: only to data protection }
+            correct: false
+            info:
+              de: Es schützt auch die Daten selbst vor fremdem Zugriff. Das ist Datensicherheit.
+              en: It also protects the data itself from access by others. That is data security.
+        explanation:
+          de: Datensicherheit hilft dem Datenschutz. Ein Passwort ist ein gutes Beispiel dafür.
+          en: Data security helps data protection. A password is a good example of that.
+      - type: text
+        text:
+          de: "Als Nächstes macht Tom beim Schulfest ein lustiges Foto von Lea. Darf Tom es in den Klassenchat stellen?"
+          en: "Next, Tom takes a funny photo of Lea at the school fair. May Tom post it in the class chat?"

@@ -6,8 +6,8 @@ description: Use for any content work in this app - researching, writing, extend
 # Content guide of this app
 
 Explainer „Leben in der digitalen Welt: Fälle und Urteile“ (lernapps/apps#505, Epic Informatik #509), Strang
-`informatik/gesellschaft`, Format 2, Sprachen `[de, en]`. Welle 1 ist Kapitel `ich` (Klasse 5-6). Kapitel 2 und 3
-(7-8) und Kapitel 4 (9-10) kommen später als Inkremente.
+`informatik/gesellschaft`, Format 2, Sprachen `[de, en]`. Welle 1 ist Kapitel `ich` (Klasse 5-6). Welle 2 sind
+Kapitel `daten` und `netz` (Klasse 7-8, Inkrement 7-8). Kapitel 4 (9-10) kommt später als Inkrement.
 
 ## Curriculum
 
@@ -45,16 +45,87 @@ Kapitel `ich` „Ich in der digitalen Welt“ (5-6), in dieser Reihenfolge:
    `UrteilAufgabe` Fall 3a (ganzen Text abgeben, `erlaubt: [1, 2]`) und Fall 3b (erklären lassen und prüfen,
    `erlaubt: [3, 4, 5]`). Abschnitt `rueckblick`: Tabelle der Fälle 1, 2, 3a, 3b mit dem, was am meisten wiegt (ohne Stufen, sonst verrät sie die Lösung vor „Prüfen“). Das Kapitel endet ohne Verweis auf ein noch nicht gebautes Kapitel.
 
-Geplant, nicht gebaut: Kapitel 2 „Meine Daten gehören mir“ (7-8: personenbezogene-daten, eigene-daten-schuetzen,
-datenschutz-und-datensicherheit, recht-am-eigenen-bild), Kapitel 3 „Kommunizieren und urteilen im Netz“ (7-8:
-digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-digitaler-geraete), Kapitel 4
-„Recht, Lizenzen und große Datenmengen“ (9-10: datenschutzrecht, daten-in-datenbanken, big-data, lizenzmodelle).
+Kapitel `daten` „Meine Daten gehören mir“ (7-8), in dieser Reihenfolge:
+
+1. `daten/das-brauchst-du`: Sammel-Wiederholung,
+   `recap: [informatik/information-und-daten, informatik/datensicherung, informatik/sicheres-passwort]`, mit Links
+   zu `lernapps.net/informatik-daten-codieren/information/daten/`, `…/informatik-dateien/schuetzen/datensicherung/`
+   und `…/schuetzen/passwort/` (en: `/en/` nach dem App-Namen). Übung: `zahl-ohne-deutung`.
+2. `daten/datenspur` (`personenbezogene-daten`, Musterseite Kapitel 2): „Ich kann erklären, was personenbezogene
+   Daten sind, und an Beispielen beschreiben, wo sie gesammelt und genutzt werden.“ Chat (Frau Berg gibt die
+   Aufgabe), Datenspur, `definition` personenbezogene Daten, „zusammen verraten Angaben mehr“, Merke zum Ort im Foto
+   (Ausschalten erst auf der nächsten Seite). Übungen: `ohne-nachname` (true-false, Einstieg),
+   `welche-personenbezogen` (multiple-choice), `wie-bekam-die-app` (matching mit Distraktor),
+   `ohne-standort` (number: Standort der Karten-App aus, wie viele bleiben? 6; Fehler 7 und 5; Datenspur als `material`), `zusammen-mehr` (single-choice, Bens Training: regelmäßige Orte und Zeiten verraten Gewohnheiten). Die Übungen nutzen
+   andere Angaben als das Bild, damit das Bild keine Lösung zeigt.
+3. `daten/app-einstellungen` (`eigene-daten-schuetzen`): „Ich kann sparsam mit meinen Daten umgehen und
+   Einstellungen wählen, die meine Privatsphäre schützen.“ Jonas Quiz-App will Standort, Kontakte, Mikrofon.
+   `definition` App-Berechtigung, Datensparsamkeit; drei Einstellungen (Profil nur für Freunde, Standort für Fotos
+   aus, Spielname); Link Passwort (#492). Übungen: `ablehnen-geht-nicht` (true-false), `was-braucht-quiz`
+   (multiple-choice), `einstellung-wirkung` (matching), `UrteilAufgabe` „Alles erlauben“ (`erlaubt: [1, 2]`).
+4. `daten/schutz-und-sicherheit` (`datenschutz-und-datensicherheit`): „Ich kann Datenschutz (Schutz von Personen)
+   und Datensicherheit (Schutz der Daten vor Verlust und Zugriff) unterscheiden.“ Bens Tablet im See (Sicherheit),
+   Toms Weiterleiten der Telefonliste an die 7c (Schutz: Weitergabe ohne Erlaubnis, kein Leck in der Technik).
+   `definition` Datenschutz, Datensicherheit; Datensicherung ist ein Mittel der Datensicherheit; „Datensicherheit
+   hilft dem Datenschutz“ (Passwort). Merke „Datenschutz schützt Menschen, Datensicherheit schützt Daten“, erster
+   Teil nach LfDI RLP. Übungen: `gleiches-problem` (true-false), `begriffe` (matching mit Datensicherung),
+   `fall-zuordnen` (matching, rechte Seiten mit Grund, weil `matching` keine doppelten rechten Einträge erlaubt),
+   `passwort-beides` (single-choice). Keine Aufgabe, in der das Passwort „nur“ Datensicherheit ist (Fachprüfer).
+5. `daten/schulfest-foto` (`recht-am-eigenen-bild`): „Ich kann erklären, was das Recht am eigenen Bild bedeutet, und
+   beachten, wann ich Fotos anderer veröffentlichen darf.“ Toms Foto von Lea mit Sahne im Gesicht. `quote` § 22 Satz 1
+   KUG (gemeinfrei, Link `…/kunsturhg/__22.html`), `definition` Recht am eigenen Bild, Einwilligung. Recht so gesagt:
+   Das Gesetz regelt Verbreiten und öffentliches Zeigen, nicht das Fotografieren; in eine Chatgruppe schicken ist
+   Verbreiten; „Fragst du vorher und die Person sagt ja, ist es in Ordnung“; Eltern; Schulhomepage mit schriftlicher
+   Einwilligung. § 23 nur mit eindeutigen Fällen (Beiwerk, Menge bei einem Umzug), Abs. 2 einmal genannt. Kasten
+   „Zwei Rechte an einem Foto“ (Urheberrecht schützt Tom, Recht am eigenen Bild schützt Lea), keine Rechtsberatung,
+   kein „strafbar“. Übungen: `wer-entscheidet` (single-choice), `fotografieren-verboten` (true-false, in `idee`
+   direkt nach dem Zitat), `einwilligung-oder-ausnahme` (matching), `UrteilAufgabe` (`erlaubt: [1, 2]`, fünf Gründe,
+   zwei zählen nicht: Tom hat fotografiert, das Foto ist gut gelungen). `rueckblick`: Tabelle der drei Fälle ohne Stufen.
+
+Kapitel `netz` „Kommunizieren und urteilen im Netz“ (7-8), in dieser Reihenfolge:
+
+1. `netz/das-brauchst-du`: Sammel-Wiederholung,
+   `recap: [informatik/internetdienste, informatik/webseite-abrufen, informatik/computer-bestandteile]`, Links zu
+   `lernapps.net/informatik-internet/webseite/dienste/`, `…/webseite/abruf/` und
+   `…/informatik-computer/innen/bestandteile/` (en: `/en/` nach dem App-Namen). Übung: `wer-liefert-webseite`.
+2. `netz/einladung` (`digitale-kommunikation`): „Ich kann Möglichkeiten der digitalen Kommunikation wie E-Mail,
+   Messenger und soziale Netzwerke nach Chancen und Risiken vergleichen.“ Alis Einladung (Birkenweg 7, Samstag 15
+   Uhr). Zwei Fragen: Wer kann mitlesen? Wie leicht wird es weitergegeben? Zwei Tabellen (Chance, Risiko) mit je zwei Spalten, damit nichts bei 360 px überläuft. Übungen:
+   `nur-die-klasse` (single-choice), `wer-sieht-es` (ordering), `weg-eigenschaft` (matching), `UrteilAufgabe`
+   öffentlicher Beitrag mit Adresse (`erlaubt: [1, 2]`).
+3. `netz/vier-nachrichten` (`gefahren-im-netz`): „Ich kann Gefahren im Netz wie Phishing, Abofallen, gefälschte
+   Identitäten und Cybermobbing erkennen und weiß, wie ich mich verhalte.“ Vier Nachrichten an Lea (E-Mail von
+   „Kundenservice“, Domain `spielkonto-hilfe.example`, keine E-Mail-Adresse, weil der Build sie als Link liest; SMS
+   mit Gewinn; „Kim, 13“; Mobbing gegen Ben ohne ausformulierte Beleidigungen). Zwei Tabellen (woran erkennen, was tun) nach
+   Verbraucherzentrale und klicksafe, `definition` Phishing, Drittanbietersperre (stoppt nicht, was du im App-Store mit
+   Karte oder Guthaben bezahlst, und kein laufendes Abo), Kasten Hilfe (Begriff Cybergrooming, Nummer gegen Kummer
+   116 111, Zwei-Faktor-Anmeldung „schützt viel besser“, Code nie weitergeben). Nur Schutz, kein echt
+   wirkendes Formular. Übungen: `was-ist-seltsam` (single-choice), `nachricht-gefahr` (matching mit neuen
+   Nachrichten, die je nur zu einer Zeile der Tabelle passen; Distraktor Schadprogramm wie auf `schutz-und-sicherheit`), `was-hilft-ben` (multiple-choice), `was-sperrt-die-sperre`
+   (single-choice), `UrteilAufgabe` Lea schickt Kim ein Foto (`erlaubt: [1, 2]`; der Grund dafür ist „kein Treffen“, nicht
+   „Kim war freundlich“, denn „sehr nett“ ist laut Tabelle ein Warnzeichen).
+4. `netz/kettenmeldung` (`informationen-bewerten`): „Ich kann im Internet gezielt suchen und die Glaubwürdigkeit von
+   Quellen und Suchergebnissen prüfen.“ Toms Eilmeldung „alle Schulen zu“ mit altem Foto aus einer anderen Stadt.
+   Kasten „Prüfliste zum Mitnehmen (nach klicksafe)“, eigene Fassung: Quelle, Fakten, Bilder (auch KI), Aktualität;
+   Suchtreffer mit „Anzeige“ sind Werbung. Übungen: `ausrufezeichen` (true-false), `frage-pruefschritt` (matching),
+   `gute-treffer` (multiple-choice), `UrteilAufgabe` ungeprüft weiterleiten (`erlaubt: [1, 2]`, Fachprüfer).
+5. `netz/neues-handy` (`umweltbilanz-digitaler-geraete`): „Ich kann beschreiben, wie Herstellung, Nutzung und
+   Entsorgung digitaler Geräte die Umwelt belasten, und das mit Papier vergleichen.“ Mias Handy mit Sprung. Bild
+   `lebensweg.svg`, Fakten nur vom UBA (Herstellung größte Wirkung beim Smartphone, lange nutzen, nie Hausmüll,
+   Sammelquote 2021 38,6 % von 65 %; Recyclingpapier „braucht nur“ etwa 50 % Energie und rund ein Drittel Wasser).
+   Übungen: `laden-groesste-last` (true-false, Einstieg vor dem Bild; keine Reihenfolge-Übung, weil das Bild die
+   Reihenfolge zeigt und alle Abschnitte zugleich sichtbar sein können), Satz zu Sicherheits-Updates (Grund dafür im Urteil),
+   `altes-handy` (multiple-choice), `recyclingpapier` (single-choice), `UrteilAufgabe` neues Handy statt Reparatur
+   (`erlaubt: [2, 3, 4]`: Sicherheit gegen Umwelt). `rueckblick`: Tabelle der vier Fälle ohne Stufen.
+
+Geplant, nicht gebaut: Kapitel 4 „Recht, Lizenzen und große Datenmengen“ (9-10: datenschutzrecht,
+daten-in-datenbanken, big-data, lizenzmodelle).
 
 ## Content structure
 
 - Jedes Kapitel beginnt mit einem Fall und endet mit einem eigenen Urteil auf der Urteilsskala.
 - Abschnitts-ids auf allen Seiten gleich:
-  - `einstieg`: Szene der 6b und eine leichte erste Frage.
+  - `einstieg`: Szene der 6b (Bild) oder Klassenchat der 7b und eine leichte erste Frage.
   - `idee`: die Erklärung, mit Tabelle und `definition`.
   - `urteil`: nur wo die Urteilsskala eingeführt oder im Rückblick gezeigt wird.
   - `uebung`: mindestens 4 Übungen vom Erkennen zum Anwenden, am Ende die `UrteilAufgabe`.
@@ -64,7 +135,7 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
 - Nach jeder `UrteilAufgabe` steht: „Erklär dein Urteil jemandem neben dir.“ (en: „Explain your judgement to someone
   next to you.“)
 - Länge: höchstens 350 Wörter zum Lesen und höchstens 4 Textblöcke in Folge.
-- Geschichte: die Klasse 6b mit drei Fällen.
+- Geschichte Kapitel `ich`: die Klasse 6b mit drei Fällen (Kapitel `daten` und `netz`: siehe „Geschichte der 7b“).
   - Jona (11): kurze rotblonde Haare #c8642a, Haut #f3d2b3, grüner Kapuzenpulli #2e8b57.
   - Selin (11): lange dunkelbraune Haare mit Pferdeschwanz #3b2314, Haut #d9a27a, orange Jacke #e07b24.
   - Mia (11): schwarze Locken #222, runde Brille, Haut #8d5a3b, lila Jacke #7b4fb8.
@@ -77,6 +148,18 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
     hat kein Smartphone.
   - Fall 3 (Seite 5): Jona soll einen Text über Igel im Winter schreiben und nutzt eine Chat-KI.
   - Pronomen: Für Jona, Ali und andere Kinder ohne festgelegtes Pronomen steht der Name, nicht „er“ oder „sie“.
+
+### Geschichte der 7b (Kapitel `daten` und `netz`)
+
+| Was | Festlegung |
+|---|---|
+| Klasse | 7b, alle 12: Jona, Selin, Mia, Tom, Ben, Ali, Lea; Klassenlehrerin Frau Berg, unterrichtet auch Informatik |
+| Form | Klassenchat der 7b als `text`-Block, eine Nachricht je Absatz (`**Selin:** …`), Leerzeile dazwischen; keine Szenenbilder |
+| Vorstellung | `daten/das-brauchst-du` stellt Klasse, Alter, Frau Berg und den Klassenchat vor |
+| Kapitel `daten` | Selins Tag mit Apps (Datenspur) → Jonas neue Quiz-App → Ben verliert Fotos, eine Klassenliste wird weitergeleitet → Toms Foto von Lea beim Schulfest |
+| Kapitel `netz` | Alis Geburtstagseinladung → vier Nachrichten an Lea → Kettenmeldung im Klassenchat → Mias Handy mit gesprungenem Bildschirm |
+| Geräte | Smartphones der Kinder, Bens Tablet; keine Marken |
+| Adressen, Absender | erfunden, Domain `.example`; nichts sieht aus wie eine echte Marke |
 
 ## Terminology
 
@@ -135,14 +218,20 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
 - `src/images/berufsbesuch.svg`: Herr Kaya mit Kasse und Brot, Frau Schulte mit Melkroboter und Milchkanne, Frau
   Nguyen mit Laptop; gleicher Stil wie die Kinder.
 - `src/images/hausaufgaben.svg`: Jona am Schreibtisch, Tablet mit zwei Sprechblasen ohne Text, Buch mit Igel.
+- `src/images/lebensweg.svg`: vier Kästen mit Pfeilen, Berg mit Gestein und Spitzhacke, Fabrik, Smartphone am
+  Ladekabel, grüne Sammeltonne #2e7d6b mit Kreislaufpfeilen; Nummern und Namen in der Legende.
 - **Urteilsskala** (`Urteilsskala.vue` Anzeige, `UrteilAufgabe.vue` Übung, gemeinsames Aussehen in
   `Urteilsskala.ts`): fünf Stufen als Leiste, Farben 1 #b5473a, 2 #bf7537, 3 #a67c2a, 4 #7c9052, 5 #2e7d6b (jede
   ≥ 3:1 auf Weiß und auf #1a1a1a, getestet). Jede Stufe hat einen Kreis mit Zahl auf `--page-surface` und das Wort
   darunter auf dem Seitenhintergrund, nie Text auf Farbe. Ein Urteil ist durch Rahmen und Zeiger markiert, nicht
   durch Farbe allein. Die Anzeige kann den Fall, einen Zeiger und die Gründe dafür und dagegen zeigen.
-- **Datenspur** (ab Kapitel 2, Skizze `.vibe/sketches/datenspur.svg`): eine Figur und Fußabdrücke mit je einer
-  Angabe; Farbe und Form je Art (Steckbrief, Posten, Spielen); neue Angaben gestrichelt; Zählung „bekannt: n
-  Angaben“. Wird eine Komponente `Datenspur` mit Texten als Props und einer Liste für `nojs`.
+- **Datenspur** (`src/images/datenspur.svg`, ab Kapitel 2, `labelled-figure`, keine Komponente): links Selin (def
+  `#selin`), rechts acht Fußspuren in zwei Reihen (1–4 oben, 5–8 unten), jede eine Angabe. Das Zeichen in der Spur
+  zeigt, wie die Angabe entstand: blauer Kreis #2f5fb3 = ins eigene Konto oder Profil eingetippt, braunes Quadrat
+  #a4500f = geteilt, damit andere es sehen (Foto, Nachricht, Kommentar), grünes Dreieck #23704a = beim Nutzen
+  gesammelt. Die Zehen zeigen nach rechts; die Nummern sind die Reihenfolge von Selins Liste, die Bildunterschrift
+  nennt den Schlüssel der Zeichen. Die Angaben stehen in der Legende der Seite, nie im Bild.
+  Unten rechts bleibt Platz für das Lizenz-Abzeichen (viewBox 520 × 340).
 
 ## Sources
 
@@ -151,6 +240,11 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
   und Lehre), § 63 (Quellenangabe), § 64 (70 Jahre nach dem Tod), § 72 (Lichtbilder, 50 Jahre). Stand: zuletzt
   geändert durch Art. 2 G v. 26.5.2026 (BGBl. 2026 I Nr. 157); steht in `src/app.yaml` unter `sources`. Bei einem
   neuen Kapitel den Stand neu lesen und dort ändern.
+- Kunsturhebergesetz (KUG), https://www.gesetze-im-internet.de/kunsturhg/, gelesen 2026-11-29: § 22 (Einwilligung),
+  § 23 (Ausnahmen, Abs. 2 berechtigtes Interesse). Stand: zuletzt geändert durch Art. 3 § 31 G v. 16.2.2001 I 266.
+- LfDI Rheinland-Pfalz, Startseite https://www.datenschutz.rlp.de/ (Abschnitt Datenschutz), gelesen 2026-11-29:
+  „Datenschutz schützt Menschen, nicht Daten.“ Der Satz steht nicht auf der Unterseite „Datenschutz“ (Fachprüfung). Eine Behördenquelle, die Datenschutz und Datensicherheit ausdrücklich
+  gegenüberstellt, fand sich nicht; die Unterscheidung folgt der Karte und dem Fachprüfer.
 - Creative Commons, gelesen 2026-11-26: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.de), CC0
   (https://creativecommons.org/publicdomain/zero/1.0/deed.de), die sechs Lizenzen
   (https://creativecommons.org/share-your-work/cclicenses/), Empfehlung TASL
@@ -171,11 +265,16 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
    eintragen.
 3. Jede Seite bekommt `competencies: [<id>]`, die Abschnitte oben und Texte als Map `{ de, en }`.
 4. Der Fall des Kapitels endet mit einer `UrteilAufgabe` (Props wie oben). Kapitel 2 führt die Datenspur ein.
-5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. Kapitel `ich`: je Seite zwei (keine Wiederholung, keine UrteilAufgabe, weil ihr Fall auf der Seite steht).
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. Alle Kapitel: je Seite zwei (keine Wiederholung, keine UrteilAufgabe, weil ihr Fall auf der Seite steht); nur Übungen, die ohne ihre Seite verständlich sind (kein Hinweis auf „Tabelle“, „Prüfliste“, „Zitat“), mit Bild als `material`.
 6. `npx vp check --fix`, `npx --no -- lernapps check`, dann committen.
 
 ## Rules learned from mistakes
 
+- Lernenden-Prüfung ganze App: Eine Zuordnung darf rechts keinen Namen aus der linken Seite nennen (verrät das Paar);
+  jedes linke Beispiel passt nur zu einem Merkmal der Seite. Wiederholungsseiten heißen je Kapitel anders („Das
+  brauchst du für deine Daten“, „… fürs Netz“), sonst ist der Link „Weiter“ mehrdeutig. Für die 7b heißt die Gruppe
+  immer „Klassenchat“.
+- `matching` erlaubt keinen rechten Eintrag zweimal: bei zwei Klassen die rechte Seite mit dem Grund schreiben.
 - Text mit „: “, „?“ oder einem Komma in einer Flow-Map (`{ de: …, en: … }`) immer in Anführungszeichen (sechsmal
   brach der Build daran).
 - Die Rückmeldung (`warum`) einer UrteilAufgabe nennt nie die Einordnung („spricht dafür“), sondern stellt eine
@@ -185,4 +284,6 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
 - Geschmack („schön“, „cool“, „mag die Farbe nicht“) zählt nie; ein Wunsch der Beteiligten („Die Klasse wünscht
   sich …“) zählt dafür, wiegt aber wenig. Beispiel und Aufgaben müssen das gleich behandeln (Fachprüfung).
 - Nicht „für alles brauchst du Erlaubnis“ schreiben: Die Ausnahme für den Unterricht (§ 60a) gilt auch für Seite 2.
+- Lernenden-Prüfung Datenspur: Eine Übung darf nicht dieselben Angaben abfragen, die ein Bild der Seite schon
+  zeigt; ein Zählen im Bild ist nur Abhaken, besser eine Frage mit einem Schritt mehr (was bleibt, wenn …).
 - Ein Foto ist „geschützt“; nicht jedes Foto ist ein Werk im Sinn von § 2, einfache Fotos schützt § 72 als Lichtbilder.

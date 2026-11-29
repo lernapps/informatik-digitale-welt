@@ -1,0 +1,263 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das Foto vom Schulfest
+  en: The photo from the school fair
+description:
+  de: "Recht am eigenen Bild: wann du ein Foto von anderen weiterschicken oder zeigen darfst, nach § 22 und § 23 KUG."
+  en: "Right to your own image: when you may send on or show a photo of other people, under sections 22 and 23 of the German Art Copyright Act."
+competencies: [recht-am-eigenen-bild]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein lustiges Foto
+      en: A funny photo
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf der Seite davor hat Tom eine Liste ohne Erlaubnis weitergeschickt. Nach dieser Seite kannst du erklären,
+            was das Recht am eigenen Bild bedeutet, und entscheiden, wann du Fotos von anderen zeigen darfst.
+
+            **Tom:** Schulfest war super! Ich hab Lea fotografiert, mit Sahne im Gesicht. 😂 Soll ich's reinstellen?
+
+            **Ali:** Ja, los!
+
+            **Selin:** Hast du Lea gefragt?
+          en: |
+            On the page before, Tom passed on a list without permission. After this page you can explain what the
+            right to your own image means, and decide when you may show photos of other people.
+
+            **Tom:** The school fair was great! I took a photo of Lea with cream all over Lea's face. 😂 Shall I post it?
+
+            **Ali:** Yes, go on!
+
+            **Selin:** Did you ask Lea?
+      - type: single-choice
+        id: wer-entscheidet
+        text:
+          de: Wer entscheidet, ob das Foto in den Klassenchat darf?
+          en: Who decides whether the photo may go into the class chat?
+        options:
+          - text: { de: Lea, en: Lea }
+            correct: true
+            info:
+              de: Lea ist auf dem Foto zu erkennen. Darum entscheidet Lea, ob andere es sehen.
+              en: Lea can be recognised in the photo. So Lea decides whether others see it.
+          - text: { de: "Tom, der das Foto gemacht hat", en: "Tom, who took the photo" }
+            correct: false
+            info:
+              de: Wer ein Foto macht, hat das Urheberrecht daran. Über Lea im Bild entscheidet Tom damit nicht.
+              en: Whoever takes a photo has the copyright in it. That does not let Tom decide about Lea in the picture.
+          - text:
+              { de: "die Klasse, wenn die meisten es lustig finden", en: "the class, if most of them find it funny" }
+            correct: false
+            info:
+              de: Wie viele lachen, ändert nichts daran, wer auf dem Foto ist. Es geht um Leas Bild.
+              en: How many people laugh does not change who is in the photo. It is about Lea's image.
+        explanation:
+          de: Wer auf einem Foto zu erkennen ist, bestimmt mit, was mit dem Foto passiert. Das ist das Recht am eigenen Bild.
+          en: Anyone who can be recognised in a photo has a say in what happens to it. That is the right to your own image.
+  - type: section
+    id: idee
+    title:
+      de: Was das Gesetz sagt
+      en: What the law says
+    blocks:
+      - type: definition
+        term:
+          de: Recht am eigenen Bild
+          en: right to your own image
+        explanation:
+          de: Du darfst selbst bestimmen, ob ein Bild, auf dem du zu erkennen bist, weitergegeben oder öffentlich gezeigt wird.
+          en: You may decide yourself whether a picture in which you can be recognised is passed on or shown in public.
+      - type: definition
+        term:
+          de: Einwilligung
+          en: consent
+        explanation:
+          de: Die Erlaubnis, die eine Person vorher und freiwillig gibt.
+          en: Permission that a person gives beforehand and freely.
+      - type: quote
+        text:
+          de: "Bildnisse dürfen nur mit Einwilligung des Abgebildeten verbreitet oder öffentlich zur Schau gestellt werden."
+          en: "Bildnisse dürfen nur mit Einwilligung des Abgebildeten verbreitet oder öffentlich zur Schau gestellt werden. (In English: Portraits may only be spread or shown in public with the consent of the person shown.)"
+        origin:
+          author: { de: Deutsches Reich, en: German Reich }
+          work: { de: "Kunsturhebergesetz (KUG), § 22 Satz 1", en: "Art Copyright Act (KUG), section 22, sentence 1" }
+          year: 1907
+        source: "https://www.gesetze-im-internet.de/kunsturhg/__22.html"
+        licence: gemeinfrei
+      - type: true-false
+        id: fotografieren-verboten
+        text:
+          de: "§ 22 KUG regelt vor allem, ob man jemanden fotografieren darf."
+          en: "Section 22 of the KUG is mainly about whether you may take a photo of someone."
+        answer: false
+        hint:
+          de: Welche zwei Dinge brauchen nach § 22 eine Einwilligung?
+          en: Which two things need consent under section 22?
+        explanation:
+          de: § 22 regelt das Verbreiten und das öffentliche Zeigen. Dafür braucht es die Einwilligung der Person auf dem Bild.
+          en: Section 22 is about spreading a picture and showing it in public. For that, the person in the picture must give consent.
+      - type: text
+        text:
+          de: |
+            Das Gesetz regelt hier nicht das Fotografieren, sondern das **Verbreiten** und **öffentliche Zeigen**.
+            Auch ein Foto in eine Chatgruppe zu schicken, ist Verbreiten: Es geht an andere weiter. Fragst du vorher
+            und die Person sagt ja, ist es in Ordnung. Bei Kindern fragt man meist auch die Eltern. Für die
+            Schulhomepage holt die Schule vorher eine Einwilligung ein, meist schriftlich von den Eltern.
+
+            § 23 nennt **Ausnahmen**, zum Beispiel: Eine Person ist nur zufällig neben einem Gebäude zu sehen
+            (**Beiwerk**), oder ein Bild zeigt die Menge bei einem Umzug (**Versammlung**). Wer aber groß
+            herausgehoben ist, für den gilt das nicht. Und auch mit Ausnahme ist nicht alles erlaubt, was einer Person
+            schadet (§ 23 Abs. 2).
+          en: |
+            Here the law is not about taking photos but about **spreading** them and **showing them in public**.
+            Sending a photo to a chat group is spreading it too: it goes on to others. If you ask first and the person
+            says yes, it is fine. With children, people usually ask the parents too. For the school website, the school
+            gets consent first, usually in writing from the parents.
+
+            Section 23 names **exceptions**, for example: a person can only be seen by chance next to a building
+            (**incidental**), or a picture shows the crowd at a parade (**gathering**). But this does not apply to
+            someone who stands out large in the picture. And even with an exception, not everything is allowed that
+            harms a person (section 23, subsection 2).
+      - type: note
+        title:
+          de: Zwei Rechte an einem Foto
+          en: Two rights in one photo
+        blocks:
+          - type: text
+            text:
+              de: "Das Urheberrecht schützt Tom, der das Foto gemacht hat. Das Recht am eigenen Bild schützt Lea, die darauf zu sehen ist. Diese Seite ist keine Rechtsberatung. Bist du unsicher, frag deine Lehrerin oder deinen Lehrer."
+              en: "Copyright protects Tom, who took the photo. The right to your own image protects Lea, who is in it. This page is not legal advice. If you are unsure, ask your teacher."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: einwilligung-oder-ausnahme
+        text:
+          de: Braucht es eine Einwilligung, oder gilt eine Ausnahme? Ordne zu.
+          en: Is consent needed, or does an exception apply? Match them.
+        pairs:
+          - left: { de: Lea groß im Bild im Klassenchat, en: Lea large in the picture in the class chat }
+            right:
+              {
+                de: "Einwilligung nötig: eine Person steht im Mittelpunkt",
+                en: "consent needed: one person is the focus",
+              }
+          - left: { de: "Foto vom Rathaus, ganz klein ein Fußgänger", en: "photo of the town hall, a tiny passer-by" }
+            right: { de: "Ausnahme: die Person ist nur Beiwerk", en: "exception: the person is only incidental" }
+          - left: { de: Die Menge beim Stadtlauf von weitem, en: The crowd at the town run from far away }
+            right: { de: "Ausnahme: Bild einer Versammlung", en: "exception: picture of a gathering" }
+        distractors:
+          - { de: "Ausnahme: das Foto ist lustig", en: "exception: the photo is funny" }
+        hint:
+          de: Frag bei jedem Bild, ob eine Person im Mittelpunkt steht oder nur zufällig zu sehen ist.
+          en: For each picture, ask whether a person is the focus or can only be seen by chance.
+        explanation:
+          de: Die Ausnahmen gelten, wenn Personen nur nebenbei oder als Teil einer Menge zu sehen sind. Ob ein Foto lustig ist, spielt keine Rolle.
+          en: The exceptions apply when people are only seen in passing or as part of a crowd. Whether a photo is funny does not matter.
+      - type: vue-component
+        component: UrteilAufgabe
+        props:
+          fall:
+            de: "Fall: Tom stellt das Foto von Lea mit Sahne im Gesicht in den Klassenchat, ohne Lea zu fragen."
+            en: "Case: Tom posts the photo of Lea with a cream-covered face in the class chat, without asking Lea."
+          stufen:
+            - { de: geht nicht, en: not okay }
+            - { de: eher nicht, en: mostly not }
+            - { de: kommt darauf an, en: it depends }
+            - { de: eher okay, en: mostly okay }
+            - { de: ist okay, en: okay }
+          gruende:
+            - text:
+                de: Lea wurde nicht gefragt.
+                en: Lea was not asked.
+              zaehlt: dagegen
+              warum:
+                de: Wer entscheidet über ein Foto, auf dem man Lea erkennt?
+                en: Who decides about a photo in which Lea can be recognised?
+            - text:
+                de: Ein Foto, auf dem jemand peinlich aussieht, kann dieser Person schaden.
+                en: A photo in which someone looks embarrassed can harm that person.
+              zaehlt: dagegen
+              warum:
+                de: Wie würde es dir mit so einem Foto im Chat gehen?
+                en: How would you feel with a photo like that in the chat?
+            - text:
+                de: Die Klasse würde darüber lachen.
+                en: The class would laugh about it.
+              zaehlt: dafuer
+              warum:
+                de: Ist Spaß für die Klasse ein Vorteil, auch wenn er wenig wiegt?
+                en: Is fun for the class an advantage, even if it weighs little?
+            - text:
+                de: Tom hat das Foto selbst gemacht.
+                en: Tom took the photo.
+              zaehlt: nicht
+              warum:
+                de: Welches Recht hat Tom, weil Tom fotografiert hat, und um welches Recht geht es hier?
+                en: Which right does Tom have for taking the photo, and which right is this about?
+            - text:
+                de: Das Foto ist scharf und gut gelungen.
+                en: The photo is sharp and well taken.
+              zaehlt: nicht
+              warum:
+                de: Sagt die Qualität des Fotos etwas darüber, ob Lea es zeigen will?
+                en: Does the quality of the photo say anything about whether Lea wants it shown?
+          erlaubt: [1, 2]
+          gruendeTitel: { de: "Wie zählt jeder Grund?", en: "How does each reason count?" }
+          skalaTitel: { de: "Dein Urteil zu Toms Fall", en: "Your judgement on Tom's case" }
+          dafuer: { de: zählt dafür, en: counts for }
+          dagegen: { de: zählt dagegen, en: counts against }
+          nicht: { de: zählt nicht, en: does not count }
+          positionFalsch:
+            de: "Die Gründe stimmen. Stufe {stufe} „{wort}“ passt aber nicht dazu: Lea wurde nicht gefragt, und das Gesetz verlangt eine Einwilligung. Wiegt der Spaß das auf?"
+            en: "The reasons are right. But step {stufe} “{wort}” does not fit them: Lea was not asked, and the law requires consent. Does the fun make up for that?"
+          fehltGrund: { de: Ordne noch jeden Grund ein., en: Sort every reason first. }
+          fehltStufe: { de: Wähle noch eine Stufe auf der Skala., en: Choose a step on the scale first. }
+        examples:
+          accepted:
+            - { answer: { stufe: 1, einordnung: [dagegen, dagegen, dafuer, nicht, nicht] }, seed: 1 }
+            - { answer: { stufe: 2, einordnung: [dagegen, dagegen, dafuer, nicht, nicht] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 3, einordnung: [dagegen, dagegen, dafuer, nicht, nicht] }, seed: 1 }
+            - { answer: { stufe: 1, einordnung: [dagegen, dagegen, dafuer, dafuer, nicht] }, seed: 1 }
+      - type: text
+        text:
+          de: "Erklär dein Urteil jemandem neben dir. Fragt Tom vorher und Lea sagt ja, darf das Foto in den Chat."
+          en: "Explain your judgement to someone next to you. If Tom asks first and Lea says yes, the photo may go into the chat."
+  - type: section
+    id: rueckblick
+    title:
+      de: Rückblick auf das Kapitel
+      en: Looking back on the chapter
+    blocks:
+      - type: table
+        caption:
+          de: Die Fälle des Kapitels und was in ihnen am meisten wiegt
+          en: The cases of the chapter and what weighs most in them
+        header:
+          - { de: Fall, en: Case }
+          - { de: Was am meisten wiegt, en: What weighs most }
+        rows:
+          - - { de: Jona erlaubt der Quiz-App alles, en: Jona allows the quiz app everything }
+            - {
+                de: "Die App bekommt Daten, die sie nicht braucht, auch von anderen.",
+                en: "The app gets data it does not need, also from others.",
+              }
+          - - { de: Tom schickt die Telefonliste an die 7c, en: Tom sends the phone list to class 7c }
+            - { de: Daten anderer ohne Erlaubnis weitergegeben, en: Other people's data passed on without permission }
+          - - { de: Tom stellt Leas Foto in den Chat, en: Tom posts Lea's photo in the chat }
+            - {
+                de: "Lea wurde nicht gefragt, das Gesetz verlangt eine Einwilligung.",
+                en: "Lea was not asked, and the law requires consent.",
+              }
+      - type: text
+        text:
+          de: "In allen drei Fällen hilft dieselbe Frage: Wessen Daten sind das, und hat diese Person zugestimmt? Im nächsten Kapitel geht es darum, wie die 7b im Netz kommuniziert und Nachrichten prüft."
+          en: "In all three cases the same question helps: whose data is this, and did that person agree? The next chapter is about how class 7b communicates online and checks messages."

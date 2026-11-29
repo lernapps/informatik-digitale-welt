@@ -1,0 +1,91 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du für deine Daten
+  en: What you need for your data
+description:
+  de: "Kurz wiederholt: Information und Daten, Datensicherung und sichere Passwörter."
+  en: "A short recap: information and data, backups and secure passwords."
+recap: [informatik/information-und-daten, informatik/datensicherung, informatik/sicheres-passwort]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Jahr später in der 7b
+      en: One year later in class 7b
+    blocks:
+      - type: text
+        text:
+          de: |
+            Jona, Selin und Mia sind jetzt 12 und gehen in die Klasse **7b**. Auch Tom, Ben, Ali und Lea sind dabei.
+            Ihre Klassenlehrerin ist Frau Berg. Sie unterrichtet auch Informatik. Die 7b hat einen **Klassenchat**.
+            Darin siehst du in diesem Kapitel, was die Kinder erleben.
+
+            In diesem Kapitel geht es um deine eigenen Daten: Was verraten sie über dich, und wie schützt du sie?
+          en: |
+            Jona, Selin and Mia are now 12 and in class **7b**. Tom, Ben, Ali and Lea are there too. Their class
+            teacher is Ms Berg. She also teaches computing. Class 7b has a **class chat**. In this chapter you read
+            in it what happens to the children.
+
+            This chapter is about your own data: what does it give away about you, and how do you protect it?
+  - type: section
+    id: idee
+    title:
+      de: Kannst du das schon?
+      en: Can you do this already?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Dafür brauchst du drei Dinge aus anderen Apps. Prüfe dich kurz selbst:
+
+            - **Information und Daten:** Ich kann Information und Daten unterscheiden und erklären, dass Daten erst
+              durch ihre Deutung zu Information werden.
+              [Information und Daten](https://lernapps.net/informatik-daten-codieren/information/daten/)
+            - **Datensicherung:** Ich kann meine Daten durch Sicherungskopien und gespeicherte Zwischenstände vor
+              Verlust schützen. [Datensicherung](https://lernapps.net/informatik-dateien/schuetzen/datensicherung/)
+            - **Sichere Passwörter:** Ich kann ein sicheres Passwort bilden und erklären, wie ich meine Zugänge
+              schütze. [Sichere Passwörter](https://lernapps.net/informatik-dateien/schuetzen/passwort/)
+          en: |
+            For this you need three things from other apps. Check yourself quickly:
+
+            - **Information and data:** I can tell information and data apart and explain that data only becomes
+              information when someone interprets it.
+              [Information and data](https://lernapps.net/informatik-daten-codieren/en/information/daten/)
+            - **Backups:** I can protect my data from loss with backup copies and saved versions.
+              [Backups](https://lernapps.net/informatik-dateien/en/schuetzen/datensicherung/)
+            - **Secure passwords:** I can make a secure password and explain how I protect my accounts.
+              [Secure passwords](https://lernapps.net/informatik-dateien/en/schuetzen/passwort/)
+      - type: single-choice
+        id: zahl-ohne-deutung
+        text:
+          de: "Im Klassenchat steht nur die Zahl „14“. Was weißt du damit?"
+          en: "In the class chat there is only the number “14”. What do you know from it?"
+        options:
+          - text:
+              de: Noch nichts, denn du weißt nicht, was die Zahl bedeutet.
+              en: Nothing yet, because you do not know what the number means.
+            correct: true
+            info:
+              de: "Die 14 ist ein Datum ohne Deutung. Erst wenn du weißt, was gemeint ist, wird sie zur Information."
+              en: "The 14 is data without a meaning. Only when you know what is meant does it become information."
+          - text:
+              de: Dass jemand 14 Jahre alt ist.
+              en: That someone is 14 years old.
+            correct: false
+            info:
+              de: "Das ist eine mögliche Deutung. Es könnte aber auch eine Uhrzeit, eine Seite oder eine Zimmernummer sein."
+              en: "That is one possible meaning. But it could also be a time, a page or a room number."
+          - text:
+              de: Dass um 14 Uhr etwas passiert.
+              en: That something happens at 2 pm.
+            correct: false
+            info:
+              de: "Auch das ist nur eine Deutung. Ohne mehr Angaben weißt du nicht, welche stimmt."
+              en: "That is also only one meaning. Without more details you do not know which one is right."
+        explanation:
+          de: Daten werden erst durch ihre Deutung zu Information. Eine Zahl allein sagt noch nichts.
+          en: Data only becomes information when it is interpreted. A number on its own says nothing yet.
+      - type: text
+        text:
+          de: "Jetzt geht es los: Selin will wissen, was ihre Apps an einem einzigen Tag über sie erfahren."
+          en: "Now it starts: Selin wants to know what her apps find out about her in a single day."

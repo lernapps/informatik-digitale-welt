@@ -1,0 +1,228 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Jonas neue Quiz-App
+  en: Jona's new quiz app
+description:
+  de: "Eigene Daten schützen: nur so viel angeben und erlauben, wie eine App wirklich braucht, und Einstellungen klug wählen."
+  en: "Protecting your own data: give and allow only what an app really needs, and choose your settings wisely."
+competencies: [eigene-daten-schuetzen]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Alles erlauben?
+      en: Allow everything?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf der Seite davor hast du gesehen, wie viele Angaben Apps über Selin bekommen. Nach dieser Seite kannst
+            du sparsam mit deinen Daten umgehen und Einstellungen wählen, die dich schützen.
+
+            **Jona:** Hab die neue Quiz-App! Sie will meinen Standort, meine Kontakte und das Mikrofon. 🙄
+
+            **Ben:** Tipp einfach auf „Alles erlauben“, dann geht's los.
+
+            **Selin:** Warte! Denk an meine Datenspur.
+          en: |
+            On the page before, you saw how many details apps get about Selin. After this page you can be sparing with
+            your data and choose settings that protect you.
+
+            **Jona:** Got the new quiz app! It wants my location, my contacts and the microphone. 🙄
+
+            **Ben:** Just tap “Allow all”, then you can start.
+
+            **Selin:** Wait! Think of my data trail.
+      - type: true-false
+        id: ablehnen-geht-nicht
+        text:
+          de: "Wenn Jona eine Berechtigung ablehnt, funktioniert die Quiz-App gar nicht mehr."
+          en: "If Jona refuses a permission, the quiz app stops working completely."
+        answer: false
+        hint:
+          de: Was braucht man, um Quizfragen zu beantworten?
+          en: What do you need to answer quiz questions?
+        explanation:
+          de: Viele Apps laufen weiter, wenn du eine Berechtigung ablehnst. Es fehlt dann nur die Funktion, die sie braucht. Für Quizfragen braucht man weder Standort noch Kontakte.
+          en: Many apps keep working if you refuse a permission. Only the feature that needs it is missing. You need neither location nor contacts for quiz questions.
+  - type: section
+    id: idee
+    title:
+      de: Nur so viel wie nötig
+      en: Only as much as needed
+    blocks:
+      - type: definition
+        term:
+          de: App-Berechtigung
+          en: app permission
+        explanation:
+          de: Die Erlaubnis, mit der eine App auf etwas im Handy zugreifen darf, zum Beispiel auf den Standort, die Kamera oder die Kontakte.
+          en: The permission that lets an app use something on your phone, for example your location, the camera or your contacts.
+      - type: definition
+        term:
+          de: Datensparsamkeit
+          en: data minimisation
+        explanation:
+          de: Nur so viele Daten angeben oder erlauben, wie wirklich gebraucht werden.
+          en: Giving or allowing only as much data as is really needed.
+      - type: text
+        text:
+          de: |
+            Frage bei jeder Anfrage: **Wofür braucht die App das?** Eine Karten-App braucht den Standort, eine Quiz-App
+            nicht. Was du nicht erlaubst, landet nicht in deiner Datenspur.
+
+            Deine Kontakte sind übrigens Daten **anderer** Menschen. Die wurden nicht gefragt.
+
+            Drei Einstellungen helfen fast immer:
+
+            - Profil nur für Freunde sichtbar statt für alle.
+            - Den Standort für Fotos in der Kamera ausschalten. Dann speichert ein Foto nicht mehr, wo es entstand.
+            - Ein Spielname statt deines echten Namens. Fremde erkennen dich dann nicht sofort.
+
+            Schütze dein Konto außerdem mit einem
+            [sicheren Passwort](https://lernapps.net/informatik-dateien/schuetzen/passwort/).
+          en: |
+            For every request ask: **what does the app need this for?** A map app needs your location, a quiz app does
+            not. What you don't allow does not end up in your data trail.
+
+            By the way, your contacts are **other** people's data. They were not asked.
+
+            Three settings almost always help:
+
+            - Your profile visible to friends only, not to everyone.
+            - Location for photos switched off in the camera. Then a photo no longer saves where it was taken.
+            - A username instead of your real name. Then strangers don't recognise you straight away.
+
+            Also protect your account with a
+            [secure password](https://lernapps.net/informatik-dateien/en/schuetzen/passwort/).
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: was-braucht-quiz
+        text:
+          de: Was braucht eine Quiz-App wirklich, damit Jona mitspielen kann?
+          en: What does a quiz app really need so that Jona can play?
+        options:
+          - text: { de: einen Spielnamen, en: a username }
+            correct: true
+            info:
+              de: Mit dem Spielnamen erkennt die App Jonas Punkte wieder. Ein echter Name ist dafür nicht nötig.
+              en: The app uses the username to keep Jona's points. A real name is not needed for that.
+          - text: { de: ein Passwort für das Konto, en: a password for the account }
+            correct: true
+            info:
+              de: Das Passwort schützt das Konto, damit niemand anderes darin spielt.
+              en: The password protects the account so that nobody else plays in it.
+          - text: { de: Jonas Standort, en: Jona's location }
+            correct: false
+            info:
+              de: Quizfragen kann man überall beantworten. Der Ort spielt dafür keine Rolle.
+              en: You can answer quiz questions anywhere. The place does not matter for that.
+          - text: { de: Jonas Kontakte, en: Jona's contacts }
+            correct: false
+            info:
+              de: Die Kontakte sind Daten anderer Menschen. Das Quiz funktioniert ohne sie.
+              en: The contacts are other people's data. The quiz works without them.
+          - text: { de: Jonas Handynummer, en: Jona's phone number }
+            correct: false
+            info:
+              de: Zum Spielen reichen Spielname und Passwort. Die Nummer wäre eine Angabe zu viel.
+              en: A username and a password are enough to play. The number would be one detail too many.
+        explanation:
+          de: Datensparsam heißt, nur das anzugeben, was die App für ihre Aufgabe braucht. Für ein Quiz sind das Spielname und Passwort.
+          en: Data minimisation means giving only what the app needs for its job. For a quiz, that is a username and a password.
+      - type: matching
+        id: einstellung-wirkung
+        text:
+          de: Was bewirkt jede Einstellung? Ordne zu.
+          en: What does each setting do? Match them.
+        pairs:
+          - left: { de: Profil nur für Freunde, en: profile for friends only }
+            right: { de: Fremde sehen deine Beiträge nicht., en: Strangers don't see your posts. }
+          - left: { de: Standort für Fotos aus, en: location for photos off }
+            right: { de: "Ein Foto verrät nicht, wo du warst.", en: "A photo does not give away where you were." }
+          - left: { de: Spielname statt echtem Namen, en: username instead of real name }
+            right: { de: Fremde erkennen dich nicht sofort., en: Strangers don't recognise you straight away. }
+        distractors:
+          - { de: Die App läuft schneller., en: The app runs faster. }
+        hint:
+          de: Frag bei jeder Einstellung, wer danach weniger über dich erfährt.
+          en: For each setting, ask who finds out less about you afterwards.
+        explanation:
+          de: Jede Einstellung macht deine Datenspur kürzer oder für weniger Menschen sichtbar. Schneller wird die App dadurch nicht.
+          en: Each setting makes your data trail shorter or visible to fewer people. It does not make the app faster.
+      - type: vue-component
+        component: UrteilAufgabe
+        props:
+          fall:
+            de: "Fall: Jona tippt bei der Quiz-App auf „Alles erlauben“, damit das Spiel schneller startet."
+            en: "Case: Jona taps “Allow all” in the quiz app so that the game starts faster."
+          stufen:
+            - { de: geht nicht, en: not okay }
+            - { de: eher nicht, en: mostly not }
+            - { de: kommt darauf an, en: it depends }
+            - { de: eher okay, en: mostly okay }
+            - { de: ist okay, en: okay }
+          gruende:
+            - text:
+                de: Die App bekommt Standort und Kontakte, die sie nicht braucht.
+                en: The app gets location and contacts that it does not need.
+              zaehlt: dagegen
+              warum:
+                de: Wird Jonas Datenspur dadurch länger oder kürzer?
+                en: Does this make Jona's data trail longer or shorter?
+            - text:
+                de: In den Kontakten stehen Menschen, die nicht gefragt wurden.
+                en: The contacts hold people who were not asked.
+              zaehlt: dagegen
+              warum:
+                de: Wessen Daten sind die Kontakte eigentlich?
+                en: Whose data are the contacts really?
+            - text:
+                de: Jona spart ein paar Sekunden.
+                en: Jona saves a few seconds.
+              zaehlt: dafuer
+              warum:
+                de: Ist Zeit sparen ein kleiner Vorteil für Jona?
+                en: Is saving time a small advantage for Jona?
+            - text:
+                de: Die App hat ein schönes Logo.
+                en: The app has a nice logo.
+              zaehlt: nicht
+              warum:
+                de: Sagt das Logo etwas darüber, welche Daten die App bekommt?
+                en: Does the logo say anything about which data the app gets?
+          erlaubt: [1, 2]
+          gruendeTitel: { de: "Wie zählt jeder Grund?", en: "How does each reason count?" }
+          skalaTitel: { de: "Dein Urteil zu Jonas Fall", en: "Your judgement on Jona's case" }
+          dafuer: { de: zählt dafür, en: counts for }
+          dagegen: { de: zählt dagegen, en: counts against }
+          nicht: { de: zählt nicht, en: does not count }
+          positionFalsch:
+            de: "Die Gründe stimmen. Stufe {stufe} „{wort}“ passt aber nicht dazu: Die App bekommt Daten von Jona und von anderen, die sie nicht braucht. Wiegen ein paar Sekunden das auf?"
+            en: "The reasons are right. But step {stufe} “{wort}” does not fit them: the app gets data from Jona and from others that it does not need. Do a few seconds make up for that?"
+          fehltGrund: { de: Ordne noch jeden Grund ein., en: Sort every reason first. }
+          fehltStufe: { de: Wähle noch eine Stufe auf der Skala., en: Choose a step on the scale first. }
+        examples:
+          accepted:
+            - { answer: { stufe: 1, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 2, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 4, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 1, einordnung: [dagegen, dafuer, dafuer, nicht] }, seed: 1 }
+      - type: text
+        text:
+          de: |
+            Erklär dein Urteil jemandem neben dir.
+
+            Als Nächstes fällt Bens Tablet ins Wasser, und die Telefonliste der Klasse geht herum. Beides hat mit Schutz zu tun,
+            aber nicht mit demselben.
+          en: |
+            Explain your judgement to someone next to you.
+
+            Next, Ben's tablet falls into water, and the class phone list gets passed around. Both are about protection, but
+            not about the same thing.

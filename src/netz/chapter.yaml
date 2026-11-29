@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Kommunizieren und urteilen im Netz
+  en: Communicating and judging online
+summary:
+  de: Fälle der Klasse 7b im Netz. Welcher Weg für eine Nachricht passt, wie du Gefahren erkennst, wie du eine Meldung prüfst und was ein Handy die Umwelt kostet.
+  en: Cases of class 7b online. Which way suits a message, how to spot dangers, how to check a news item and what a phone costs the environment.
+pages: [das-brauchst-du, einladung, vier-nachrichten, kettenmeldung, neues-handy]
+selfAssessment:
+  pages:
+    - exercises:
+        - /netz/einladung/#wer-sieht-es
+        - /netz/einladung/#weg-eigenschaft
+    - exercises:
+        - /netz/vier-nachrichten/#nachricht-gefahr
+        - /netz/vier-nachrichten/#was-hilft-ben
+    - exercises:
+        - /netz/kettenmeldung/#frage-pruefschritt
+        - /netz/kettenmeldung/#gute-treffer
+    - exercises:
+        - /netz/neues-handy/#recyclingpapier
+        - /netz/neues-handy/#altes-handy

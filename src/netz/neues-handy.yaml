@@ -1,0 +1,262 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Ein neues Handy?
+  en: A new phone?
+description:
+  de: "Umweltbilanz digitaler Geräte: wie Herstellung, Nutzung und Entsorgung eines Smartphones die Umwelt belasten, im Vergleich mit Papier."
+  en: "Environmental impact of digital devices: how making, using and disposing of a smartphone affect the environment, compared with paper."
+competencies: [umweltbilanz-digitaler-geraete]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Sprung im Bildschirm
+      en: A crack in the screen
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf den Seiten davor ging es um Nachrichten. Jetzt geht es um das Gerät selbst. Du weißt schon, dass ein
+            Handy einen Prozessor, Speicher und Ein- und Ausgabegeräte wie den Bildschirm hat. In diesen Teilen stecken Rohstoffe. Nach dieser Seite kannst du beschreiben, wie
+            Herstellung, Nutzung und Entsorgung die Umwelt belasten, und das mit Papier vergleichen.
+
+            **Mia:** Mein Handy ist runtergefallen, der Bildschirm hat einen Sprung. 😩
+
+            **Ali:** Kauf ein neues, das alte kommt in den Müll!
+
+            **Jona:** In den Müll? Da sind doch Rohstoffe drin.
+          en: |
+            The pages before were about messages. Now it is about the device itself. You already know that a phone is
+            has a processor, memory and input and output devices such as the screen. These parts contain raw materials. After this page you can describe how making, using
+            and disposing of it affect the environment, and compare that with paper.
+
+            **Mia:** My phone fell down, the screen has a crack. 😩
+
+            **Ali:** Buy a new one, the old one goes in the bin!
+
+            **Jona:** In the bin? There are raw materials in it.
+      - type: true-false
+        id: laden-groesste-last
+        text:
+          de: Beim Smartphone belastet das Laden die Umwelt mehr als alles andere im Lebensweg.
+          en: With a smartphone, charging affects the environment more than anything else in its life cycle.
+        answer: false
+        hint:
+          de: Was muss passieren, bevor du ein Handy überhaupt laden kannst?
+          en: What has to happen before you can charge a phone at all?
+        explanation:
+          de: Die größten Umweltwirkungen verursacht beim Smartphone die Herstellung. Darum zählt, wie lange du ein Gerät nutzt.
+          en: Making a smartphone causes the biggest environmental impact. That is why how long you use a device matters.
+  - type: section
+    id: idee
+    title:
+      de: Der Lebensweg eines Smartphones
+      en: The life cycle of a smartphone
+    blocks:
+      - type: labelled-figure
+        image: images/lebensweg.svg
+        source: { de: "eigene Zeichnung, Oliver Jägle", en: "own drawing, Oliver Jägle" }
+        licence: CC-BY-4.0
+        alt:
+          de: "Vier Kästen mit Pfeilen von links nach rechts: ein Berg mit Gestein und Spitzhacke, eine Fabrik mit Schornstein, ein Smartphone am Ladekabel, eine grüne Sammeltonne mit Kreislaufpfeilen."
+          en: "Four boxes with arrows from left to right: a mountain with rock and a pickaxe, a factory with a chimney, a smartphone on a charging cable, a green collection bin with recycling arrows."
+        caption:
+          de: Die vier Stationen im Leben eines Smartphones. Station 4 ist die Sammelstelle, nicht der Hausmüll. Das Bild zeigt die Reihenfolge, keine Mengen.
+          en: The four stations in a smartphone's life. Station 4 is the collection point, not the household rubbish. The picture shows the order, not amounts.
+        labels:
+          - { x: 12.3, y: 9, text: { de: Rohstoffe, en: raw materials } }
+          - { x: 37.7, y: 9, text: { de: Herstellung, en: making } }
+          - { x: 63.1, y: 9, text: { de: Nutzung, en: use } }
+          - { x: 88.5, y: 9, text: { de: Rückgabe und Verwertung, en: return and recycling } }
+      - type: text
+        text:
+          de: |
+            Nach dem Umweltbundesamt verursacht beim Smartphone die **Herstellung** im ganzen Lebensweg die größten
+            Umweltwirkungen. Darum hilft es am meisten, ein Handy **lange zu nutzen**, es reparieren zu lassen oder
+            ein gebrauchtes zu kaufen.
+
+            Bei der **Nutzung** braucht das Handy Strom, und auch Videos und Nachrichten im Netz laufen über
+            Rechenzentren, die Strom brauchen. Ein altes Handy bekommt irgendwann keine Sicherheits-Updates mehr und ist dann
+            leichter angreifbar.
+
+            Am Ende gehört ein Handy **nie in den Hausmüll**. Es enthält Rohstoffe wie Kupfer, Aluminium und Gold. Du
+            kannst es kostenlos beim Wertstoffhof, der Sammelstelle deiner Stadt, abgeben, viele Geschäfte nehmen es zurück. Lösch vorher deine Daten.
+            2021 wurden in Deutschland aber nur 38,6 % der alten Elektrogeräte gesammelt, Ziel waren 65 %.
+          en: |
+            According to the German Environment Agency, **making** a smartphone causes the biggest environmental
+            impact in its whole life cycle. So what helps most is **using** a phone **for a long time**, having it
+            repaired or buying a used one.
+
+            During **use** the phone needs electricity, and videos and messages online also run through data centres
+            that need electricity. At some point an old phone no longer gets security updates and is then easier
+            to attack.
+
+            At the end a phone **never** belongs **in the household rubbish**. It contains raw materials such as
+            copper, aluminium and gold. You can hand it in for free at a recycling centre, your town's collection point, and many shops take it
+            back. Delete your data first. But in 2021 only 38.6 % of old electrical devices in Germany were collected;
+            the target was 65 %.
+      - type: note
+        title:
+          de: Und Papier?
+          en: And paper?
+        blocks:
+          - type: text
+            text:
+              de: "Auch Papier belastet die Umwelt: Seine Herstellung braucht viel Holz, Energie und Wasser. Recyclingpapier aus Altpapier braucht nach dem Umweltbundesamt nur etwa die Hälfte der Energie und rund ein Drittel des Wassers. Ob Heft oder Tablet: Was du lange und oft nutzt, belastet je Nutzung weniger."
+              en: "Paper affects the environment too: making it needs a lot of wood, energy and water. According to the German Environment Agency, recycled paper made from waste paper needs only about half the energy and around a third of the water. Whether exercise book or tablet: what you use often and for a long time has less impact per use."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: altes-handy
+        text:
+          de: Mias altes Handy wird nicht mehr gebraucht. Was ist richtig?
+          en: Mia's old phone is no longer needed. What is right?
+        options:
+          - text:
+              {
+                de: beim Wertstoffhof abgeben oder im Geschäft zurückgeben,
+                en: hand it in at a recycling centre or return it to a shop,
+              }
+            correct: true
+            info:
+              de: Dort werden Rohstoffe wie Kupfer und Gold zurückgewonnen.
+              en: There, raw materials such as copper and gold are recovered.
+          - text: { de: vorher die eigenen Daten löschen, en: delete your own data first }
+            correct: true
+            info:
+              de: Sonst können andere Fotos und Nachrichten lesen. Das schützt Mias Daten.
+              en: Otherwise others can read photos and messages. This protects Mia's data.
+          - text: { de: in den Hausmüll werfen, en: throw it in the household rubbish }
+            correct: false
+            info:
+              de: Elektrogeräte gehören nie in den Hausmüll. Die Rohstoffe gingen verloren.
+              en: Electrical devices never belong in the household rubbish. The raw materials would be lost.
+          - text: { de: für immer in der Schublade liegen lassen, en: leave it in a drawer forever }
+            correct: false
+            info:
+              de: Dann bleiben die Rohstoffe ungenutzt. Darum ist die Sammelquote so niedrig.
+              en: Then the raw materials stay unused. That is one reason why the collection rate is so low.
+        explanation:
+          de: Ein altes Handy gehört gelöscht in die Sammlung. So kommen seine Rohstoffe zurück, und deine Daten bleiben geschützt.
+          en: An old phone belongs in the collection, wiped. That way its raw materials come back, and your data stays protected.
+      - type: single-choice
+        id: recyclingpapier
+        text:
+          de: Was sagt das Umweltbundesamt über Recyclingpapier?
+          en: What does the German Environment Agency say about recycled paper?
+        options:
+          - text:
+              {
+                de: Es braucht nur etwa die Hälfte der Energie von neuem Papier.,
+                en: It needs only about half the energy of new paper.,
+              }
+            correct: true
+            info:
+              de: Dazu braucht es nur rund ein Drittel des Wassers.
+              en: It also needs only around a third of the water.
+          - text: { de: Es braucht gar kein Wasser., en: It needs no water at all. }
+            correct: false
+            info:
+              de: Es braucht weniger Wasser, aber nicht keins, rund ein Drittel.
+              en: It needs less water, but not none; around a third.
+          - text: { de: Es braucht mehr Holz als neues Papier., en: It needs more wood than new paper. }
+            correct: false
+            info:
+              de: Recyclingpapier entsteht aus Altpapier. Dafür wird kein neues Holz gebraucht.
+              en: Recycled paper is made from waste paper. No new wood is needed for that.
+        explanation:
+          de: Recyclingpapier braucht nur etwa die Hälfte der Energie und rund ein Drittel des Wassers. Wie bei Geräten gilt, dass Wiederverwerten die Umwelt schont.
+          en: Recycled paper needs only about half the energy and around a third of the water. As with devices, recycling is kinder to the environment.
+      - type: vue-component
+        component: UrteilAufgabe
+        props:
+          fall:
+            de: "Fall: Mias Handy ist vier Jahre alt und hat einen Sprung im Bildschirm. Mia kauft ein neues, statt es reparieren zu lassen."
+            en: "Case: Mia's phone is four years old and has a cracked screen. Mia buys a new one instead of having it repaired."
+          stufen:
+            - { de: geht nicht, en: not okay }
+            - { de: eher nicht, en: mostly not }
+            - { de: kommt darauf an, en: it depends }
+            - { de: eher okay, en: mostly okay }
+            - { de: ist okay, en: okay }
+          gruende:
+            - text:
+                de: Die Herstellung eines neuen Handys belastet die Umwelt am meisten.
+                en: Making a new phone affects the environment most.
+              zaehlt: dagegen
+              warum:
+                de: Welche Station im Lebensweg wiegt beim Smartphone am schwersten?
+                en: Which station in the life cycle weighs most for a smartphone?
+            - text:
+                de: Mit einer Reparatur könnte Mia das alte Handy länger nutzen.
+                en: With a repair, Mia could use the old phone for longer.
+              zaehlt: dagegen
+              warum:
+                de: Was hilft nach dem Umweltbundesamt am meisten?
+                en: According to the German Environment Agency, what helps most?
+            - text:
+                de: Das alte Handy bekommt bald keine Sicherheits-Updates mehr.
+                en: The old phone will soon get no more security updates.
+              zaehlt: dafuer
+              warum:
+                de: Was bedeutet es für Mias Daten, wenn ein Handy keine Updates mehr bekommt?
+                en: What does it mean for Mia's data if a phone gets no more updates?
+            - text:
+                de: Das neue Handy gibt es in einer schöneren Farbe.
+                en: The new phone comes in a nicer colour.
+              zaehlt: nicht
+              warum:
+                de: Sagt die Farbe etwas über die Umwelt oder die Sicherheit?
+                en: Does the colour say anything about the environment or security?
+          erlaubt: [2, 3, 4]
+          gruendeTitel: { de: "Wie zählt jeder Grund?", en: "How does each reason count?" }
+          skalaTitel: { de: "Dein Urteil zu Mias Fall", en: "Your judgement on Mia's case" }
+          dafuer: { de: zählt dafür, en: counts for }
+          dagegen: { de: zählt dagegen, en: counts against }
+          nicht: { de: zählt nicht, en: does not count }
+          positionFalsch:
+            de: "Die Gründe stimmen. Stufe {stufe} „{wort}“ passt aber nicht dazu: Für ein neues Handy spricht die Sicherheit, dagegen die Umwelt. Passt ein Urteil ganz am Rand der Skala zu so einem Fall?"
+            en: "The reasons are right. But step {stufe} “{wort}” does not fit them: security speaks for a new phone, the environment against it. Does a judgement at the very edge of the scale fit a case like this?"
+          fehltGrund: { de: Ordne noch jeden Grund ein., en: Sort every reason first. }
+          fehltStufe: { de: Wähle noch eine Stufe auf der Skala., en: Choose a step on the scale first. }
+        examples:
+          accepted:
+            - { answer: { stufe: 2, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 4, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 5, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 3, einordnung: [dagegen, dafuer, dafuer, nicht] }, seed: 1 }
+      - type: text
+        text:
+          de: "Erklär dein Urteil jemandem neben dir."
+          en: "Explain your judgement to someone next to you."
+  - type: section
+    id: rueckblick
+    title:
+      de: Rückblick auf das Kapitel
+      en: Looking back on the chapter
+    blocks:
+      - type: table
+        caption:
+          de: Die Fälle des Kapitels und was in ihnen am meisten wiegt
+          en: The cases of the chapter and what weighs most in them
+        header:
+          - { de: Fall, en: Case }
+          - { de: Was am meisten wiegt, en: What weighs most }
+        rows:
+          - - { de: Ali lädt öffentlich ein, en: Ali invites people publicly }
+            - { de: Fremde erfahren Adresse und Uhrzeit., en: Strangers learn the address and time. }
+          - - { de: Lea schickt Kim ein Foto, en: Lea sends Kim a photo }
+            - { de: "Kim ist unbekannt und will ein Geheimnis.", en: "Kim is unknown and wants a secret." }
+          - - { de: Tom leitet die Eilmeldung weiter, en: Tom forwards the breaking news }
+            - { de: Die Meldung ist ungeprüft., en: The news item is unchecked. }
+          - - { de: Mia kauft ein neues Handy, en: Mia buys a new phone }
+            - { de: Umwelt gegen Sicherheit, en: environment against security }
+      - type: text
+        text:
+          de: "In allen Fällen hilft es, kurz innezuhalten: Wer liest mit, wer steckt dahinter, stimmt es, und was kostet es? So triffst du im Netz und mit deinen Geräten begründete Entscheidungen."
+          en: "In all the cases it helps to pause for a moment: who reads along, who is behind it, is it true, and what does it cost? That way you make reasoned decisions online and with your devices."

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Skizze: Lebensweg eines Smartphones in vier Stationen">
+  <!-- Skizze, kein App-Bild. Im fertigen SVG steht kein Text; die Zahlen 1-4 setzt die Legende der Seite. -->
+  <defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>
+  <g stroke="#333" stroke-width="2" fill="none">
+    <rect x="20" y="50" width="120" height="100" rx="12"/><rect x="175" y="50" width="120" height="100" rx="12"/>
+    <rect x="330" y="50" width="120" height="100" rx="12"/><rect x="485" y="50" width="120" height="100" rx="12"/>
+    <path d="M140 100H172M295 100H327M450 100H482" marker-end="url(#p)"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" text-anchor="middle">
+    <text x="80" y="105">1 Rohstoffe (Erz, Mine)</text><text x="235" y="105">2 Herstellung (Fabrik)</text>
+    <text x="390" y="105">3 Nutzung (Steckdose)</text><text x="545" y="105">4 Entsorgung (Wertstoffhof)</text>
+  </g>
+</svg>
