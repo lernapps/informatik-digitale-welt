@@ -152,7 +152,9 @@ Kapitel `recht` „Recht, Lizenzen und große Datenmengen“ (9-10), in dieser R
    überschreiten die Zeit der End-to-End-Tests): alle zählen, ab Bahnhof um 7 Uhr zählen (Chance), Kennnummern für
    Lindenweg → Gymnasium Nord um 7 Uhr (Wiedererkennung); der dritte Schritt der Kette (381 Fahrten, 21 am
    Wochenende) steht als Satz. Die Kennnummer steht in keinem Text vor „Prüfen“. Abschnitt `schuetzen`: Aggregation,
-   keine durchgehende Kennnummer, Vergröbern, Löschfrist, Zweckbindung und Zugriff; Korrelation ist keine Ursache.
+   keine durchgehende Kennnummer, Vergröbern, Löschfrist, Zweckbindung und Zugriff (Korrelation und Verzerrung nicht
+   auf der Seite: ohne Beispiel verstand es die Lernenden-Prüfung nicht). Titel ohne Zahl (sonst verrät er die erste
+   Aufgabe); `tables: [fahrt, station]`; Fehler DISTINCT mit eigener Meldung.
    Übungen: SQL ×3, `schutz-wirkung` (matching), `ohne-namen-anonym` (true-false), `UrteilAufgabe` Stadt
    veröffentlicht alle Fahrten (`erlaubt: [1, 2]`). `rueckblick`: Tabelle der vier Fälle.
 
@@ -325,6 +327,9 @@ Kapitel `recht` „Recht, Lizenzen und große Datenmengen“ (9-10), in dieser R
   jedes linke Beispiel passt nur zu einem Merkmal der Seite. Wiederholungsseiten heißen je Kapitel anders („Das
   brauchst du für deine Daten“, „… fürs Netz“), sonst ist der Link „Weiter“ mehrdeutig. Für die 7b heißt die Gruppe
   immer „Klassenchat“.
+- Lernenden-Prüfung 9b: Nach „Erklär dein Urteil …“ steht kein Satz, der verrät, wie der Fall ausgeht (er ist vor
+  „Prüfen“ zu sehen). Die Lösung der `UrteilAufgabe` nennt die Gründe mit ihrem Text, nicht mit Nummern, weil die
+  Gründe gemischt angezeigt werden. Ein „dafür“-Grund ist ein klarer Vorteil („spart Zeit“), kein bloßer Umstand.
 - `matching` erlaubt keinen rechten Eintrag zweimal: bei zwei Klassen die rechte Seite mit dem Grund schreiben.
 - Text mit „: “, „?“ oder einem Komma in einer Flow-Map (`{ de: …, en: … }`) immer in Anführungszeichen (sechsmal
   brach der Build daran).

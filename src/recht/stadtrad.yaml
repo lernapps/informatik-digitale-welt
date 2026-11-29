@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: 150 000 Fahrten mit dem Stadtrad
-  en: 150,000 trips by city bike
+  de: Fahrten mit dem Stadtrad
+  en: Trips by city bike
 description:
   de: "Big Data: mit SQL in 150 000 erfundenen Leihrad-Fahrten eine Chance finden und sehen, wie wenige Merkmale eine Person verraten, und wie man solche Daten schützt."
   en: "Big data: using SQL on 150,000 made-up bike-share trips to find an opportunity, to see how few features give a person away, and how to protect such data."
@@ -57,7 +57,7 @@ blocks:
                   message:
                     de: Du zählst die Stationen. Die Fahrten stehen in der Tabelle fahrt.
                     en: You are counting the stations. The trips are in the table fahrt.
-              tables: [fahrt]
+              tables: [fahrt, station]
         examples:
           accepted:
             - { seed: 1, answer: "SELECT COUNT(*) FROM fahrt" }
@@ -76,7 +76,7 @@ blocks:
           de: Big Data
           en: big data
         explanation:
-          de: "Datenmengen, die so groß (Volume), so schnell neu (Velocity) und so verschieden (Variety) sind, dass nur Computer sie auswerten können."
+          de: "Datenmengen, die so groß (Menge, Volume), so schnell neu (Tempo, Velocity) und so verschieden (Vielfalt, Variety) sind, dass nur Computer sie auswerten können."
           en: "Amounts of data so large (volume), arriving so fast (velocity) and so varied (variety) that only computers can analyse them."
       - type: definition
         term:
@@ -88,10 +88,10 @@ blocks:
       - type: text
         text:
           de: |
-            150 000 Zeilen sind nur ein Modell: Echte Systeme sammeln Millionen Fahrten, laufend und mit anderen Daten
+            Die Daten sind ein erfundenes Schuljahr (36 Wochen) mit rund 4000 Kennnummern. Sie zeigen nur die Menge: Echte Systeme sammeln Millionen Fahrten, laufend und mit anderen Daten
             verknüpft. Die Kennnummer verbindet alle Fahrten einer Person. Die Daten sind **pseudonym**, nicht anonym.
           en: |
-            150,000 rows are only a model: real systems collect millions of trips, constantly and linked with other
+            The data is a made-up school year (36 weeks) with about 4,000 ID numbers. It only shows volume: real systems collect millions of trips, constantly and linked with other
             data. The ID number links all trips of one person. The data is **pseudonymised**, not anonymous.
   - type: section
     id: chance
@@ -101,8 +101,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Die Stadt will wissen, wo morgens Räder fehlen.
-          en: The town wants to know where bikes are missing in the morning.
+          de: Die Stadt will wissen, wo morgens Räder bereitstehen müssen.
+          en: The town wants to know where bikes must be ready in the morning (Bahnhof is the railway station).
       - type: vue-component
         component: SqlUebung
         props:
@@ -126,7 +126,7 @@ blocks:
                   message:
                     de: Mit OR zählst du Fahrten, die eine der beiden Bedingungen erfüllen. Beide sollen gelten.
                     en: With OR you count trips that meet either condition. Both should hold.
-              tables: [fahrt]
+              tables: [fahrt, station]
         examples:
           accepted:
             - { seed: 1, answer: "SELECT COUNT(*) FROM fahrt WHERE stunde = 7 AND start_id = 1" }
@@ -163,11 +163,15 @@ blocks:
                   message:
                     de: Ohne die Uhrzeit kommen auch Fahrten zu anderen Stunden dazu. Nimm stunde = 7 dazu.
                     en: Without the time, trips at other hours are included too. Add stunde = 7.
+                - sql: SELECT DISTINCT nutzer_id FROM fahrt WHERE start_id = 12 AND ziel_id = 5 AND stunde = 7;
+                  message:
+                    de: Mit DISTINCT siehst du die Kennnummer nur einmal. Hier sollst du alle Fahrten sehen, lass DISTINCT weg.
+                    en: With DISTINCT you see the ID number only once. Here you should see all trips, so leave out DISTINCT.
                 - sql: SELECT nutzer_id FROM fahrt WHERE start_id = 5 AND ziel_id = 12 AND stunde = 7;
                   message:
                     de: Start und Ziel sind vertauscht. Der Weg geht vom Lindenweg (12) zum Gymnasium Nord (5).
                     en: Start and destination are swapped. The route goes from Lindenweg (12) to Gymnasium Nord (5).
-              tables: [fahrt]
+              tables: [fahrt, station]
         examples:
           accepted:
             - { seed: 1, answer: "SELECT nutzer_id FROM fahrt WHERE stunde = 7 AND ziel_id = 5 AND start_id = 12" }
@@ -178,11 +182,11 @@ blocks:
         text:
           de: |
             Steht in jeder Zeile dieselbe Kennnummer? Wer sie kennt, findet unter ihr **alle** anderen Fahrten dieser
-            Person: in diesen Daten 381, davon 21 am Wochenende. So entsteht ein Bewegungsprofil, obwohl kein Name in
+            Person: in diesem Schuljahr 381, davon 21 am Wochenende. So entsteht ein Bewegungsprofil, obwohl kein Name in
             den Daten steht.
           en: |
             Does every row have the same ID number? Anyone who knows it finds **all** the other trips of this person
-            under it: 381 in this data, 21 of them at weekends. That creates a movement profile, even though there is
+            under it: 381 in this school year, 21 of them at weekends. That creates a movement profile, even though there is
             no name in the data.
   - type: section
     id: schuetzen
@@ -195,25 +199,22 @@ blocks:
           de: |
             Die Wiedererkennung klappt nur, weil eine Kennnummer alle Fahrten verbindet. Das hilft dagegen:
 
-            - **Zusammenfassen (Aggregation):** Nur Zahlen je Station und Stunde weitergeben, kleine Zahlen unter 5 weglassen.
+            - **Zusammenfassen (Aggregation):** Nur Zahlen je Station und Stunde weitergeben, kleine Zahlen unter 5 weglassen, weil sie wieder auf einzelne Personen zeigen können.
             - **Datenminimierung:** keine durchgehende Kennnummer speichern, höchstens eine neue je Fahrt.
             - **Vergröbern:** Viertel statt Station, Zeitfenster statt Stunde.
             - **Löschfristen:** einzelne Fahrten nach kurzer Zeit löschen.
-            - **Zweckbindung und Zugriff:** die Daten nur für die Planung nutzen, nur wenige dürfen sie sehen, Rohdaten nie
-              veröffentlichen.
+            - **Zweckbindung und Zugriff:** nur für die Planung, nur wenige sehen sie, Rohdaten nie veröffentlichen.
 
-            Was zusammen vorkommt, verursacht sich nicht. Unausgewogene Daten führen leicht zu ungerechten Entscheidungen.
           en: |
             Re-identification only works because one ID number links all trips. These help against it:
 
-            - **Aggregation:** pass on only numbers per station and hour, and leave out small numbers under 5.
+            - **Aggregation:** pass on only numbers per station and hour, and leave out small numbers under 5, because they can point to single people again.
             - **Data minimisation:** store no lasting ID number, at most a new one for each trip.
             - **Coarsening:** district instead of station, time window instead of hour.
             - **Deletion periods:** delete single trips after a short time.
             - **Purpose limitation and access:** use the data only for planning, let only a few people see it, never
               publish raw data.
 
-            And: things that happen together do not cause each other. Unbalanced data easily leads to unfair decisions.
   - type: section
     id: uebung
     title:
@@ -242,6 +243,7 @@ blocks:
             right: { de: Alte Fahrten sind nach kurzer Zeit weg., en: Old trips are gone after a short time. }
         distractors:
           - { de: Die Abfragen laufen schneller., en: The queries run faster. }
+          - { de: Die Kennnummern werden länger., en: The ID numbers get longer. }
         hint:
           de: Frag bei jeder Maßnahme, was danach in den Daten fehlt.
           en: For each measure, ask what is missing from the data afterwards.
@@ -292,15 +294,15 @@ blocks:
                 en: Researchers could plan cycle paths better.
               zaehlt: dafuer
               warum:
-                de: Ist bessere Planung ein Nutzen, auch wenn es mit Zahlen je Station ginge?
-                en: Is better planning a benefit, even if numbers per station would do?
+                de: Wären bessere Radwege ein Nutzen für alle in der Stadt?
+                en: Would better cycle paths be a benefit for everyone in town?
             - text:
-                de: Die Datei ist nur 1,5 MB groß.
-                en: The file is only 1.5 MB.
+                de: Die Daten passen in eine einzige Datei.
+                en: The data fits into a single file.
               zaehlt: nicht
               warum:
-                de: Sagt die Größe der Datei etwas darüber, wen sie verrät?
-                en: Does the size of the file say anything about whom it gives away?
+                de: Sagt die Zahl der Dateien etwas darüber, wen die Daten verraten?
+                en: Does the number of files say anything about whom the data gives away?
           erlaubt: [1, 2]
           gruendeTitel: { de: "Wie zählt jeder Grund?", en: "How does each reason count?" }
           skalaTitel: { de: "Dein Urteil zum Fall der Stadt", en: "Your judgement on the town's case" }

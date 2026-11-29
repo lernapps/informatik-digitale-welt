@@ -94,19 +94,29 @@ blocks:
       - type: text
         text:
           de: |
-            **Freeware, Shareware und Freemium** sind keine eigenen Lizenzen, sondern Arten, proprietäre Software
-            anzubieten: Freeware kostet nichts, Shareware darfst du eine Zeit lang testen und musst dann zahlen oder
-            aufhören, bei Freemium ist die Grundversion gratis und Extras kosten, oft als In-App-Kauf.
+            **Proprietär** heißt: Das Programm bleibt Eigentum des Herstellers. **Freeware, Shareware und Freemium**
+            sind keine eigenen Lizenzen, sondern Arten, proprietäre Software anzubieten: Freeware kostet nichts, darf
+            aber meist nicht verändert werden; Shareware darfst du eine Zeit lang testen und musst dann zahlen oder
+            aufhören; bei Freemium ist die Grundversion gratis und Extras kosten, oft als In-App-Kauf.
 
-            Manche freie Software hat ein **Copyleft**, zum Beispiel die GPL: Wer eine veränderte Fassung weitergibt,
-            muss sie unter derselben Lizenz weitergeben.
+            Freie Software und Open Source meinen fast dieselben Programme: „frei“ betont die Freiheit der Nutzer,
+            „Open Source“ den offenen Quellcode. Manche freie Software hat ein **Copyleft**, zum Beispiel die Lizenz
+            GPL: Wer eine veränderte Fassung weitergibt, muss sie wieder frei weitergeben.
+
+            **Creative Commons (CC)** bietet fertige Lizenzen für Bilder und Texte. Eine **Bearbeitung** ist jede
+            Veränderung, auch Zuschneiden; **weitergeben** heißt auch drucken oder veröffentlichen.
           en: |
-            **Freeware, shareware and freemium** are not licences of their own but ways of offering proprietary
-            software: freeware costs nothing, shareware you may test for a while and must then pay for or stop using,
-            and with freemium the basic version is free and extras cost money, often as in-app purchases.
+            **Proprietary** means: the program stays the maker's property. **Freeware, shareware and freemium** are
+            not licences of their own but ways of offering proprietary software: freeware costs nothing but usually
+            may not be changed; shareware you may test for a while and must then pay for or stop using; with freemium
+            the basic version is free and extras cost money, often as in-app purchases.
 
-            Some free software has a **copyleft**, for example the GPL: anyone who passes on a changed version must
-            pass it on under the same licence.
+            Free software and open source mean almost the same programs: “free” stresses the users' freedom, “open
+            source” the open source code. Some free software has a **copyleft**, for example the GPL licence: anyone
+            who passes on a changed version must pass it on freely again.
+
+            **Creative Commons (CC)** offers ready-made licences for pictures and texts. An **adaptation** is any
+            change, including cropping; **passing on** also means printing or publishing.
       - type: table
         caption:
           {
@@ -126,7 +136,7 @@ blocks:
                 en: "Pass on an adaptation only under the same licence",
               }
           - - { de: "NC", en: "NC" }
-            - { de: "Nicht für kommerzielle Zwecke", en: "Not for commercial purposes" }
+            - { de: "Nicht, um damit Geld zu verdienen", en: "Not to earn money with it" }
           - - { de: "ND", en: "ND" }
             - { de: "Keine bearbeitete Fassung weitergeben", en: "Do not pass on a changed version" }
           - - { de: "CC0", en: "CC0" }
@@ -273,8 +283,8 @@ blocks:
                 de: Wer bezahlt die Arbeit am Programm, wenn niemand kauft?
                 en: Who pays for the work on the program if nobody buys it?
             - text:
-                de: Die Zeitung muss bis Freitag fertig sein.
-                en: The newspaper has to be finished by Friday.
+                de: Die 9b spart Zeit, weil sie nicht auf ein anderes Programm umsteigen muss.
+                en: Class 9b saves time because it does not have to switch to another program.
               zaehlt: dafuer
               warum:
                 de: Ist es ein kleiner Vorteil für die 9b, jetzt nicht wechseln zu müssen?
@@ -307,11 +317,11 @@ blocks:
       - type: text
         text:
           de: |
-            Erklär dein Urteil jemandem neben dir. Die 9b nimmt am Ende ein freies Layout-Programm.
+            Erklär dein Urteil jemandem neben dir.
 
             Als Nächstes will der Förderverein der Schule Daten aller Kinder sammeln. Was erlaubt das Datenschutzrecht?
           en: |
-            Explain your judgement to someone next to you. In the end, class 9b uses a free layout program.
+            Explain your judgement to someone next to you.
 
             Next, the school's parents' association wants to collect data about all the children. What does data
             protection law allow?
