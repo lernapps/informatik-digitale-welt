@@ -185,11 +185,11 @@ tables:
 const n1 = schreibe(
   "leihrad",
   { de: "Fahrten des Leihrad-Systems Stadtrad", en: "Trips of the Stadtrad bike-share system" },
-  erzeuge(7, 150000, "R48213"),
+  erzeuge(7, 100000, "R48213"),
 );
 const n2 = schreibe(
   "leihrad-verdeckt",
   { de: "Andere Fahrten, für die Prüfung der Abfragen", en: "Other trips, to check the queries" },
-  erzeuge(11, 120000, "R27591"),
+  erzeuge(11, 80000, "R27591"),
 );
 console.log(`leihrad: ${n1} Fahrten, leihrad-verdeckt: ${n2} Fahrten`);

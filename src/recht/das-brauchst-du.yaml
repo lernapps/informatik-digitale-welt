@@ -3,9 +3,9 @@ title:
   de: Das brauchst du für Recht und Daten
   en: What you need for law and data
 description:
-  de: "Kurz wiederholt: Datenbanken im Alltag und SQL-Abfragen mit SELECT, FROM und WHERE."
-  en: "A short recap: databases in everyday life and SQL queries with SELECT, FROM and WHERE."
-recap: [informatik/datenbanken-im-alltag, informatik/sql-abfrage]
+  de: "Kurz wiederholt: Datenbanken im Alltag, SQL-Abfragen mit SELECT, FROM, WHERE und COUNT und verknüpfte Tabellen mit JOIN."
+  en: "A short recap: databases in everyday life, SQL queries with SELECT, FROM, WHERE and COUNT, and linked tables with JOIN."
+recap: [informatik/datenbanken-im-alltag, informatik/sql-abfrage, informatik/beziehungen-und-fremdschluessel]
 blocks:
   - type: section
     id: einstieg
@@ -54,25 +54,33 @@ blocks:
       - type: text
         text:
           de: |
-            Dafür brauchst du zwei Dinge aus der App über Datenbanken. Prüfe dich kurz selbst:
+            Dafür brauchst du drei Dinge aus der App über Datenbanken. Prüfe dich kurz selbst:
 
             - **Datenbanken im Alltag:** Ich kann Beispiele nennen, wo im Alltag Datenbanken große Datenbestände
               verwalten, und erklären, wozu man sie braucht.
               [Datenbanken im Alltag](https://lernapps.net/informatik-datenbanken/ordnen/datenbanken/)
             - **SQL-Abfragen:** Ich kann mit SQL (SELECT, FROM, WHERE) gezielt Spalten und Datensätze aus einer Tabelle
-              abfragen. [SQL-Abfragen](https://lernapps.net/informatik-datenbanken/anlegen/abfragen/)
+              abfragen. Dazu gehören Bedingungen mit AND und das Zählen mit COUNT(*).
+              [SQL-Abfragen](https://lernapps.net/informatik-datenbanken/anlegen/abfragen/)
+            - **Beziehungen und Fremdschlüssel:** Ich kann Beziehungen zwischen Objekttypen modellieren und sie in
+              verknüpften Tabellen mit Fremdschlüsseln umsetzen. Mit JOIN … ON verbindest du solche Tabellen.
+              [Beziehungen](https://lernapps.net/informatik-datenbanken/verknuepfen/beziehungen/)
 
             Urheberrecht und Datenschutz kennst du aus den Kapiteln
             [Ich in der digitalen Welt](/ich/wem-gehoert-das-bild/) und
             [Meine Daten gehören mir](/daten/schutz-und-sicherheit/).
           en: |
-            For this you need two things from the app about databases. Check yourself quickly:
+            For this you need three things from the app about databases. Check yourself quickly:
 
             - **Databases in everyday life:** I can give examples of where databases manage large amounts of data in
               everyday life, and explain what they are needed for.
               [Databases in everyday life](https://lernapps.net/informatik-datenbanken/en/ordnen/datenbanken/)
             - **SQL queries:** I can use SQL (SELECT, FROM, WHERE) to query chosen columns and records from a table.
+              This includes conditions with AND and counting with COUNT(*).
               [SQL queries](https://lernapps.net/informatik-datenbanken/en/anlegen/abfragen/)
+            - **Relationships and foreign keys:** I can model relationships between entity types and turn them into
+              linked tables with foreign keys. With JOIN … ON you connect such tables.
+              [Relationships](https://lernapps.net/informatik-datenbanken/en/verknuepfen/beziehungen/)
 
             You know copyright and data protection from the chapters
             [Me in the digital world](/ich/wem-gehoert-das-bild/) and

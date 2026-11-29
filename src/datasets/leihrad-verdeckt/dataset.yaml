@@ -1,5 +1,5 @@
 # Erzeugt von scripts/datensaetze.mjs (festes Seed); nicht von Hand ändern.
-# Zeilen: station 30, fahrt 120000
+# Zeilen: station 30, fahrt 80000
 title:
   de: Andere Fahrten, für die Prüfung der Abfragen
   en: Other trips, to check the queries

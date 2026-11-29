@@ -24,7 +24,7 @@ blocks:
 
             **Lea:** Dann sieht man ja, was ich alles gelesen habe.
 
-            Die Datenbank *bibliothek* hat drei Tabellen: **leser** (leser_id, vorname, klasse), **buch** (buch_id,
+            Die Datenbank *bibliothek* hat unter anderem drei Tabellen: **leser** (leser_id, vorname, klasse), **buch** (buch_id,
             titel, genre und mehr) und **ausleihe** (ausleihe_id, leser_id, buch_id, zurueckgegeben). In **ausleihe**
             stehen nur Nummern. Erst die Verknüpfung mit **buch** zeigt die Titel.
           en: |
@@ -35,9 +35,9 @@ blocks:
 
             **Lea:** Then anyone can see everything I've read.
 
-            The database *bibliothek* (library) has three tables: **leser** (reader: leser_id, vorname, klasse),
+            The database *bibliothek* (library) has, among others, these three tables: **leser** (reader: leser_id, vorname, klasse),
             **buch** (book: buch_id, titel, genre and more) and **ausleihe** (loan: ausleihe_id, leser_id, buch_id,
-            zurueckgegeben, returned). **ausleihe** holds only numbers. Only linking it with **buch** shows the titles.
+            zurueckgegeben (returned)). **ausleihe** holds only numbers. Only linking it with **buch** shows the titles.
       - type: vue-component
         component: SqlUebung
         props:
@@ -45,29 +45,29 @@ blocks:
           hidden: bibliothek-verdeckt
           tasks:
             - task:
-                de: Lea hat die leser_id 7. Gib die Titel aller Bücher aus, die Lea je ausgeliehen hat. Verknüpfe dafür ausleihe und buch mit JOIN.
-                en: Lea has the leser_id 7. Give the titles (titel) of all books Lea has ever borrowed. Link ausleihe and buch with JOIN for this.
-              solution: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id WHERE ausleihe.leser_id = 7;
+                de: Gib die Titel aller Bücher aus, die Lea (vorname 'Lea') je ausgeliehen hat. Verknüpfe dafür ausleihe mit buch und mit leser.
+                en: Give the titles (titel) of all books Lea (vorname 'Lea') has ever borrowed. Link ausleihe with buch and with leser for this.
+              solution: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id JOIN leser ON ausleihe.leser_id = leser.leser_id WHERE leser.vorname = 'Lea';
               mistakes:
-                - sql: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id WHERE ausleihe.leser_id = 7 AND ausleihe.zurueckgegeben = false;
+                - sql: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id JOIN leser ON ausleihe.leser_id = leser.leser_id WHERE leser.vorname = 'Lea' AND ausleihe.zurueckgegeben = false;
                   message:
                     de: Du zeigst nur die Bücher, die Lea noch hat. Gefragt sind alle, auch die zurückgegebenen.
                     en: You show only the books Lea still has. The question is about all of them, the returned ones too.
-                - sql: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.leser_id = buch.buch_id WHERE ausleihe.leser_id = 7;
+                - sql: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.leser_id = buch.buch_id JOIN leser ON ausleihe.leser_id = leser.leser_id WHERE leser.vorname = 'Lea';
                   message:
                     de: "Die Verknüpfung stimmt nicht: buch_id in ausleihe gehört zu buch_id in buch, nicht leser_id."
                     en: "The link is wrong: buch_id in ausleihe belongs with buch_id in buch, not leser_id."
-              tables: [ausleihe, buch]
+              tables: [ausleihe, buch, leser]
         examples:
           accepted:
             - {
                 seed: 1,
-                answer: "SELECT titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id WHERE leser_id = 7",
+                answer: "SELECT titel FROM buch JOIN ausleihe ON buch.buch_id = ausleihe.buch_id JOIN leser ON leser.leser_id = ausleihe.leser_id WHERE vorname = 'Lea'",
               }
           rejected:
             - {
                 seed: 1,
-                answer: "SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id WHERE ausleihe.leser_id = 7 AND ausleihe.zurueckgegeben = false;",
+                answer: "SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id WHERE ausleihe.leser_id = 7;",
               }
             - { seed: 1, answer: "SELECT titel FROM buch;" }
   - type: section
@@ -80,13 +80,13 @@ blocks:
         text:
           de: |
             Die Ergebnistabelle zeigt, was Lea gelesen hat. Eine Zeile allein verrät wenig, aber verknüpft entsteht ein **Leseprofil**.
-            Bei Büchern über Krankheit, Glauben oder Sorgen wäre das sehr persönlich.
+            Bei Büchern über Krankheit oder Glauben wäre das sehr persönlich; solche Daten schützt die DSGVO besonders (Art. 9).
 
             Die Datenbank hat einen klaren **Nutzen**: Die Bibliothek weiß, wer welches Buch gerade hat, und kann
             mahnen. Dafür braucht sie aber nur die offenen Ausleihen. Die zurückgegebenen braucht sie nicht mehr.
           en: |
             The result table shows what Lea has read. One row alone gives away little, but linked together it becomes a
-            **reading profile**. With books about illness, faith or worries, that would be very personal.
+            **reading profile**. With books about illness or faith that would be very personal; the GDPR protects such data specially (Article 9).
 
             The database has a clear **benefit**: the library knows who has which book right now and can send
             reminders. But for that it only needs the open loans. It no longer needs the returned ones.
@@ -97,8 +97,8 @@ blocks:
         blocks:
           - type: text
             text:
-              de: "Ein Profil entsteht oft erst durch das Verknüpfen von Tabellen. Darum gelten Zweckbindung und Speicherbegrenzung auch in einer Datenbank: nur speichern, was der Zweck braucht, und löschen, was er nicht mehr braucht. Wer die Daten sehen darf, regeln Zugriffsrechte."
-              en: "A profile often only appears when tables are linked. That is why purpose limitation and storage limitation apply in a database too: store only what the purpose needs, and delete what it no longer needs. Access rights decide who may see the data."
+              de: "Ein Profil entsteht oft erst durch das Verknüpfen von Tabellen. Darum gelten Zweckbindung, Datenminimierung und Speicherbegrenzung auch in einer Datenbank: nur für den Zweck nutzen, nur speichern, was er braucht, und löschen, was er nicht mehr braucht. Wer die Daten sehen darf, regeln Zugriffsrechte."
+              en: "A profile often only appears when tables are linked. That is why purpose limitation, data minimisation and storage limitation apply in a database too: use the data only for the purpose, store only what it needs, and delete what it no longer needs. Access rights decide who may see the data."
   - type: section
     id: uebung
     title:
@@ -121,10 +121,7 @@ blocks:
               de: Dafür ist die Datenbank da. Das ist ihr Zweck.
               en: That is what the database is for. It is its purpose.
           - text:
-              {
-                de: Aus allen alten Ausleihen entsteht ein Leseprofil.,
-                en: All the old loans together make a reading profile.,
-              }
+              { de: Aus allen alten Ausleihen entsteht ein Leseprofil., en: All the old loans make a reading profile. }
             correct: true
             info:
               de: Verknüpft zeigen sie, was jemand liest. Das ist das Risiko.
@@ -136,8 +133,8 @@ blocks:
               }
             correct: false
             info:
-              de: Die leser_id verbindet jede Ausleihe mit einer Person. Die Daten sind pseudonym, nicht anonym.
-              en: The leser_id links each loan to a person. The data is pseudonymised, not anonymous.
+              de: Die leser_id verbindet jede Ausleihe mit einer Person in der Tabelle leser. Die Daten sind nicht anonym.
+              en: The leser_id links each loan to a person in the table leser. The data is not anonymous.
           - text:
               {
                 de: "Zum Mahnen braucht die Bibliothek alle Ausleihen seit Jahren.",
@@ -205,8 +202,8 @@ blocks:
                 de: Ist ein guter Tipp ein Nutzen für die Leser?
                 en: Is a good tip a benefit for readers?
             - text:
-                de: Die Datenbank hat drei Tabellen.
-                en: The database has three tables.
+                de: Die Datenbank hat mehrere Tabellen.
+                en: The database has several tables.
               zaehlt: nicht
               warum:
                 de: Sagt die Zahl der Tabellen etwas darüber, wie lange gespeichert werden darf?

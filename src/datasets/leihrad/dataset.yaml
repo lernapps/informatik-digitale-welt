@@ -1,5 +1,5 @@
 # Erzeugt von scripts/datensaetze.mjs (festes Seed); nicht von Hand ändern.
-# Zeilen: station 30, fahrt 150000
+# Zeilen: station 30, fahrt 100000
 title:
   de: Fahrten des Leihrad-Systems Stadtrad
   en: Trips of the Stadtrad bike-share system

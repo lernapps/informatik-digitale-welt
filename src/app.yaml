@@ -139,3 +139,7 @@ sources:
       de: "Bundeszentrale für politische Bildung: Big Data (Glossar Medienpolitik)"
       en: "Federal Agency for Civic Education: Big data (German)"
     url: "https://www.bpb.de/themen/medien-journalismus/medienpolitik/500657/big-data/"
+  - title:
+      de: "Creative Commons: Namensnennung-Weitergabe unter gleichen Bedingungen 4.0 (BY-SA)"
+      en: "Creative Commons: Attribution-ShareAlike 4.0 (BY-SA)"
+    url: "https://creativecommons.org/licenses/by-sa/4.0/deed.de"

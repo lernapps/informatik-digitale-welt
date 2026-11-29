@@ -134,21 +134,22 @@ Kapitel `recht` „Recht, Lizenzen und große Datenmengen“ (9-10), in dieser R
 
 3. `recht/dsgvo` (`datenschutzrecht`): „Ich kann Grundsätze des Datenschutzrechts nennen und beurteilen, ob
    personenbezogene Daten in einem Fall erhoben und genutzt werden dürfen.“ Förderverein will Namen, Adressen, Noten.
-   Text mit Link auf EUR-Lex (ELI), kein Zitatblock; Tabelle Art. 5 (wofür / wie viel / wie lange); Rechenschaftspflicht;
+   Text mit Link auf EUR-Lex (ELI), kein Zitatblock; Liste Art. 5 (wofür / wie viel / wie lange; als Tabelle lief sie bei 360 px über); Rechenschaftspflicht;
    Datenminimierung (Pflicht) und Datensparsamkeit (Kap. 2, eigenes Verhalten); Art. 6 (Schulen meist Schulgesetz),
    Art. 7 Widerruf, Art. 8 („in Deutschland 16, weil Deutschland keine niedrigere Grenze festgelegt hat“, nur
    Online-Dienste), Art. 15, 16, 17, 22 (verbietet Profiling nicht), 77; keine Rechtsberatung. Übungen:
    `gehoert-zur-schule` (true-false: eigener Verantwortlicher), `fall-grundsatz` (matching), `mit-vierzehn`
    (true-false), `welche-rechte` (multiple-choice), `UrteilAufgabe` (`erlaubt: [1, 2]`).
 4. `recht/ausleihdaten` (`daten-in-datenbanken`): „Ich kann Nutzen und Risiken beurteilen, wenn personenbezogene
-   Daten in Datenbanken gespeichert und ausgewertet werden.“ Datenbank `bibliothek` aus #498 (gleiche Leser-ids:
-   Lea = 7). `SqlUebung` mit JOIN (alle Titel von Lea, auch zurückgegebene); Leseprofil entsteht durch Verknüpfen;
+   Daten in Datenbanken gespeichert und ausgewertet werden.“ Datenbank `bibliothek` aus #498 (gleiche Leser-ids;
+   im Bild der 9b ist 7 aber Ali, darum fragt die Aufgabe nach `vorname = 'Lea'`, nicht nach der id; die verdeckte
+   Datenbank hat eine Lea mit anderer id). `SqlUebung` mit zwei JOINs (alle Titel von Lea, auch zurückgegebene); Leseprofil entsteht durch Verknüpfen;
    Nutzen braucht nur offene Ausleihen. Übungen: SQL, `nutzen-risiko` (multiple-choice), `schutz-bibliothek`
    (matching Maßnahme → Grundsatz), `UrteilAufgabe` für immer speichern (`erlaubt: [1, 2, 3]`, Stufe 3 nur mit
    Einwilligung und Löschfrist).
 5. `recht/stadtrad` (`big-data`, zweite Musterseite): „Ich kann Chancen und Gefahren beurteilen, wenn sehr große
-   Datenmengen gesammelt, verknüpft und automatisch ausgewertet werden.“ Datenbank `leihrad` (150 000 Fahrten,
-   1,5 MB gz), pseudonyme `nutzer_id`, nie „anonymisiert“. Drei `SqlUebung`-Blöcke (mehr als drei auf einer Seite
+   Datenmengen gesammelt, verknüpft und automatisch ausgewertet werden.“ Datenbank `leihrad` (100 000 Fahrten,
+   0,98 MB gz; mit 150 000 lief der End-to-End-Test bei 360 px knapp in sein Zeitlimit), pseudonyme `nutzer_id`, nie „anonymisiert“. Drei `SqlUebung`-Blöcke (mehr als drei auf einer Seite
    überschreiten die Zeit der End-to-End-Tests): alle zählen, ab Bahnhof um 7 Uhr zählen (Chance), Kennnummern für
    Lindenweg → Gymnasium Nord um 7 Uhr (Wiedererkennung); der dritte Schritt der Kette (381 Fahrten, 21 am
    Wochenende) steht als Satz. Die Kennnummer steht in keinem Text vor „Prüfen“. Abschnitt `schuetzen`: Aggregation,
@@ -330,6 +331,10 @@ Kapitel `recht` „Recht, Lizenzen und große Datenmengen“ (9-10), in dieser R
 - Lernenden-Prüfung 9b: Nach „Erklär dein Urteil …“ steht kein Satz, der verrät, wie der Fall ausgeht (er ist vor
   „Prüfen“ zu sehen). Die Lösung der `UrteilAufgabe` nennt die Gründe mit ihrem Text, nicht mit Nummern, weil die
   Gründe gemischt angezeigt werden. Ein „dafür“-Grund ist ein klarer Vorteil („spart Zeit“), kein bloßer Umstand.
+- Englisch: Förderverein heißt „school support association“ (kein „parents' association“); Datensparsamkeit (Kap. 2)
+  heißt „being sparing with your data“, Datenminimierung (DSGVO) „data minimisation“.
+- Eine SQL-Aufgabe fragt nach einem Wert, den es in der sichtbaren und der verdeckten Datenbank gibt; sonst
+  vergleicht die zweite Prüfung leere Ergebnisse, und abgetippte Werte bestehen.
 - `matching` erlaubt keinen rechten Eintrag zweimal: bei zwei Klassen die rechte Seite mit dem Grund schreiben.
 - Text mit „: “, „?“ oder einem Komma in einer Flow-Map (`{ de: …, en: … }`) immer in Anführungszeichen (sechsmal
   brach der Build daran).

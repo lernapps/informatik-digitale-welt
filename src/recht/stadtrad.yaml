@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
   de: Fahrten mit dem Stadtrad
-  en: Trips by city bike
+  en: Trips with the Stadtrad bike share
 description:
-  de: "Big Data: mit SQL in 150 000 erfundenen Leihrad-Fahrten eine Chance finden und sehen, wie wenige Merkmale eine Person verraten, und wie man solche Daten schützt."
-  en: "Big data: using SQL on 150,000 made-up bike-share trips to find an opportunity, to see how few features give a person away, and how to protect such data."
+  de: "Big Data: mit SQL in 100 000 erfundenen Leihrad-Fahrten eine Chance finden und sehen, wie wenige Merkmale eine Person verraten, und wie man solche Daten schützt."
+  en: "Big data: using SQL on 100,000 made-up bike-share trips to find an opportunity, to see how few features give a person away, and how to protect such data."
 competencies: [big-data]
 blocks:
   - type: section
@@ -16,30 +16,28 @@ blocks:
       - type: text
         text:
           de: |
-            Auf der Seite davor hast du gesehen, was eine Ausleihdatenbank über Leser verrät. Nach dieser Seite kannst
-            du Chancen und Gefahren beurteilen, wenn sehr große Datenmengen gesammelt und ausgewertet werden.
+            Auf der Seite davor hast du gesehen, was eine Ausleihdatenbank über Leser verrät. Nach dieser Seite kannst du Chancen und Gefahren großer Datenmengen beurteilen.
 
-            **Frau Berg:** Ich habe erfundene Daten mitgebracht, aufgebaut wie die eines echten Leihrad-Systems.
+            **Frau Berg:** Hier sind erfundene Daten, aufgebaut wie die des Leihrad-Systems Stadtrad.
 
             **Ben:** Wie viele Fahrten sind das?
 
             **Frau Berg:** Findet es heraus.
 
             Die Datenbank *leihrad* hat zwei Tabellen. In **station** steht jede Station mit *station_id*, *name* und
-            *viertel*. In **fahrt** ist jede Zeile eine Fahrt: *nutzer_id* (die Kennnummer der Person), *start_id*,
+            *viertel*. In **fahrt** ist jede Zeile eine Fahrt: *fahrt_id*, *nutzer_id* (die Kennnummer der Person), *start_id*,
             *ziel_id*, *wochentag*, *stunde* (die Stunde, in der die Fahrt beginnt) und *dauer_min*.
           en: |
-            On the page before, you saw what a library loan database gives away about readers. After this page you can
-            judge opportunities and dangers when very large amounts of data are collected and analysed.
+            On the page before, you saw what a library loan database gives away about readers. After this page you can judge the opportunities and dangers of big data.
 
-            **Ms Berg:** I've brought made-up data, built like that of a real bike-share system.
+            **Ms Berg:** I've brought made-up data, built like that of a real bike-share system. I'll call it Stadtrad.
 
             **Ben:** How many trips are there?
 
             **Ms Berg:** Find out.
 
             The database *leihrad* has two tables. In **station** each station has *station_id*, *name* and *viertel*
-            (district). In **fahrt** (trip) each row is one trip: *nutzer_id* (the person's ID number), *start_id*,
+            (district). In **fahrt** (trip) each row is one trip: *fahrt_id*, *nutzer_id* (the person's ID number), *start_id*,
             *ziel_id* (destination), *wochentag* (weekday), *stunde* (the hour the trip starts) and *dauer_min*
             (minutes).
       - type: vue-component
@@ -76,8 +74,8 @@ blocks:
           de: Big Data
           en: big data
         explanation:
-          de: "Datenmengen, die so groß (Menge, Volume), so schnell neu (Tempo, Velocity) und so verschieden (Vielfalt, Variety) sind, dass nur Computer sie auswerten können."
-          en: "Amounts of data so large (volume), arriving so fast (velocity) and so varied (variety) that only computers can analyse them."
+          de: "Datenmengen, die so groß (Menge, Volume), so schnell neu (Tempo, Velocity) und so verschieden (Vielfalt, Variety) sind, dass herkömmliche Programme und Methoden nicht mehr ausreichen."
+          en: "Amounts of data so large (volume), arriving so fast (velocity) and so varied (variety) that ordinary programs and methods are no longer enough."
       - type: definition
         term:
           de: pseudonym
@@ -88,10 +86,10 @@ blocks:
       - type: text
         text:
           de: |
-            Die Daten sind ein erfundenes Schuljahr (36 Wochen) mit rund 4000 Kennnummern. Sie zeigen nur die Menge: Echte Systeme sammeln Millionen Fahrten, laufend und mit anderen Daten
+            Die Daten: ein erfundenes Schuljahr, rund 4000 Kennnummern. Echte Systeme sammeln Millionen Fahrten, laufend und mit anderen Daten
             verknüpft. Die Kennnummer verbindet alle Fahrten einer Person. Die Daten sind **pseudonym**, nicht anonym.
           en: |
-            The data is a made-up school year (36 weeks) with about 4,000 ID numbers. It only shows volume: real systems collect millions of trips, constantly and linked with other
+            The data: a made-up school year, about 4,000 ID numbers. Real systems collect millions of trips, constantly and linked with other
             data. The ID number links all trips of one person. The data is **pseudonymised**, not anonymous.
   - type: section
     id: chance
@@ -101,7 +99,7 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Die Stadt will wissen, wo morgens Räder bereitstehen müssen.
+          de: Wo müssen morgens Räder bereitstehen? Der Bahnhof ist Station 1.
           en: The town wants to know where bikes must be ready in the morning (Bahnhof is the railway station).
       - type: vue-component
         component: SqlUebung
@@ -183,11 +181,11 @@ blocks:
           de: |
             Steht in jeder Zeile dieselbe Kennnummer? Wer sie kennt, findet unter ihr **alle** anderen Fahrten dieser
             Person: in diesem Schuljahr 381, davon 21 am Wochenende. So entsteht ein Bewegungsprofil, obwohl kein Name in
-            den Daten steht.
+            den Daten steht. Echte Daten über echte Menschen so auszuwerten, verletzt ihren Datenschutz.
           en: |
             Does every row have the same ID number? Anyone who knows it finds **all** the other trips of this person
             under it: 381 in this school year, 21 of them at weekends. That creates a movement profile, even though there is
-            no name in the data.
+            no name in the data. Analysing real data about real people like this breaks their data protection.
   - type: section
     id: schuetzen
     title:
@@ -346,7 +344,7 @@ blocks:
                 de: "Die Lizenz erlaubt es nach der Testzeit nicht.",
                 en: "The licence does not allow it after the trial period.",
               }
-          - - { de: "Liste für den Förderverein", en: "List for the parents' association" }
+          - - { de: "Liste für den Förderverein", en: "List for the school support association" }
             - { de: "Zweckbindung und keine Rechtsgrundlage", en: "Purpose limitation and no lawful basis" }
           - - { de: "Ausleihen für immer speichern", en: "Storing loans forever" }
             - { de: "Speicherbegrenzung und das Leseprofil", en: "Storage limitation and the reading profile" }
