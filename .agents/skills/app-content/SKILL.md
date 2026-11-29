@@ -90,13 +90,13 @@ Kapitel `netz` „Kommunizieren und urteilen im Netz“ (7-8), in dieser Reihenf
    `…/informatik-computer/innen/bestandteile/` (en: `/en/` nach dem App-Namen). Übung: `wer-liefert-webseite`.
 2. `netz/einladung` (`digitale-kommunikation`): „Ich kann Möglichkeiten der digitalen Kommunikation wie E-Mail,
    Messenger und soziale Netzwerke nach Chancen und Risiken vergleichen.“ Alis Einladung (Birkenweg 7, Samstag 15
-   Uhr). Zwei Fragen: Wer kann mitlesen? Wie leicht wird es weitergegeben? Tabelle Weg/Chance/Risiko. Übungen:
+   Uhr). Zwei Fragen: Wer kann mitlesen? Wie leicht wird es weitergegeben? Zwei Tabellen (Chance, Risiko) mit je zwei Spalten, damit nichts bei 360 px überläuft. Übungen:
    `nur-die-klasse` (single-choice), `wer-sieht-es` (ordering), `weg-eigenschaft` (matching), `UrteilAufgabe`
    öffentlicher Beitrag mit Adresse (`erlaubt: [1, 2]`).
 3. `netz/vier-nachrichten` (`gefahren-im-netz`): „Ich kann Gefahren im Netz wie Phishing, Abofallen, gefälschte
    Identitäten und Cybermobbing erkennen und weiß, wie ich mich verhalte.“ Vier Nachrichten an Lea (E-Mail von
    „Kundenservice“, Domain `spielkonto-hilfe.example`, keine E-Mail-Adresse, weil der Build sie als Link liest; SMS
-   mit Gewinn; „Kim, 13“; Mobbing gegen Ben ohne ausformulierte Beleidigungen). Tabelle Gefahr/erkennen/tun nach
+   mit Gewinn; „Kim, 13“; Mobbing gegen Ben ohne ausformulierte Beleidigungen). Zwei Tabellen (woran erkennen, was tun) nach
    Verbraucherzentrale und klicksafe, `definition` Phishing, Drittanbietersperre (stoppt nicht, was du im App-Store mit
    Karte oder Guthaben bezahlst, und kein laufendes Abo), Kasten Hilfe (Begriff Cybergrooming, Nummer gegen Kummer
    116 111, Zwei-Faktor-Anmeldung „schützt viel besser“, Code nie weitergeben). Nur Schutz, kein echt
@@ -125,7 +125,7 @@ daten-in-datenbanken, big-data, lizenzmodelle).
 
 - Jedes Kapitel beginnt mit einem Fall und endet mit einem eigenen Urteil auf der Urteilsskala.
 - Abschnitts-ids auf allen Seiten gleich:
-  - `einstieg`: Szene der 6b und eine leichte erste Frage.
+  - `einstieg`: Szene der 6b (Bild) oder Klassenchat der 7b und eine leichte erste Frage.
   - `idee`: die Erklärung, mit Tabelle und `definition`.
   - `urteil`: nur wo die Urteilsskala eingeführt oder im Rückblick gezeigt wird.
   - `uebung`: mindestens 4 Übungen vom Erkennen zum Anwenden, am Ende die `UrteilAufgabe`.
@@ -135,7 +135,7 @@ daten-in-datenbanken, big-data, lizenzmodelle).
 - Nach jeder `UrteilAufgabe` steht: „Erklär dein Urteil jemandem neben dir.“ (en: „Explain your judgement to someone
   next to you.“)
 - Länge: höchstens 350 Wörter zum Lesen und höchstens 4 Textblöcke in Folge.
-- Geschichte: die Klasse 6b mit drei Fällen.
+- Geschichte Kapitel `ich`: die Klasse 6b mit drei Fällen (Kapitel `daten` und `netz`: siehe „Geschichte der 7b“).
   - Jona (11): kurze rotblonde Haare #c8642a, Haut #f3d2b3, grüner Kapuzenpulli #2e8b57.
   - Selin (11): lange dunkelbraune Haare mit Pferdeschwanz #3b2314, Haut #d9a27a, orange Jacke #e07b24.
   - Mia (11): schwarze Locken #222, runde Brille, Haut #8d5a3b, lila Jacke #7b4fb8.

@@ -73,34 +73,49 @@ blocks:
             something is online, it is hard to get back.
       - type: table
         caption:
-          de: E-Mail, Messenger-Gruppe und öffentlicher Beitrag
-          en: Email, messenger group and public post
+          {
+            de: "Chancen von E-Mail, Messenger-Gruppe und öffentlichem Beitrag",
+            en: "Opportunities of email, messenger group and public post",
+          }
         header:
-          - { de: Weg, en: Way }
-          - { de: Chance, en: Opportunity }
-          - { de: Risiko, en: Risk }
+          - { de: "Weg", en: "Way" }
+          - { de: "Chance", en: "Opportunity" }
         rowHeaders: true
         rows:
-          - - { de: E-Mail, en: email }
+          - - { de: "E-Mail", en: "email" }
             - {
                 de: "Geht nur an die Adressen, die du eintippst. Gut für lange Texte und Anhänge.",
                 en: "Goes only to the addresses you type in. Good for long texts and attachments.",
               }
+          - - { de: "Messenger-Gruppe", en: "messenger group" }
+            - {
+                de: "Schnell. Alle Mitglieder lesen sofort mit und können antworten.",
+                en: "Fast. All members read it at once and can reply.",
+              }
+          - - { de: "öffentlicher Beitrag im sozialen Netzwerk", en: "public post on a social network" }
+            - { de: "Erreicht sehr viele auf einmal.", en: "Reaches a great many people at once." }
+      - type: table
+        caption:
+          {
+            de: "Risiken von E-Mail, Messenger-Gruppe und öffentlichem Beitrag",
+            en: "Risks of email, messenger group and public post",
+          }
+        header:
+          - { de: "Weg", en: "Way" }
+          - { de: "Risiko", en: "Risk" }
+        rowHeaders: true
+        rows:
+          - - { de: "E-Mail", en: "email" }
             - {
                 de: "Eine falsche Adresse, und Fremde lesen mit. Jede Mail lässt sich weiterleiten.",
                 en: "One wrong address, and strangers read along. Any email can be forwarded.",
               }
-          - - { de: Messenger-Gruppe, en: messenger group }
+          - - { de: "Messenger-Gruppe", en: "messenger group" }
             - {
-                de: Schnell. Alle Mitglieder lesen sofort mit und können antworten.,
-                en: Fast. All members read it at once and can reply.,
-              }
-            - {
-                de: Jedes Mitglied kann weiterleiten. Wichtiges geht zwischen vielen Nachrichten unter.,
-                en: Every member can forward it. Important things get lost among many messages.,
+                de: "Jedes Mitglied kann weiterleiten. Wichtiges geht zwischen vielen Nachrichten unter.",
+                en: "Every member can forward it. Important things get lost among many messages.",
               }
           - - { de: "öffentlicher Beitrag im sozialen Netzwerk", en: "public post on a social network" }
-            - { de: Erreicht sehr viele auf einmal., en: Reaches a great many people at once. }
             - {
                 de: "Auch Fremde sehen ihn, teilen ihn weiter und finden ihn noch lange.",
                 en: "Strangers see it too, share it on and can find it for a long time.",

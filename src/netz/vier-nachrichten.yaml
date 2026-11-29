@@ -74,44 +74,52 @@ blocks:
       en: Spot it and act right
     blocks:
       - type: table
-        caption:
-          de: Vier Gefahren, woran du sie erkennst und was du tust
-          en: Four dangers, how to spot them and what to do
+        caption: { de: "Vier Gefahren und woran du sie erkennst", en: "Four dangers and how to spot them" }
         header:
-          - { de: Gefahr, en: Danger }
-          - { de: Woran du sie erkennst, en: How to spot it }
-          - { de: Was du tust, en: What to do }
+          - { de: "Gefahr", en: "Danger" }
+          - { de: "Woran du sie erkennst", en: "How to spot it" }
         rowHeaders: true
         rows:
-          - - { de: Phishing, en: phishing }
+          - - { de: "Phishing", en: "phishing" }
             - {
                 de: "oft allgemeine Anrede, Zeitdruck oder Drohung, Link zum Eingeben von Daten",
                 en: "often a general greeting, time pressure or threat, link for entering data",
               }
-            - {
-                de: "nicht klicken, nichts eingeben; im echten Konto selbst nachsehen",
-                en: "don't click, enter nothing; check in your real account yourself",
-              }
-          - - { de: Abofalle, en: subscription trap }
+          - - { de: "Abofalle", en: "subscription trap" }
             - { de: "Gewinn oder Gratis-Angebot, ein Tippen genügt", en: "a prize or free offer, one tap is enough" }
-            - {
-                de: "nicht tippen; mit den Eltern eine Drittanbietersperre einrichten",
-                en: "don't tap; set up a third-party billing block with your parents",
-              }
-          - - { de: falsches Profil, en: fake profile }
+          - - { de: "falsches Profil", en: "fake profile" }
             - {
                 de: "unbekannt, sehr nett, will Fotos, ein Treffen oder ein Geheimnis",
                 en: "unknown, very nice, wants photos, a meeting or a secret",
               }
-            - {
-                de: "Kontakt abbrechen, blockieren und melden, einer Vertrauensperson erzählen",
-                en: "break off contact, block and report, tell someone you trust",
-              }
-          - - { de: Cybermobbing, en: cyberbullying }
+          - - { de: "Cybermobbing", en: "cyberbullying" }
             - {
                 de: "jemand wird über längere Zeit beleidigt, bloßgestellt oder ausgeschlossen",
                 en: "someone is insulted, shown up or left out over a long time",
               }
+      - type: table
+        caption: { de: "Was du bei jeder Gefahr tust", en: "What to do about each danger" }
+        header:
+          - { de: "Gefahr", en: "Danger" }
+          - { de: "Was du tust", en: "What to do" }
+        rowHeaders: true
+        rows:
+          - - { de: "Phishing", en: "phishing" }
+            - {
+                de: "nicht klicken, nichts eingeben; im echten Konto selbst nachsehen",
+                en: "don't click, enter nothing; check in your real account yourself",
+              }
+          - - { de: "Abofalle", en: "subscription trap" }
+            - {
+                de: "nicht tippen; mit den Eltern eine Drittanbietersperre einrichten",
+                en: "don't tap; set up a third-party billing block with your parents",
+              }
+          - - { de: "falsches Profil", en: "fake profile" }
+            - {
+                de: "Kontakt abbrechen, blockieren und melden, einer Vertrauensperson erzählen",
+                en: "break off contact, block and report, tell someone you trust",
+              }
+          - - { de: "Cybermobbing", en: "cyberbullying" }
             - {
                 de: "nicht zurückschreiben, Bildschirmfotos als Beweis, blockieren und melden, Erwachsenen Bescheid sagen",
                 en: "don't write back, take screenshots as proof, block and report, tell adults",
