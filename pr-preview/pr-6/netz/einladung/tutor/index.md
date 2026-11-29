@@ -61,7 +61,7 @@ einmal im Netz ist, kannst du schwer zurückholen.
 
 E-Mail, Messenger-Gruppe und öffentlicher Beitrag:
 - Weg | Chance | Risiko
-- E-Mail | Geht nur an die Adressen, die du eintippst. Gut für lange Texte und Anhänge. | Eine falsche Adresse, und Fremde lesen mit.
+- E-Mail | Geht nur an die Adressen, die du eintippst. Gut für lange Texte und Anhänge. | Eine falsche Adresse, und Fremde lesen mit. Jede Mail lässt sich weiterleiten.
 - Messenger-Gruppe | Schnell. Alle Mitglieder lesen sofort mit und können antworten. | Jedes Mitglied kann weiterleiten. Wichtiges geht zwischen vielen Nachrichten unter.
 - öffentlicher Beitrag im sozialen Netzwerk | Erreicht sehr viele auf einmal. | Auch Fremde sehen ihn, teilen ihn weiter und finden ihn noch lange.
 
@@ -104,7 +104,7 @@ Kurz danach bekommt Lea vier seltsame Nachrichten. Welche davon sind gefährlich
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: E-Mail – kommt nur bei den eingetippten Adressen an; Messenger-Gruppe – alle Mitglieder lesen sofort mit; öffentlicher Beitrag – auch Fremde können ihn finden
 - Erklärung: Jeder Weg hat eine eigene Reichweite. Eine Nachricht verschwindet nicht von selbst, auch wenn es so aussieht. Jemand kann sie vorher speichern.
-- Tipp der App: Denk an die Spalte „Chance“ und „Risiko“ in der Tabelle.
+- Tipp der App: Frag bei jedem Weg, wer mitlesen kann.
 - Link: [../?via=tutor#weg-eigenschaft](../?via=tutor#weg-eigenschaft)
 
 ### Aufgabe urteil-aufgabe

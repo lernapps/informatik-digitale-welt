@@ -59,7 +59,7 @@ Adresse drauf!
 
 ### Menschen schützen, Daten schützen
 
-- **Datenschutz**: Schützt Menschen davor, dass andere ihre Daten ohne Erlaubnis sammeln, benutzen oder weitergeben.
+- **Datenschutz**: Schützt Menschen davor, dass andere ihre Daten unerlaubt sammeln, benutzen oder weitergeben.
 
 - **Datensicherheit**: Schützt Daten davor, verloren zu gehen, verändert zu werden oder in fremde Hände zu kommen.
 

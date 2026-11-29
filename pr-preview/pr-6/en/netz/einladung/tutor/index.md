@@ -61,7 +61,7 @@ something is online, it is hard to get back.
 
 Email, messenger group and public post:
 - Way | Opportunity | Risk
-- email | Goes only to the addresses you type in. Good for long texts and attachments. | One wrong address, and strangers read along.
+- email | Goes only to the addresses you type in. Good for long texts and attachments. | One wrong address, and strangers read along. Any email can be forwarded.
 - messenger group | Fast. All members read it at once and can reply. | Every member can forward it. Important things get lost among many messages.
 - public post on a social network | Reaches a great many people at once. | Strangers see it too, share it on and can find it for a long time.
 
@@ -104,7 +104,7 @@ Shortly afterwards, Lea gets four strange messages. Which of them are dangerous?
 - Answer format: match each item on the left with one on the right
 - Solution: email – only arrives at the addresses typed in; messenger group – all members read along at once; public post – strangers can find it too
 - Explanation: Each way has its own reach. A message does not disappear by itself, even if it looks like it. Someone can save it first.
-- The app's hint: Think of the columns “Opportunity” and “Risk” in the table.
+- The app's hint: For each way, ask who can read along.
 - Link: [../?via=tutor#weg-eigenschaft](../?via=tutor#weg-eigenschaft)
 
 ### Exercise urteil-aufgabe

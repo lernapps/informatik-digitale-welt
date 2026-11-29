@@ -116,7 +116,7 @@ In all three cases the same question helps: whose data is this, and did that per
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
 - Explanation: Section 22 is about spreading a picture and showing it in public. For that, the person in the picture must give consent.
-- The app's hint: Look in the quote for the two things that need consent.
+- The app's hint: Which two things need consent under section 22?
 - Link: [../?via=tutor#fotografieren-verboten](../?via=tutor#fotografieren-verboten)
 
 ### Exercise einwilligung-oder-ausnahme

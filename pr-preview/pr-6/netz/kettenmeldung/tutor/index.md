@@ -102,20 +102,20 @@ Zum Schluss geht es um das Gerät, auf dem all diese Nachrichten ankommen: Mias 
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Steht ein Name dabei, wer das geschrieben hat? – Quelle; Schreibt die Schule auf ihrer Webseite dasselbe? – Fakten; Zeigt das Foto wirklich diese Schule? – Bilder; Ist die Meldung von heute oder von vor drei Jahren? – Aktualität
 - Erklärung: Jede Frage prüft etwas anderes. Erst alle vier zusammen zeigen, ob eine Meldung glaubwürdig ist. Wie lang sie ist, sagt nichts.
-- Tipp der App: Lies die vier fett gedruckten Wörter der Prüfliste.
+- Tipp der App: Frag bei jeder Frage, was sie prüft, wer, was, welches Bild oder wann.
 - Link: [../?via=tutor#frage-pruefschritt](../?via=tutor#frage-pruefschritt)
 
 ### Aufgabe gute-treffer
 
-- Aufgabe: Welche Suchtreffer helfen Selin, die Meldung zu prüfen?
+- Aufgabe: Selin will prüfen, ob die Schulen der Stadt wirklich eine Woche zu sind. Welche Suchtreffer helfen dabei?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ die Webseite der Schule – Die Schule weiß am besten, ob sie geschlossen ist. Sie ist eine verlässliche Stelle.
-  - ✓ die Webseite der Stadt – Die Stadt ist für die Schulen zuständig. Was dort steht, hat eine bekannte Quelle.
+  - ✓ die Webseite der Stadt – Eine Schließung würde die Stadt bekanntgeben. Was dort steht, hat eine bekannte Quelle.
   - ✗ ein Treffer mit dem Hinweis „Anzeige“ – Anzeigen sind bezahlte Werbung. Sie stehen oben, weil jemand dafür bezahlt hat, nicht weil sie stimmen.
   - ✗ ein Video eines unbekannten Kontos ohne Datum – Ohne Quelle und ohne Datum kannst du es nicht prüfen. Es hilft dir nicht weiter.
 - Lösung: die Webseite der Schule; die Webseite der Stadt
-- Erklärung: Gute Treffer haben eine bekannte, zuständige Quelle und ein Datum. Anzeigen sind Werbung, keine Belege.
+- Erklärung: Gute Treffer haben eine bekannte, passende Quelle und ein Datum. Anzeigen sind Werbung, keine Belege.
 - Link: [../?via=tutor#gute-treffer](../?via=tutor#gute-treffer)
 
 ### Aufgabe urteil-aufgabe

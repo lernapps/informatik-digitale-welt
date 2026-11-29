@@ -101,20 +101,20 @@ Finally, it is about the device on which all these messages arrive: Mia's phone 
 - Answer format: match each item on the left with one on the right
 - Solution: Does it say who wrote it? – source; Does the school say the same on its website? – facts; Does the photo really show this school? – pictures; Is the news item from today or from three years ago? – up to date
 - Explanation: Each question checks something different. Only all four together show whether a news item is believable. Its length says nothing.
-- The app's hint: Read the four words in bold in the checklist.
+- The app's hint: For each question ask what it checks, who, what, which picture or when.
 - Link: [../?via=tutor#frage-pruefschritt](../?via=tutor#frage-pruefschritt)
 
 ### Exercise gute-treffer
 
-- Task: Which search results help Selin to check the news item?
+- Task: Selin wants to check whether the town's schools are really closed for a week. Which search results help with this?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ the school's website – The school knows best whether it is closed. It is a reliable place.
-  - ✓ the town's website – The town is in charge of the schools. What it says has a known source.
+  - ✓ the town's website – The town would announce a closure. What it says has a known source.
   - ✗ a result marked “Ad” – Ads are paid advertising. They are at the top because someone paid for it, not because they are true.
   - ✗ a video from an unknown account with no date – With no source and no date, you cannot check it. It does not help you.
 - Solution: the school's website; the town's website
-- Explanation: Good results have a known source in charge of the matter and a date. Ads are advertising, not evidence.
+- Explanation: Good results have a known, fitting source and a date. Ads are advertising, not evidence.
 - Link: [../?via=tutor#gute-treffer](../?via=tutor#gute-treffer)
 
 ### Exercise urteil-aufgabe

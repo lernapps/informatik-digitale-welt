@@ -116,7 +116,7 @@ In allen drei Fällen hilft dieselbe Frage: Wessen Daten sind das, und hat diese
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: § 22 regelt das Verbreiten und das öffentliche Zeigen. Dafür braucht es die Einwilligung der Person auf dem Bild.
-- Tipp der App: Lies im Zitat nach, welche zwei Dinge eine Einwilligung brauchen.
+- Tipp der App: Welche zwei Dinge brauchen nach § 22 eine Einwilligung?
 - Link: [../?via=tutor#fotografieren-verboten](../?via=tutor#fotografieren-verboten)
 
 ### Aufgabe einwilligung-oder-ausnahme

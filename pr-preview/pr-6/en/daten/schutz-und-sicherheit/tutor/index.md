@@ -58,7 +58,7 @@ and data security apart.
 
 ### Protecting people, protecting data
 
-- **data protection**: Protects people from others collecting, using or passing on their data without permission.
+- **data protection**: Protects people from others collecting, using or passing on their data when they are not allowed to.
 
 - **data security**: Protects data from being lost, changed or getting into the wrong hands.
 

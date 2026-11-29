@@ -49,7 +49,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ### Kapitel „Meine Daten gehören mir“
 
-- keine Selbsteinschätzung
+- Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Selins Datenspur“
 - „Jonas neue Quiz-App“
@@ -58,7 +58,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ### Kapitel „Kommunizieren und urteilen im Netz“
 
-- keine Selbsteinschätzung
+- Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Alis Einladung“
 - „Vier Nachrichten an Lea“
