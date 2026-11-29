@@ -158,7 +158,7 @@ const gruendeText = (task: Task, lang?: string) =>
 
 /** The task as a learner sees it, and a right judgement. */
 export function describe(task: Task, props: Props, lang: string): { task: string; solution: string } {
-  const einordnung = task.gruende.map((g, i) => `${i + 1}. ${name(props, g.zaehlt)}`).join(", ");
+  const einordnung = task.gruende.map((g) => `${zitat(g.text, lang)} ${name(props, g.zaehlt)}`).join("; ");
   const solution =
     lang === "en"
       ? `The reasons: ${einordnung}. Steps that fit these reasons: ${stufenText(props, task.erlaubt)}.`

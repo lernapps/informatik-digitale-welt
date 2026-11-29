@@ -8,14 +8,16 @@ intro:
   de: >-
     Jona, Selin, Mia und ihre Klasse erleben Fälle aus der digitalen Welt. In der 6b geht es um ein Foto aus dem Netz,
     einen Berufsbesuch und eine KI bei den Hausaufgaben. In der 7b geht es um ihre eigenen Daten und darum, wie sie im
-    Netz kommunizieren und Informationen prüfen. Am Ende jedes Falls fällst du dein eigenes Urteil auf der Urteilsskala.
+    Netz kommunizieren und Informationen prüfen. In der 9b geht es um Lizenzen, das Datenschutzrecht und große
+    Datenmengen, mit echten SQL-Abfragen. Am Ende jedes Falls fällst du dein eigenes Urteil auf der Urteilsskala.
   en: >-
     Jona, Selin, Mia and their class meet cases from the digital world. In class 6b it is about a photo from the
     internet, a visit from people at work and an AI for homework. In class 7b it is about their own data, and about how
-    they communicate online and check information. At the end of each case you make your own judgement on the
-    judgement scale.
+    they communicate online and check information. In class 9b it is about licences, data protection law and big data,
+    with real SQL queries. At the end of each case you make your own judgement on the judgement scale.
 languages: [de, en]
-chapters: [ich, daten, netz]
+engines: [sql]
+chapters: [ich, daten, netz, recht]
 sources:
   - title:
       de: "Gesetz über Urheberrecht und verwandte Schutzrechte (Urheberrechtsgesetz), §§ 2, 15, 60a, 63, 72; Stand: zuletzt geändert durch Art. 2 G v. 26.5.2026 (BGBl. 2026 I Nr. 157), gelesen am 26.11.2026"
@@ -97,3 +99,47 @@ sources:
       de: "Umweltbundesamt: Recyclingpapier ist gut für die Umwelt, gelesen am 29.11.2026"
       en: "German Environment Agency: Recycled paper is good for the environment, German, read on 29 Nov 2026"
     url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/recyclingpapier-ist-gut-fuer-die-umwelt"
+  - title:
+      de: "GNU-Projekt: Freie Software. Was ist das? (vier Freiheiten), gelesen am 29.11.2026"
+      en: "GNU Project: What is free software? (four freedoms), read on 29 Nov 2026"
+    url: "https://www.gnu.org/philosophy/free-sw.de.html"
+  - title:
+      de: "Open Source Initiative: The Open Source Definition"
+      en: "Open Source Initiative: The Open Source Definition"
+    url: "https://opensource.org/osd"
+  - title:
+      de: "Bundeszentrale für politische Bildung: Glossar Open Source (proprietäre Software, Freeware, Shareware)"
+      en: "Federal Agency for Civic Education: Open source glossary (German)"
+    url: "https://www.bpb.de/themen/digitalisierung/opensource/63954/glossar/"
+  - title:
+      de: "Creative Commons: Namensnennung-Nicht kommerziell-Weitergabe unter gleichen Bedingungen 4.0 (BY, NC, SA)"
+      en: "Creative Commons: Attribution-NonCommercial-ShareAlike 4.0 (BY, NC, SA)"
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de"
+  - title:
+      de: "Creative Commons: Namensnennung-Keine Bearbeitungen 4.0 (ND)"
+      en: "Creative Commons: Attribution-NoDerivatives 4.0 (ND)"
+    url: "https://creativecommons.org/licenses/by-nd/4.0/deed.de"
+  - title:
+      de: "Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung), ABl. L 119 vom 4.5.2016, Art. 4, 5, 6, 7, 8, 15, 16, 17, 22, 77, 99; gelesen am 29.11.2026 im amtlichen PDF des Amts für Veröffentlichungen der EU"
+      en: "Regulation (EU) 2016/679 (General Data Protection Regulation), OJ L 119, 4 May 2016, Articles 4, 5, 6, 7, 8, 15, 16, 17, 22, 77, 99; read on 29 Nov 2026 in the official PDF of the EU Publications Office"
+    url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  - title:
+      de: "Der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit: Die Grundlagen des Datenschutzrechts"
+      en: "Federal Commissioner for Data Protection: The basics of data protection law (German)"
+    url: "https://www.bfdi.bund.de/DE/Buerger/Inhalte/Allgemein/Datenschutz/GrundlagenDatenschutzrecht.html"
+  - title:
+      de: "BfDI: Wer ist für den Schutz der Daten Ihres Kindes verantwortlich? (Altersgrenze 16)"
+      en: "BfDI: Who is responsible for protecting your child's data? (age limit 16, German)"
+    url: "https://www.bfdi.bund.de/DE/Service/Inhalte/Flyer/Kinderschutz/7-Verantwortlichkeit.html"
+  - title:
+      de: "Deutscher Bundestag, Wissenschaftliche Dienste: Aktueller Begriff Big Data (Nr. 37/13)"
+      en: "German Bundestag, Research Services: Big data (No. 37/13, German)"
+    url: "https://www.bundestag.de/resource/blob/194790/c44371b1c740987a7f6fa74c06f518c8/big_data-data.pdf"
+  - title:
+      de: "Bundeszentrale für politische Bildung: Big Data (Glossar Medienpolitik)"
+      en: "Federal Agency for Civic Education: Big data (German)"
+    url: "https://www.bpb.de/themen/medien-journalismus/medienpolitik/500657/big-data/"
+  - title:
+      de: "Creative Commons: Namensnennung-Weitergabe unter gleichen Bedingungen 4.0 (BY-SA)"
+      en: "Creative Commons: Attribution-ShareAlike 4.0 (BY-SA)"
+    url: "https://creativecommons.org/licenses/by-sa/4.0/deed.de"

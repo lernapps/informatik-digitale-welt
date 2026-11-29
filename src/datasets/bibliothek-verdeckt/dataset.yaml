@@ -1,0 +1,24 @@
+# Herkunft: kopiert aus lernapps/informatik-datenbanken, src/datasets/ (Branch main, 2026-11-29), unverändert.
+# Erzeugt von scripts/datensaetze.mjs (festes Seed); nicht von Hand ändern.
+# Zeilen: buch 16, leser 7, ausleihe 14, ausleihliste 8
+title:
+  de: Weitere Bücher, für die Prüfung der Abfragen
+  en: More books, to check the queries
+source:
+  de: Erfundene Daten, mit scripts/datensaetze.mjs für diese App erzeugt
+  en: Made-up data, generated for this app with scripts/datensaetze.mjs
+licence: CC0-1.0
+tables:
+  buch:
+    columns: { buch_id: INTEGER, titel: VARCHAR, autor: VARCHAR, genre: VARCHAR, jahr: INTEGER, seiten: INTEGER }
+    primaryKey: [buch_id]
+  leser:
+    columns: { leser_id: INTEGER, vorname: VARCHAR, klasse: VARCHAR }
+    primaryKey: [leser_id]
+  ausleihe:
+    columns: { ausleihe_id: INTEGER, leser_id: INTEGER, buch_id: INTEGER, zurueckgegeben: BOOLEAN }
+    primaryKey: [ausleihe_id]
+    references: { leser_id: leser.leser_id, buch_id: buch.buch_id }
+  ausleihliste:
+    columns: { nr: INTEGER, vorname: VARCHAR, klasse: VARCHAR, titel: VARCHAR, autor: VARCHAR }
+    primaryKey: [nr]

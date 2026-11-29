@@ -9,7 +9,8 @@
     "prepare": "lernapps hooks"
   },
   "devDependencies": {
-    "@lernapps/app-templates": "^0.31.0",
+    "@duckdb/duckdb-wasm": "1.32.0",
+    "@lernapps/app-templates": "^0.32.3",
     "@lernapps/tooling": "^0.20.6",
     "typescript": "6.0.3",
     "vite-plus": "1.4.0",

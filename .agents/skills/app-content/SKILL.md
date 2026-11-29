@@ -7,7 +7,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 Explainer „Leben in der digitalen Welt: Fälle und Urteile“ (lernapps/apps#505, Epic Informatik #509), Strang
 `informatik/gesellschaft`, Format 2, Sprachen `[de, en]`. Welle 1 ist Kapitel `ich` (Klasse 5-6). Welle 2 sind
-Kapitel `daten` und `netz` (Klasse 7-8, Inkrement 7-8). Kapitel 4 (9-10) kommt später als Inkrement.
+Kapitel `daten` und `netz` (Klasse 7-8, Inkrement 7-8). Welle 3 ist Kapitel `recht` (Klasse 9-10, Inkrement 9-10).
 
 ## Curriculum
 
@@ -118,8 +118,46 @@ Kapitel `netz` „Kommunizieren und urteilen im Netz“ (7-8), in dieser Reihenf
    `altes-handy` (multiple-choice), `recyclingpapier` (single-choice), `UrteilAufgabe` neues Handy statt Reparatur
    (`erlaubt: [2, 3, 4]`: Sicherheit gegen Umwelt). `rueckblick`: Tabelle der vier Fälle ohne Stufen.
 
-Geplant, nicht gebaut: Kapitel 4 „Recht, Lizenzen und große Datenmengen“ (9-10: datenschutzrecht,
-daten-in-datenbanken, big-data, lizenzmodelle).
+Kapitel `recht` „Recht, Lizenzen und große Datenmengen“ (9-10), in dieser Reihenfolge:
+
+1. `recht/das-brauchst-du`: Sammel-Wiederholung, `recap: [informatik/datenbanken-im-alltag, informatik/sql-abfrage]`,
+   Links zu `lernapps.net/informatik-datenbanken/ordnen/datenbanken/` und `…/anlegen/abfragen/` (en: `/en/`), dazu
+   interne Links auf Kapitel `ich` und `daten`. Bild `klasse-9b.svg` (stellt die 9b vor). Übung: `was-macht-where`.
+
+2. `recht/schuelerzeitung` (`lizenzmodelle`, Musterseite ohne SQL): „Ich kann Lizenzmodelle wie proprietäre
+   Software, freie Software und Creative-Commons-Lizenzen vergleichen.“ Ben findet eine Testversion, Ali hält „frei“
+   für „kostenlos“. `definition` Lizenz, Quellcode; Tabelle Modelle (proprietär, frei, Open Source); Freeware,
+   Shareware, Freemium als Arten, proprietäre Software anzubieten; Copyleft (GPL); Tabelle CC (BY, SA, NC, ND, CC0);
+   Merke: CC nicht für Software, Quellenangabe wie Kapitel 1, keine Rechtsberatung. Übungen: `frei-gleich-kostenlos`
+   (true-false), `modell-erlaubt` (matching), `cc-by-sa` (multiple-choice), `fehler-verbessern` (single-choice),
+   `UrteilAufgabe` Testversion nach 30 Tagen weiter nutzen (`erlaubt: [1, 2]`; kein „Straftat“ oder „Diebstahl“).
+
+3. `recht/dsgvo` (`datenschutzrecht`): „Ich kann Grundsätze des Datenschutzrechts nennen und beurteilen, ob
+   personenbezogene Daten in einem Fall erhoben und genutzt werden dürfen.“ Förderverein will Namen, Adressen, Noten.
+   Text mit Link auf EUR-Lex (ELI), kein Zitatblock; Liste Art. 5 (wofür / wie viel / wie lange; als Tabelle lief sie bei 360 px über); Rechenschaftspflicht;
+   Datenminimierung (Pflicht) und Datensparsamkeit (Kap. 2, eigenes Verhalten); Art. 6 (Schulen meist Schulgesetz),
+   Art. 7 Widerruf, Art. 8 („in Deutschland 16, weil Deutschland keine niedrigere Grenze festgelegt hat“, nur
+   Online-Dienste), Art. 15, 16, 17, 22 (verbietet Profiling nicht), 77; keine Rechtsberatung. Übungen:
+   `gehoert-zur-schule` (true-false: eigener Verantwortlicher), `fall-grundsatz` (matching), `mit-vierzehn`
+   (true-false), `welche-rechte` (multiple-choice), `UrteilAufgabe` (`erlaubt: [1, 2]`).
+4. `recht/ausleihdaten` (`daten-in-datenbanken`): „Ich kann Nutzen und Risiken beurteilen, wenn personenbezogene
+   Daten in Datenbanken gespeichert und ausgewertet werden.“ Datenbank `bibliothek` aus #498 (gleiche Leser-ids;
+   im Bild der 9b ist 7 aber Ali, darum fragt die Aufgabe nach `vorname = 'Lea'`, nicht nach der id; die verdeckte
+   Datenbank hat eine Lea mit anderer id). `SqlUebung` mit zwei JOINs (alle Titel von Lea, auch zurückgegebene); Leseprofil entsteht durch Verknüpfen;
+   Nutzen braucht nur offene Ausleihen. Übungen: SQL, `nutzen-risiko` (multiple-choice), `schutz-bibliothek`
+   (matching Maßnahme → Grundsatz), `UrteilAufgabe` für immer speichern (`erlaubt: [1, 2, 3]`, Stufe 3 nur mit
+   Einwilligung und Löschfrist).
+5. `recht/stadtrad` (`big-data`, zweite Musterseite): „Ich kann Chancen und Gefahren beurteilen, wenn sehr große
+   Datenmengen gesammelt, verknüpft und automatisch ausgewertet werden.“ Datenbank `leihrad` (100 000 Fahrten,
+   0,98 MB gz; mit 150 000 lief der End-to-End-Test bei 360 px knapp in sein Zeitlimit), pseudonyme `nutzer_id`, nie „anonymisiert“. Drei `SqlUebung`-Blöcke (mehr als drei auf einer Seite
+   überschreiten die Zeit der End-to-End-Tests): alle zählen, ab Bahnhof um 7 Uhr zählen (Chance), Kennnummern für
+   Lindenweg → Gymnasium Nord um 7 Uhr (Wiedererkennung); der dritte Schritt der Kette (381 Fahrten, 21 am
+   Wochenende) steht als Satz. Die Kennnummer steht in keinem Text vor „Prüfen“. Abschnitt `schuetzen`: Aggregation,
+   keine durchgehende Kennnummer, Vergröbern, Löschfrist, Zweckbindung und Zugriff (Korrelation und Verzerrung nicht
+   auf der Seite: ohne Beispiel verstand es die Lernenden-Prüfung nicht). Titel ohne Zahl (sonst verrät er die erste
+   Aufgabe); `tables: [fahrt, station]`; Fehler DISTINCT mit eigener Meldung.
+   Übungen: SQL ×3, `schutz-wirkung` (matching), `ohne-namen-anonym` (true-false), `UrteilAufgabe` Stadt
+   veröffentlicht alle Fahrten (`erlaubt: [1, 2]`). `rueckblick`: Tabelle der vier Fälle.
 
 ## Content structure
 
@@ -160,6 +198,16 @@ daten-in-datenbanken, big-data, lizenzmodelle).
 | Kapitel `netz` | Alis Geburtstagseinladung → vier Nachrichten an Lea → Kettenmeldung im Klassenchat → Mias Handy mit gesprungenem Bildschirm |
 | Geräte | Smartphones der Kinder, Bens Tablet; keine Marken |
 | Adressen, Absender | erfunden, Domain `.example`; nichts sieht aus wie eine echte Marke |
+
+### Geschichte der 9b (Kapitel `recht`)
+
+| Was | Festlegung |
+|---|---|
+| Klasse | 9b, alle 14: Jona, Selin, Mia, Tom, Ben, Ali, Lea; Frau Berg Klassenlehrerin, Informatik, betreut die Schulbibliothek |
+| Bild | `klasse-9b.svg` aus `lernapps/informatik-datenbanken` (unverändert, Herkunft im Dateikopf), nur auf `recht/das-brauchst-du` |
+| Form | Klassenchat der 9b als `text`-Block, Leerzeile zwischen den Zeilen |
+| Fälle | Schülerzeitung (Lizenzen) → Förderverein will Daten (DSGVO) → Ausleihdatenbank der Schulbibliothek (Daten aus #498, gleiche Leser-ids) → Leihräder „Stadtrad“ (Big Data) |
+| Daten | `bibliothek`, `bibliothek-verdeckt` aus #498 (CC0); `leihrad`, `leihrad-verdeckt` erfunden, `scripts/datensaetze.mjs`, festes Seed, CC0 |
 
 ## Terminology
 
@@ -220,6 +268,12 @@ daten-in-datenbanken, big-data, lizenzmodelle).
 - `src/images/hausaufgaben.svg`: Jona am Schreibtisch, Tablet mit zwei Sprechblasen ohne Text, Buch mit Igel.
 - `src/images/lebensweg.svg`: vier Kästen mit Pfeilen, Berg mit Gestein und Spitzhacke, Fabrik, Smartphone am
   Ladekabel, grüne Sammeltonne #2e7d6b mit Kreislaufpfeilen; Nummern und Namen in der Legende.
+- **SQL-Übung** (`SqlUebung.vue`/`.ts`/`.test.ts`, aus `lernapps/informatik-datenbanken` kopiert, Logik `sqlExercise`
+  der Plattform): Props `database`, `hidden`, `tasks` (je `task`, `solution`, `mistakes` mit `sql` oder `error`,
+  `tables`), `examples` als Abfragen. `engines: [sql]` in `app.yaml`, `@duckdb/duckdb-wasm` 1.32.0 exakt. Kein Code
+  in Texten (Backticks bricht der Build ab): Spaltennamen kursiv. Daten: `scripts/datensaetze.mjs` erzeugt
+  `leihrad` und `leihrad-verdeckt` (Seed 7 und 11); `bibliothek` und `bibliothek-verdeckt` sind aus #498 kopiert.
+  Jede Datenbank muss eine Komponente nutzen.
 - **Urteilsskala** (`Urteilsskala.vue` Anzeige, `UrteilAufgabe.vue` Übung, gemeinsames Aussehen in
   `Urteilsskala.ts`): fünf Stufen als Leiste, Farben 1 #b5473a, 2 #bf7537, 3 #a67c2a, 4 #7c9052, 5 #2e7d6b (jede
   ≥ 3:1 auf Weiß und auf #1a1a1a, getestet). Jede Stufe hat einen Kreis mit Zahl auf `--page-surface` und das Wort
@@ -274,6 +328,13 @@ daten-in-datenbanken, big-data, lizenzmodelle).
   jedes linke Beispiel passt nur zu einem Merkmal der Seite. Wiederholungsseiten heißen je Kapitel anders („Das
   brauchst du für deine Daten“, „… fürs Netz“), sonst ist der Link „Weiter“ mehrdeutig. Für die 7b heißt die Gruppe
   immer „Klassenchat“.
+- Lernenden-Prüfung 9b: Nach „Erklär dein Urteil …“ steht kein Satz, der verrät, wie der Fall ausgeht (er ist vor
+  „Prüfen“ zu sehen). Die Lösung der `UrteilAufgabe` nennt die Gründe mit ihrem Text, nicht mit Nummern, weil die
+  Gründe gemischt angezeigt werden. Ein „dafür“-Grund ist ein klarer Vorteil („spart Zeit“), kein bloßer Umstand.
+- Englisch: Förderverein heißt „school support association“ (kein „parents' association“); Datensparsamkeit (Kap. 2)
+  heißt „being sparing with your data“, Datenminimierung (DSGVO) „data minimisation“.
+- Eine SQL-Aufgabe fragt nach einem Wert, den es in der sichtbaren und der verdeckten Datenbank gibt; sonst
+  vergleicht die zweite Prüfung leere Ergebnisse, und abgetippte Werte bestehen.
 - `matching` erlaubt keinen rechten Eintrag zweimal: bei zwei Klassen die rechte Seite mit dem Grund schreiben.
 - Text mit „: “, „?“ oder einem Komma in einer Flow-Map (`{ de: …, en: … }`) immer in Anführungszeichen (sechsmal
   brach der Build daran).

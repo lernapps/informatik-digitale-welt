@@ -61,7 +61,7 @@ blocks:
       - type: definition
         term:
           de: Datensparsamkeit
-          en: data minimisation
+          en: being sparing with your data
         explanation:
           de: Nur so viele Daten angeben oder erlauben, wie wirklich gebraucht werden.
           en: Giving or allowing only as much data as is really needed.

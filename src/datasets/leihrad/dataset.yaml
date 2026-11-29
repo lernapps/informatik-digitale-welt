@@ -1,0 +1,26 @@
+# Erzeugt von scripts/datensaetze.mjs (festes Seed); nicht von Hand ändern.
+# Zeilen: station 30, fahrt 100000
+title:
+  de: Fahrten des Leihrad-Systems Stadtrad
+  en: Trips of the Stadtrad bike-share system
+source:
+  de: Erfundene Daten, mit scripts/datensaetze.mjs für diese App erzeugt
+  en: Made-up data, generated for this app with scripts/datensaetze.mjs
+licence: CC0-1.0
+tables:
+  station:
+    columns: { station_id: INTEGER, name: VARCHAR, viertel: VARCHAR }
+    primaryKey: [station_id]
+  fahrt:
+    columns:
+      {
+        fahrt_id: INTEGER,
+        nutzer_id: VARCHAR,
+        start_id: INTEGER,
+        ziel_id: INTEGER,
+        wochentag: VARCHAR,
+        stunde: INTEGER,
+        dauer_min: INTEGER,
+      }
+    primaryKey: [fahrt_id]
+    references: { start_id: station.station_id, ziel_id: station.station_id }

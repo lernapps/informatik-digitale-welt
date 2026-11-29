@@ -1,0 +1,238 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Was die Ausleihdatenbank verrät
+  en: What the loan database gives away
+description:
+  de: "Personendaten in Datenbanken: Nutzen und Risiken der Ausleihdatenbank der Schulbibliothek beurteilen, mit einer SQL-Abfrage."
+  en: "Personal data in databases: judging the benefits and risks of the school library's loan database, with an SQL query."
+competencies: [daten-in-datenbanken]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wer hat was gelesen?
+      en: Who has read what?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf der Seite davor hast du die Grundsätze der DSGVO kennengelernt. Nach dieser Seite kannst du Nutzen und
+            Risiken beurteilen, wenn Personendaten in einer Datenbank gespeichert und ausgewertet werden.
+
+            **Jona:** Die Bibliotheksdatenbank speichert jede Ausleihe. Auch die Bücher, die wir längst zurückgegeben
+            haben.
+
+            **Lea:** Dann sieht man ja, was ich alles gelesen habe.
+
+            Die Datenbank *bibliothek* hat unter anderem drei Tabellen: **leser** (leser_id, vorname, klasse), **buch** (buch_id,
+            titel, genre und mehr) und **ausleihe** (ausleihe_id, leser_id, buch_id, zurueckgegeben). In **ausleihe**
+            stehen nur Nummern. Erst die Verknüpfung mit **buch** zeigt die Titel.
+          en: |
+            On the page before, you got to know the principles of the GDPR. After this page you can judge the benefits
+            and risks when personal data is stored and analysed in a database.
+
+            **Jona:** The library database stores every loan. Even the books we returned long ago.
+
+            **Lea:** Then anyone can see everything I've read.
+
+            The database *bibliothek* (library) has, among others, these three tables: **leser** (reader: leser_id, vorname, klasse),
+            **buch** (book: buch_id, titel, genre and more) and **ausleihe** (loan: ausleihe_id, leser_id, buch_id,
+            zurueckgegeben (returned)). **ausleihe** holds only numbers. Only linking it with **buch** shows the titles.
+      - type: vue-component
+        component: SqlUebung
+        props:
+          database: bibliothek
+          hidden: bibliothek-verdeckt
+          tasks:
+            - task:
+                de: Gib die Titel aller Bücher aus, die Lea (vorname 'Lea') je ausgeliehen hat. Verknüpfe dafür ausleihe mit buch und mit leser.
+                en: Give the titles (titel) of all books Lea (vorname 'Lea') has ever borrowed. Link ausleihe with buch and with leser for this.
+              solution: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id JOIN leser ON ausleihe.leser_id = leser.leser_id WHERE leser.vorname = 'Lea';
+              mistakes:
+                - sql: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id JOIN leser ON ausleihe.leser_id = leser.leser_id WHERE leser.vorname = 'Lea' AND ausleihe.zurueckgegeben = false;
+                  message:
+                    de: Du zeigst nur die Bücher, die Lea noch hat. Gefragt sind alle, auch die zurückgegebenen.
+                    en: You show only the books Lea still has. The question is about all of them, the returned ones too.
+                - sql: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.leser_id = buch.buch_id JOIN leser ON ausleihe.leser_id = leser.leser_id WHERE leser.vorname = 'Lea';
+                  message:
+                    de: "Die Verknüpfung stimmt nicht: buch_id in ausleihe gehört zu buch_id in buch, nicht leser_id."
+                    en: "The link is wrong: buch_id in ausleihe belongs with buch_id in buch, not leser_id."
+              tables: [ausleihe, buch, leser]
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: "SELECT titel FROM buch JOIN ausleihe ON buch.buch_id = ausleihe.buch_id JOIN leser ON leser.leser_id = ausleihe.leser_id WHERE vorname = 'Lea'",
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer: "SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id WHERE ausleihe.leser_id = 7;",
+              }
+            - { seed: 1, answer: "SELECT titel FROM buch;" }
+  - type: section
+    id: idee
+    title:
+      de: Nutzen und Risiko
+      en: Benefit and risk
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Ergebnistabelle zeigt, was Lea gelesen hat. Eine Zeile allein verrät wenig, aber verknüpft entsteht ein **Leseprofil**.
+            Bei Büchern über Krankheit oder Glauben wäre das sehr persönlich; solche Daten schützt die DSGVO besonders (Art. 9).
+
+            Die Datenbank hat einen klaren **Nutzen**: Die Bibliothek weiß, wer welches Buch gerade hat, und kann
+            mahnen. Dafür braucht sie aber nur die offenen Ausleihen. Die zurückgegebenen braucht sie nicht mehr.
+          en: |
+            The result table shows what Lea has read. One row alone gives away little, but linked together it becomes a
+            **reading profile**. With books about illness or faith that would be very personal; the GDPR protects such data specially (Article 9).
+
+            The database has a clear **benefit**: the library knows who has which book right now and can send
+            reminders. But for that it only needs the open loans. It no longer needs the returned ones.
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: "Ein Profil entsteht oft erst durch das Verknüpfen von Tabellen. Darum gelten Zweckbindung, Datenminimierung und Speicherbegrenzung auch in einer Datenbank: nur für den Zweck nutzen, nur speichern, was er braucht, und löschen, was er nicht mehr braucht. Wer die Daten sehen darf, regeln Zugriffsrechte."
+              en: "A profile often only appears when tables are linked. That is why purpose limitation, data minimisation and storage limitation apply in a database too: use the data only for the purpose, store only what it needs, and delete what it no longer needs. Access rights decide who may see the data."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: nutzen-risiko
+        text:
+          de: Welche Aussagen über die Ausleihdatenbank stimmen?
+          en: Which statements about the loan database are true?
+        options:
+          - text:
+              {
+                de: Mit den offenen Ausleihen kann die Bibliothek mahnen.,
+                en: With the open loans the library can send reminders.,
+              }
+            correct: true
+            info:
+              de: Dafür ist die Datenbank da. Das ist ihr Zweck.
+              en: That is what the database is for. It is its purpose.
+          - text:
+              { de: Aus allen alten Ausleihen entsteht ein Leseprofil., en: All the old loans make a reading profile. }
+            correct: true
+            info:
+              de: Verknüpft zeigen sie, was jemand liest. Das ist das Risiko.
+              en: Linked together they show what someone reads. That is the risk.
+          - text:
+              {
+                de: "Ohne Namen in der Tabelle ausleihe ist alles anonym.",
+                en: "Without names in the table ausleihe, everything is anonymous.",
+              }
+            correct: false
+            info:
+              de: Die leser_id verbindet jede Ausleihe mit einer Person in der Tabelle leser. Die Daten sind nicht anonym.
+              en: The leser_id links each loan to a person in the table leser. The data is not anonymous.
+          - text:
+              {
+                de: "Zum Mahnen braucht die Bibliothek alle Ausleihen seit Jahren.",
+                en: "To send reminders the library needs all loans for years.",
+              }
+            correct: false
+            info:
+              de: Mahnen braucht nur die Bücher, die noch nicht zurück sind.
+              en: Reminders only need the books that have not come back yet.
+        explanation:
+          de: Der Nutzen braucht nur die offenen Ausleihen. Das Risiko kommt aus den alten, verknüpften Daten.
+          en: The benefit only needs the open loans. The risk comes from the old, linked data.
+      - type: matching
+        id: schutz-bibliothek
+        text:
+          de: Welche Maßnahme passt zu welchem Grundsatz? Ordne zu.
+          en: Which measure goes with which principle? Match them.
+        pairs:
+          - left: { de: Zurückgegebene Ausleihen nach vier Wochen löschen, en: Delete returned loans after four weeks }
+            right: { de: Speicherbegrenzung, en: storage limitation }
+          - left: { de: Die Ausleihen nur zum Mahnen nutzen, en: Use the loans only for reminders }
+            right: { de: Zweckbindung, en: purpose limitation }
+          - left: { de: Nur Frau Berg darf die Ausleihen sehen, en: Only Ms Berg may see the loans }
+            right: { de: Integrität und Vertraulichkeit, en: integrity and confidentiality }
+        distractors:
+          - { de: Richtigkeit, en: accuracy }
+        hint:
+          de: "Frag bei jeder Maßnahme: wie lange, wofür oder wer darf es sehen?"
+          en: "For each measure ask: how long, what for, or who may see it?"
+        explanation:
+          de: Löschfristen begrenzen die Speicherung, ein fester Zweck bindet die Nutzung, Zugriffsrechte schützen die Vertraulichkeit.
+          en: Deletion periods limit storage, a fixed purpose limits use, and access rights protect confidentiality.
+      - type: vue-component
+        component: UrteilAufgabe
+        props:
+          fall:
+            de: "Fall: Die Bibliothek speichert jede Ausleihe für immer, um allen Lesetipps zu geben."
+            en: "Case: the library stores every loan forever to give everyone reading tips."
+          stufen:
+            - { de: geht nicht, en: not okay }
+            - { de: eher nicht, en: mostly not }
+            - { de: kommt darauf an, en: it depends }
+            - { de: eher okay, en: mostly okay }
+            - { de: ist okay, en: okay }
+          gruende:
+            - text:
+                de: Aus allen alten Ausleihen entsteht ein Leseprofil.
+                en: All the old loans make a reading profile.
+              zaehlt: dagegen
+              warum:
+                de: Was zeigt die Verknüpfung von ausleihe und buch über eine Person?
+                en: What does linking ausleihe and buch show about a person?
+            - text:
+                de: Für immer zu speichern ist länger als nötig.
+                en: Storing forever is longer than needed.
+              zaehlt: dagegen
+              warum:
+                de: Welcher Grundsatz fragt nach dem Wie lange?
+                en: Which principle asks how long?
+            - text:
+                de: Lesetipps können helfen, passende Bücher zu finden.
+                en: Reading tips can help people find books that suit them.
+              zaehlt: dafuer
+              warum:
+                de: Ist ein guter Tipp ein Nutzen für die Leser?
+                en: Is a good tip a benefit for readers?
+            - text:
+                de: Die Datenbank hat mehrere Tabellen.
+                en: The database has several tables.
+              zaehlt: nicht
+              warum:
+                de: Sagt die Zahl der Tabellen etwas darüber, wie lange gespeichert werden darf?
+                en: Does the number of tables say anything about how long data may be stored?
+          erlaubt: [1, 2, 3]
+          gruendeTitel: { de: "Wie zählt jeder Grund?", en: "How does each reason count?" }
+          skalaTitel: { de: "Dein Urteil zum Fall der Bibliothek", en: "Your judgement on the library's case" }
+          dafuer: { de: zählt dafür, en: counts for }
+          dagegen: { de: zählt dagegen, en: counts against }
+          nicht: { de: zählt nicht, en: does not count }
+          positionFalsch:
+            de: "Die Gründe stimmen. Stufe {stufe} „{wort}“ passt aber nicht dazu: Für immer zu speichern verstößt gegen die Speicherbegrenzung. Lesetipps wären höchstens mit Einwilligung, auf Wunsch und mit Löschfrist denkbar."
+            en: "The reasons are right. But step {stufe} “{wort}” does not fit them: storing forever breaks storage limitation. Reading tips would at most be possible with consent, on request and with a deletion period."
+          fehltGrund: { de: Ordne noch jeden Grund ein., en: Sort every reason first. }
+          fehltStufe: { de: Wähle noch eine Stufe auf der Skala., en: Choose a step on the scale first. }
+        examples:
+          accepted:
+            - { answer: { stufe: 1, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 3, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 4, einordnung: [dagegen, dagegen, dafuer, nicht] }, seed: 1 }
+            - { answer: { stufe: 2, einordnung: [dagegen, nicht, dafuer, nicht] }, seed: 1 }
+      - type: text
+        text:
+          de: |
+            Erklär dein Urteil jemandem neben dir.
+
+            Die Bibliothek hat nur wenige Ausleihen. Was passiert bei viel größeren Datenmengen?
+          en: |
+            Explain your judgement to someone next to you.
+
+            The library has only a few loans. What happens with much larger amounts of data?

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Recht, Lizenzen und große Datenmengen
+  en: Law, licences and big data
+summary:
+  de: Fälle der Klasse 9b. Welche Lizenz eine Software hat, was die DSGVO erlaubt, was eine Ausleihdatenbank über Leser verrät und was in 100 000 Fahrten eines Leihrad-Systems steckt.
+  en: Cases of class 9b. Which licence a piece of software has, what the GDPR allows, what a library loan database gives away about readers and what is hidden in 100,000 bike-share trips.
+pages: [das-brauchst-du, schuelerzeitung, dsgvo, ausleihdaten, stadtrad]
+selfAssessment:
+  pages:
+    - exercises:
+        - /recht/schuelerzeitung/#modell-erlaubt
+        - /recht/schuelerzeitung/#cc-by-sa
+    - exercises:
+        - /recht/dsgvo/#fall-grundsatz
+        - /recht/dsgvo/#mit-vierzehn
+    - exercises:
+        - /recht/ausleihdaten/#sql-uebung
+        - /recht/ausleihdaten/#nutzen-risiko
+    - exercises:
+        - /recht/stadtrad/#sql-uebung-2
+        - /recht/stadtrad/#schutz-wirkung
