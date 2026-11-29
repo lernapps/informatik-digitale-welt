@@ -81,3 +81,19 @@ sources:
       de: "klicksafe: Fake News (Prüfliste: Quelle, Fakten, Bilder, Aktualität)"
       en: "klicksafe: Fake news (checklist: source, facts, pictures, up to date), German"
     url: "https://www.klicksafe.de/desinformation-und-meinung/fake-news"
+  - title:
+      de: "Umweltbundesamt: Smartphones und Tablets (Umwelttipps), gelesen am 29.11.2026"
+      en: "German Environment Agency: Smartphones and tablets (environmental tips), German, read on 29 Nov 2026"
+    url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/smartphones-tablets"
+  - title:
+      de: "Umweltbundesamt: Wohin mit dem Elektroschrott? Alte Elektrogeräte richtig entsorgen, gelesen am 29.11.2026"
+      en: "German Environment Agency: Where to take electronic waste, German, read on 29 Nov 2026"
+    url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/wohin-dem-elektroschrott-alte-elektrogeraete"
+  - title:
+      de: "Umweltbundesamt: Grüne Informationstechnik (Green IT), gelesen am 29.11.2026"
+      en: "German Environment Agency: Green information technology (Green IT), German, read on 29 Nov 2026"
+    url: "https://www.umweltbundesamt.de/themen/digitalisierung/gruene-informationstechnik-green-it"
+  - title:
+      de: "Umweltbundesamt: Recyclingpapier ist gut für die Umwelt, gelesen am 29.11.2026"
+      en: "German Environment Agency: Recycled paper is good for the environment, German, read on 29 Nov 2026"
+    url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/recyclingpapier-ist-gut-fuer-die-umwelt"

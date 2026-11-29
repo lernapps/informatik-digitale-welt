@@ -82,9 +82,41 @@ Kapitel `daten` „Meine Daten gehören mir“ (7-8), in dieser Reihenfolge:
    direkt nach dem Zitat), `einwilligung-oder-ausnahme` (matching), `UrteilAufgabe` (`erlaubt: [1, 2]`, fünf Gründe,
    zwei zählen nicht). `rueckblick`: Tabelle der drei Fälle ohne Stufen.
 
-Geplant, nicht gebaut: Kapitel 3 „Kommunizieren und urteilen im Netz“ (7-8:
-digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-digitaler-geraete), Kapitel 4
-„Recht, Lizenzen und große Datenmengen“ (9-10: datenschutzrecht, daten-in-datenbanken, big-data, lizenzmodelle).
+Kapitel `netz` „Kommunizieren und urteilen im Netz“ (7-8), in dieser Reihenfolge:
+
+1. `netz/das-brauchst-du`: Sammel-Wiederholung,
+   `recap: [informatik/internetdienste, informatik/webseite-abrufen, informatik/computer-bestandteile]`, Links zu
+   `lernapps.net/informatik-internet/webseite/dienste/`, `…/webseite/abruf/` und
+   `…/informatik-computer/innen/bestandteile/` (en: `/en/` nach dem App-Namen). Übung: `wer-liefert-webseite`.
+2. `netz/einladung` (`digitale-kommunikation`): „Ich kann Möglichkeiten der digitalen Kommunikation wie E-Mail,
+   Messenger und soziale Netzwerke nach Chancen und Risiken vergleichen.“ Alis Einladung (Birkenweg 7, Samstag 15
+   Uhr). Zwei Fragen: Wer kann mitlesen? Wie leicht wird es weitergegeben? Tabelle Weg/Chance/Risiko. Übungen:
+   `nur-die-klasse` (single-choice), `wer-sieht-es` (ordering), `weg-eigenschaft` (matching), `UrteilAufgabe`
+   öffentlicher Beitrag mit Adresse (`erlaubt: [1, 2]`).
+3. `netz/vier-nachrichten` (`gefahren-im-netz`): „Ich kann Gefahren im Netz wie Phishing, Abofallen, gefälschte
+   Identitäten und Cybermobbing erkennen und weiß, wie ich mich verhalte.“ Vier Nachrichten an Lea (E-Mail von
+   „Kundenservice“, Domain `spielkonto-hilfe.example`, keine E-Mail-Adresse, weil der Build sie als Link liest; SMS
+   mit Gewinn; „Kim, 13“; Mobbing gegen Ben ohne ausformulierte Beleidigungen). Tabelle Gefahr/erkennen/tun nach
+   Verbraucherzentrale und klicksafe, `definition` Phishing, Drittanbietersperre (stoppt keine App-Store-Käufe, kein
+   laufendes Abo), Kasten Hilfe (Nummer gegen Kummer 116 111, Zwei-Faktor-Anmeldung). Nur Schutz, kein echt
+   wirkendes Formular. Übungen: `was-ist-seltsam` (single-choice), `nachricht-gefahr` (matching mit neuen
+   Nachrichten, Distraktor Schadsoftware), `was-hilft-ben` (multiple-choice), `was-sperrt-die-sperre`
+   (single-choice), `UrteilAufgabe` Lea schickt Kim ein Foto (`erlaubt: [1, 2]`).
+4. `netz/kettenmeldung` (`informationen-bewerten`): „Ich kann im Internet gezielt suchen und die Glaubwürdigkeit von
+   Quellen und Suchergebnissen prüfen.“ Toms Eilmeldung „alle Schulen zu“ mit altem Foto aus einer anderen Stadt.
+   Kasten „Prüfliste zum Mitnehmen (nach klicksafe)“, eigene Fassung: Quelle, Fakten, Bilder (auch KI), Aktualität;
+   Suchtreffer mit „Anzeige“ sind Werbung. Übungen: `ausrufezeichen` (true-false), `frage-pruefschritt` (matching),
+   `gute-treffer` (multiple-choice), `UrteilAufgabe` ungeprüft weiterleiten (`erlaubt: [1, 2]`, Fachprüfer).
+5. `netz/neues-handy` (`umweltbilanz-digitaler-geraete`): „Ich kann beschreiben, wie Herstellung, Nutzung und
+   Entsorgung digitaler Geräte die Umwelt belasten, und das mit Papier vergleichen.“ Mias Handy mit Sprung. Bild
+   `lebensweg.svg`, Fakten nur vom UBA (Herstellung größte Wirkung beim Smartphone, lange nutzen, nie Hausmüll,
+   Sammelquote 2021 38,6 % von 65 %; Recyclingpapier „braucht nur“ etwa 50 % Energie und rund ein Drittel Wasser).
+   Übungen: `lebensweg-ordnen` (ordering, Einstieg vor dem Bild), `laden-groesste-last` (true-false),
+   `altes-handy` (multiple-choice), `recyclingpapier` (single-choice), `UrteilAufgabe` neues Handy statt Reparatur
+   (`erlaubt: [2, 3, 4]`: Sicherheit gegen Umwelt). `rueckblick`: Tabelle der vier Fälle ohne Stufen.
+
+Geplant, nicht gebaut: Kapitel 4 „Recht, Lizenzen und große Datenmengen“ (9-10: datenschutzrecht,
+daten-in-datenbanken, big-data, lizenzmodelle).
 
 ## Content structure
 
@@ -183,6 +215,8 @@ digitale-kommunikation, gefahren-im-netz, informationen-bewerten, umweltbilanz-d
 - `src/images/berufsbesuch.svg`: Herr Kaya mit Kasse und Brot, Frau Schulte mit Melkroboter und Milchkanne, Frau
   Nguyen mit Laptop; gleicher Stil wie die Kinder.
 - `src/images/hausaufgaben.svg`: Jona am Schreibtisch, Tablet mit zwei Sprechblasen ohne Text, Buch mit Igel.
+- `src/images/lebensweg.svg`: vier Kästen mit Pfeilen, Berg mit Gestein und Spitzhacke, Fabrik, Smartphone am
+  Ladekabel, grüne Sammeltonne #2e7d6b mit Kreislaufpfeilen; Nummern und Namen in der Legende.
 - **Urteilsskala** (`Urteilsskala.vue` Anzeige, `UrteilAufgabe.vue` Übung, gemeinsames Aussehen in
   `Urteilsskala.ts`): fünf Stufen als Leiste, Farben 1 #b5473a, 2 #bf7537, 3 #a67c2a, 4 #7c9052, 5 #2e7d6b (jede
   ≥ 3:1 auf Weiß und auf #1a1a1a, getestet). Jede Stufe hat einen Kreis mit Zahl auf `--page-surface` und das Wort
