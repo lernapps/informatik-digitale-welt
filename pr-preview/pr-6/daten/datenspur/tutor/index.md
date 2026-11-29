@@ -51,23 +51,26 @@ bekommen.
 
 **Selin:** Ich mache mit. Ich glaube aber, das sind nicht viele. Meinen Nachnamen kennt keine App.
 
-**Mia:** Abwarten! 😄
+**Mia:** Mal sehen.
 
 - Aufgabe `ohne-nachname` (unten)
 
 ### Die Spur eines Tages
 
-Am Freitag zeigt Selin ihre Liste als **Datenspur**. Jede Fußspur ist eine Angabe, die eine App an diesem
-Tag bekommen hat. Das Zeichen in der Spur zeigt, wie die App sie bekam:
+Am Freitag zeigt Selin ihre Liste als **Datenspur**. Wie Fußspuren im Schnee zeigt sie, wo jemand war und
+was jemand getan hat. Jede Fußspur ist eine Angabe, die eine App an diesem Tag bekommen hat. Das Zeichen
+in der Spur zeigt, wie:
 
-- **Kreis:** Selin hat die Angabe selbst eingetippt, zum Beispiel beim Anmelden.
-- **Quadrat:** Selin hat etwas selbst geteilt, zum Beispiel ein Foto.
-- **Dreieck:** Die App hat die Angabe beim Nutzen gesammelt, ohne dass Selin etwas eintippt.
+- **Kreis:** Selin hat die Angabe in ihr eigenes Konto oder Profil eingetippt, zum Beispiel beim Anmelden.
+- **Quadrat:** Selin hat etwas geteilt, damit andere es sehen: ein Foto, eine Nachricht, einen Kommentar.
+- **Dreieck:** Die App hat die Angabe beim Nutzen gesammelt, ohne dass Selin etwas eintippt. Das hat
+  Selin in den Einstellungen ihres Handys gesehen: Dort steht, welche Apps Standort und Bewegung nutzen.
 
-Bild: Links Selin. Rechts von ihr acht Fußspuren in zwei Reihen, oben 1 bis 4, unten 5 bis 8, jede mit einem Zeichen: Spur 1, 2 und 7 haben einen blauen Kreis, Spur 3 und 5 ein oranges Quadrat, Spur 4, 6 und 8 ein grünes Dreieck. Bildunterschrift: Selins Datenspur an einem Schultag, von morgens bis abends. Beschriftungen: 1 Vorname und Geburtstag (Lern-App), 2 Handynummer (Messenger), 3 Kommentar unter einem Tanzvideo (Video-App), 4 7:40 Uhr an der Schule (Karten-App), 5 Foto vom Schulhof (Klassenchat), 6 9200 Schritte (Schrittzähler), 7 Spielname Sternfuchs12 (Spiel), 8 18 Uhr im Ahornweg (Karten-App)
+Bild: Links Selin. Rechts von ihr acht Fußspuren in zwei Reihen, oben 1 bis 4, unten 5 bis 8, jede mit einem Zeichen: Spur 1, 2 und 7 haben einen blauen Kreis, Spur 3 und 5 ein braunes Quadrat, Spur 4, 6 und 8 ein grünes Dreieck. Bildunterschrift: Selins Datenspur an einem Schultag, in der Reihenfolge ihrer Liste. Kreis: eingetippt, Quadrat: geteilt, Dreieck: gesammelt. Beschriftungen: 1 Vorname und Geburtstag (Lern-App), 2 Handynummer (Messenger), 3 Kommentar unter einem Tanzvideo (Video-App), 4 7:40 Uhr an der Schule (Karten-App), 5 Foto vom Schulhof (Klassenchat), 6 9200 Schritte (Schrittzähler), 7 Spielname Sternfuchs12 (Spiel), 8 18 Uhr im Ahornweg (Karten-App)
 
 - **personenbezogene Daten**: Angaben, die zu einer bestimmten Person gehören oder mit denen man herausfinden kann, wer gemeint ist.
 
+Die Zahl 9200 allein sagt nichts. Erst wer weiß, dass es Selins Schritte sind, erfährt etwas über Selin.
 Alle acht Spuren gehören zu Selin. Darum sind es personenbezogene Daten. Manche zeigen sofort, wer gemeint
 ist, etwa ein Foto mit Selins Gesicht. Andere erst **zusammen**: Wer jeden Morgen an derselben Schule und
 jeden Abend im selben Weg ist, wohnt wahrscheinlich dort.
@@ -84,7 +87,7 @@ Ein Foto kann mehr verraten, als du darauf siehst: Viele Kameras speichern im Fo
 
 - Aufgabe `wie-bekam-die-app` (unten)
 
-- Aufgabe `wie-viele-gesammelt` (unten)
+- Aufgabe `ohne-standort` (unten)
 
 - Aufgabe `zusammen-mehr` (unten)
 
@@ -95,7 +98,7 @@ Als Nächstes lädt Jona eine neue Quiz-App herunter. Sie fragt nach vielen Anga
 - Aufgabe: Selin meint: Ohne meinen Nachnamen weiß keine App, wer ich bin. Stimmt das?
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Auch ohne Nachnamen kann man herausfinden, wer gemeint ist, zum Beispiel über ein Foto, die Handynummer oder den Ort, an dem du jeden Abend bist.
+- Erklärung: Auch ohne Nachnamen kann man herausfinden, wer gemeint ist, zum Beispiel über ein Foto, die Stimme oder die Handynummer.
 - Tipp der App: Denk an ein Foto von dir. Steht dein Nachname darauf?
 - Link: [../?via=tutor#ohne-nachname](../?via=tutor#ohne-nachname)
 
@@ -106,9 +109,9 @@ Als Nächstes lädt Jona eine neue Quiz-App herunter. Sie fragt nach vielen Anga
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Selins Stimme in einer Sprachnachricht – Wer Selin kennt, erkennt sie an der Stimme. Die Nachricht gehört außerdem zu ihrem Konto.
   - ✓ Selins E-Mail-Adresse – Die Adresse gehört zu Selin. Über sie erreicht man genau Selin.
-  - ✓ Selins Schuhgröße in ihrem Konto eines Online-Shops – Allein sagt die Größe wenig. Im Konto gehört sie aber zu Selin.
+  - ✓ Selins Schuhgröße in ihrem Konto eines Online-Shops – Die Größe steht in Selins Konto. Damit gehört sie zu Selin.
   - ✗ Die Zahl der Kinder an Selins Schule – Diese Zahl gehört zu keiner einzelnen Person. Sie verrät nichts über Selin.
-  - ✗ Das Wetter in Selins Stadt – Das Wetter ist für alle in der Stadt gleich. Es führt zu keiner Person.
+  - ✗ Das Wetter in Selins Stadt – Das Wetter ist für alle in der Stadt gleich. Es führt zu niemandem.
 - Lösung: Selins Stimme in einer Sprachnachricht; Selins E-Mail-Adresse; Selins Schuhgröße in ihrem Konto eines Online-Shops
 - Erklärung: Personenbezogen ist eine Angabe, wenn sie zu einer bestimmten Person gehört oder zeigt, wer gemeint ist.
 - Link: [../?via=tutor#welche-personenbezogen](../?via=tutor#welche-personenbezogen)
@@ -117,31 +120,31 @@ Als Nächstes lädt Jona eine neue Quiz-App herunter. Sie fragt nach vielen Anga
 
 - Aufgabe: Wie hat die App diese Angaben über Selin bekommen? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Lieblingsessen im Steckbrief eines Spiels – selbst eingetippt; Sprachnachricht an Mia – selbst geteilt; wie lange Selin ein Video anschaut – beim Nutzen gesammelt
+- Lösung: Lieblingsessen in ihrem Profil eines Spiels – selbst eingetippt; Sprachnachricht an Mia – selbst geteilt; wie lange Selin ein Video anschaut – beim Nutzen gesammelt
 - Erklärung: Du tippst Daten ein, du teilst sie, oder die App sammelt sie beim Nutzen. Den dritten Weg bemerkst du am wenigsten.
-- Tipp der App: Frag bei jeder Angabe, ob Selin dafür etwas getan hat und was.
+- Tipp der App: Frag bei jeder Angabe, ob sie nur in Selins Konto steht oder ob andere sie sehen sollen.
 - Link: [../?via=tutor#wie-bekam-die-app](../?via=tutor#wie-bekam-die-app)
 
-### Aufgabe wie-viele-gesammelt
+### Aufgabe ohne-standort
 
-- Aufgabe: Wie viele Angaben in Selins Datenspur hat eine App beim Nutzen gesammelt, ohne dass Selin etwas eingetippt oder geteilt hat?
+- Aufgabe: Selin schaltet in den Einstellungen den Standort für die Karten-App aus. Wie viele Angaben hätte ihre Spur an diesem Tag dann noch gehabt?
 - Antwortformat: eine Zahl eintippen
-- Lösung: 3
-- Erklärung: Drei Angaben hat eine App selbst gesammelt, die beiden Orte und die Schritte. Selin hat dafür nichts getan, nur die Apps genutzt.
-- Tipp der App: Zähl die Dreiecke.
+- Lösung: 6
+- Erklärung: Ohne Standort fehlen die beiden Spuren der Karten-App, also bleiben 6 von 8. Mit einer Einstellung wird deine Spur kürzer.
+- Tipp der App: Welche Spuren kommen von der Karten-App?
 - Typische Fehler und was die App sagt:
-  - 5: Du hast auch die Quadrate gezählt. Ein Foto oder einen Kommentar hat Selin aber selbst geteilt.
-  - 8: Du hast alle Spuren gezählt. Zähl nur die mit dem Zeichen für „beim Nutzen gesammelt“.
-- Link: [../?via=tutor#wie-viele-gesammelt](../?via=tutor#wie-viele-gesammelt)
+  - 7: Die Karten-App hat an diesem Tag zwei Orte gesammelt, nicht nur einen.
+  - 5: Die Schritte zählt der Schrittzähler, nicht die Karten-App. Sie bleiben in der Spur.
+- Link: [../?via=tutor#ohne-standort](../?via=tutor#ohne-standort)
 
 ### Aufgabe zusammen-mehr
 
-- Aufgabe: Bens Lauf-App speichert jeden Tag: 7:30 Uhr an der Schule, 17 Uhr im Lindenweg 4. Was kann man daraus ablesen?
+- Aufgabe: Bens Lauf-App speichert: jeden Dienstag und Donnerstag von 16 bis 17 Uhr in der Sporthalle Nord. Was kann man daraus ablesen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wo Ben wahrscheinlich wohnt – Jeden Abend am selben Ort: Dort ist Ben wahrscheinlich zu Hause. Zusammen verraten die Angaben mehr als jede allein.
-  - ✗ Bens Lieblingsfach – Orte und Uhrzeiten sagen nichts darüber, welches Fach Ben mag.
-  - ✗ Nichts, weil kein Name dabei ist – Die App gehört zu Bens Konto. Auch ohne Namen führen die Orte zu Ben.
-- Lösung: Wo Ben wahrscheinlich wohnt
-- Erklärung: Angaben, die einzeln harmlos wirken, ergeben zusammen ein Bild von einer Person. Das macht sie wertvoll und schützenswert.
+  - ✓ Wann Ben regelmäßig zum Training geht – Dieselbe Zeit am selben Ort, jede Woche. Daraus liest man eine Gewohnheit ab.
+  - ✗ Wie schnell Ben läuft – Ort und Uhrzeit sagen nichts über die Geschwindigkeit. Dafür bräuchte die App andere Angaben.
+  - ✗ Nichts, weil kein Name dabei ist – Die App gehört zu Bens Konto. Auch ohne Namen führen die Angaben zu Ben.
+- Lösung: Wann Ben regelmäßig zum Training geht
+- Erklärung: Regelmäßige Orte und Zeiten verraten Gewohnheiten, etwa wann jemand nicht zu Hause ist. Darum sind auch Angaben schützenswert, die einzeln harmlos wirken.
 - Link: [../?via=tutor#zusammen-mehr](../?via=tutor#zusammen-mehr)

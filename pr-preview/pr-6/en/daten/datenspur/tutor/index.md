@@ -50,32 +50,35 @@ this you need what you know about data and information.
 
 **Selin:** I'm in. But I don't think it's many. No app knows my surname.
 
-**Mia:** Wait and see! 😄
+**Mia:** We'll see.
 
 - Exercise `ohne-nachname` (below)
 
 ### The trail of one day
 
-On Friday Selin shows her list as a **data trail**. Each footprint is a detail that an app got that day.
-The sign in the footprint shows how the app got it:
+On Friday Selin shows her list as a **data trail**. Like footprints in the snow, it shows where someone
+was and what they did. Each footprint is a detail that an app got that day. The symbol in each footprint
+shows how:
 
-- **Circle:** Selin typed the detail in herself, for example when signing up.
-- **Square:** Selin shared something herself, for example a photo.
-- **Triangle:** The app collected the detail while she used it, without Selin typing anything.
+- **Circle:** Selin typed the detail into her own account or profile, for example when signing up.
+- **Square:** Selin shared something for others to see: a photo, a message, a comment.
+- **Triangle:** The app collected the detail while she used it, without Selin typing anything. Selin saw
+  this in her phone's settings: they show which apps use her location and movement.
 
-Picture: On the left Selin. To her right eight footprints in two rows, 1 to 4 at the top, 5 to 8 below, each with a sign: footprints 1, 2 and 7 have a blue circle, 3 and 5 an orange square, 4, 6 and 8 a green triangle. Caption: Selin's data trail on one school day, from morning to evening. Labels: 1 first name and birthday (learning app), 2 phone number (messenger), 3 comment under a dance video (video app), 4 7:40 am at school (map app), 5 photo of the schoolyard (class chat), 6 9,200 steps (step counter), 7 game name Sternfuchs12 (game), 8 6 pm on Ahornweg (map app)
+Picture: On the left Selin. To her right eight footprints in two rows, 1 to 4 at the top, 5 to 8 below, each with a sign: footprints 1, 2 and 7 have a blue circle, 3 and 5 a brown square, 4, 6 and 8 a green triangle. Caption: Selin's data trail on one school day, in the order of her list. Circle: typed in, square: shared, triangle: collected. Labels: 1 first name and birthday (learning app), 2 phone number (messenger), 3 comment under a dance video (video app), 4 7:40 am at the school (map app), 5 photo of the schoolyard (class chat), 6 9,200 steps (step counter), 7 username Sternfuchs12 (game), 8 6 pm on Ahornweg (map app)
 
 - **personal data**: Details that belong to a particular person, or that can be used to find out who is meant.
 
-All eight footprints belong to Selin. So they are personal data. Some show at once who is meant, such as a
-photo with Selin's face. Others only **together**: someone who is at the same school every morning and in
-the same street every evening probably lives there.
+The number 9,200 alone says nothing. Only someone who knows they are Selin's steps learns something about
+Selin. All eight footprints belong to Selin. So they are personal data. Some show at once who is meant,
+such as a photo with Selin's face. Others only **together**: someone who is at the same school every
+morning and in the same street every evening probably lives there.
 
-Details that lead to no person are not personal data, such as the weather in the town.
+Details that don't point to anyone are not personal data, such as the weather in the town.
 
 **Remember: Remember**
 
-A photo can give away more than you see in it: many cameras also store in the photo the place where it was taken. How to switch that off comes on the next page.
+A photo can give away more than you see in it: many cameras also save where the photo was taken. How to switch that off comes on the next page.
 
 ### Practice
 
@@ -83,7 +86,7 @@ A photo can give away more than you see in it: many cameras also store in the ph
 
 - Exercise `wie-bekam-die-app` (below)
 
-- Exercise `wie-viele-gesammelt` (below)
+- Exercise `ohne-standort` (below)
 
 - Exercise `zusammen-mehr` (below)
 
@@ -94,7 +97,7 @@ Next, Jona downloads a new quiz app. It asks for many details. Which does it rea
 - Task: Selin thinks: without my surname, no app knows who I am. Is that true?
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: Even without a surname, people can find out who is meant, for example from a photo, a phone number or the place where you are every evening.
+- Explanation: Even without a surname, people can find out who is meant, for example from a photo, a voice or a phone number.
 - The app's hint: Think of a photo of you. Is your surname on it?
 - Link: [../?via=tutor#ohne-nachname](../?via=tutor#ohne-nachname)
 
@@ -105,9 +108,9 @@ Next, Jona downloads a new quiz app. It asks for many details. Which does it rea
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Selin's voice in a voice message – Anyone who knows Selin recognises her by her voice. The message also belongs to her account.
   - ✓ Selin's email address – The address belongs to Selin. It reaches exactly Selin.
-  - ✓ Selin's shoe size in her online shop account – On its own the size says little. But in the account it belongs to Selin.
+  - ✓ Selin's shoe size in her online shop account – The size is stored in Selin's account. So it belongs to Selin.
   - ✗ The number of children at Selin's school – This number belongs to no single person. It tells nothing about Selin.
-  - ✗ The weather in Selin's town – The weather is the same for everyone in the town. It leads to no person.
+  - ✗ The weather in Selin's town – The weather is the same for everyone in the town. It doesn't point to anyone.
 - Solution: Selin's voice in a voice message; Selin's email address; Selin's shoe size in her online shop account
 - Explanation: A detail is personal when it belongs to a particular person or shows who is meant.
 - Link: [../?via=tutor#welche-personenbezogen](../?via=tutor#welche-personenbezogen)
@@ -116,31 +119,31 @@ Next, Jona downloads a new quiz app. It asks for many details. Which does it rea
 
 - Task: How did the app get these details about Selin? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: favourite food in a game profile – typed in by herself; voice message to Mia – shared by herself; how long Selin watches a video – collected during use
+- Solution: favourite food in her game profile – typed in by herself; voice message to Mia – shared by herself; how long Selin watches a video – collected during use
 - Explanation: You type data in, you share it, or the app collects it during use. You notice the third way least.
-- The app's hint: For each detail, ask whether Selin did something for it, and what.
+- The app's hint: For each detail, ask whether it is only in Selin's account or whether others are meant to see it.
 - Link: [../?via=tutor#wie-bekam-die-app](../?via=tutor#wie-bekam-die-app)
 
-### Exercise wie-viele-gesammelt
+### Exercise ohne-standort
 
-- Task: How many details in Selin's data trail did an app collect during use, without Selin typing in or sharing anything?
+- Task: Selin switches off location for the map app in her settings. How many details would her trail have had that day then?
 - Answer format: type a number
-- Solution: 3
-- Explanation: An app collected three details by itself, the two places and the steps. Selin did nothing for this except use the apps.
-- The app's hint: Count the triangles.
+- Solution: 6
+- Explanation: Without location, the two footprints of the map app are missing, so 6 of 8 are left. One setting makes your trail shorter.
+- The app's hint: Which footprints come from the map app?
 - Typical mistakes and what the app says:
-  - 5: You also counted the squares. But Selin shared a photo or a comment herself.
-  - 8: You counted all the footprints. Count only the ones with the sign for “collected during use”.
-- Link: [../?via=tutor#wie-viele-gesammelt](../?via=tutor#wie-viele-gesammelt)
+  - 7: The map app collected two places that day, not just one.
+  - 5: The step counter counts the steps, not the map app. They stay in the trail.
+- Link: [../?via=tutor#ohne-standort](../?via=tutor#ohne-standort)
 
 ### Exercise zusammen-mehr
 
-- Task: Ben's running app stores every day: 7:30 am at school, 5 pm at Lindenweg 4. What can someone read from this?
+- Task: Ben's running app stores: every Tuesday and Thursday from 4 to 5 pm at the North sports hall. What can someone tell from this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Where Ben probably lives – Every evening at the same place: that is probably Ben's home. Together the details give away more than each one alone.
-  - ✗ Ben's favourite subject – Places and times say nothing about which subject Ben likes.
-  - ✗ Nothing, because there is no name – The app belongs to Ben's account. Even without a name, the places lead to Ben.
-- Solution: Where Ben probably lives
-- Explanation: Details that seem harmless one by one give a picture of a person together. That makes them valuable and worth protecting.
+  - ✓ When Ben regularly goes to training – The same time at the same place, every week. That shows a habit.
+  - ✗ How fast Ben runs – Place and time say nothing about speed. The app would need other details for that.
+  - ✗ Nothing, because there is no name – The app belongs to Ben's account. Even without a name, the details lead to Ben.
+- Solution: When Ben regularly goes to training
+- Explanation: Regular places and times give away habits, such as when someone is not at home. So even details that seem harmless on their own are worth protecting.
 - Link: [../?via=tutor#zusammen-mehr](../?via=tutor#zusammen-mehr)
