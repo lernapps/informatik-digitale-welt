@@ -52,6 +52,18 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - keine Selbsteinschätzung
 - „Das brauchst du hier“
 - „Selins Datenspur“ · nicht abgefragt
+- „Jonas neue Quiz-App“ · nicht abgefragt
+- „Weg oder weitergegeben“ · nicht abgefragt
+- „Das Foto vom Schulfest“ · nicht abgefragt
+
+### Kapitel „Kommunizieren und urteilen im Netz“
+
+- keine Selbsteinschätzung
+- „Das brauchst du hier“
+- „Alis Einladung“ · nicht abgefragt
+- „Vier Nachrichten an Lea“ · nicht abgefragt
+- „Die Kettenmeldung“ · nicht abgefragt
+- „Ein neues Handy?“ · nicht abgefragt
 
 ## Die Aufgaben dieser Selbsteinschätzung
 

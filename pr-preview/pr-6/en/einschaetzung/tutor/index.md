@@ -52,6 +52,18 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - no self-assessment
 - “What you need here”
 - “Selin's data trail” · not asked
+- “Jona's new quiz app” · not asked
+- “Lost or passed on” · not asked
+- “The photo from the school fair” · not asked
+
+### Chapter “Communicating and judging online”
+
+- no self-assessment
+- “What you need here”
+- “Ali's invitation” · not asked
+- “Four messages to Lea” · not asked
+- “The chain message” · not asked
+- “A new phone?” · not asked
 
 ## The tasks of this self-assessment
 

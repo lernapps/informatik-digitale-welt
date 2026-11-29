@@ -52,6 +52,18 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - keine Selbsteinschätzung
 - „Das brauchst du hier“
 - „Selins Datenspur“
+- „Jonas neue Quiz-App“
+- „Weg oder weitergegeben“
+- „Das Foto vom Schulfest“
+
+### Kapitel „Kommunizieren und urteilen im Netz“
+
+- keine Selbsteinschätzung
+- „Das brauchst du hier“
+- „Alis Einladung“
+- „Vier Nachrichten an Lea“
+- „Die Kettenmeldung“
+- „Ein neues Handy?“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
