@@ -47,7 +47,8 @@ Aus Kapitel 2 kennst du Datenschutz und Datensicherheit. Nach dieser Seite
 kannst du Grundsätze des Datenschutzrechts nennen und beurteilen, ob Daten in einem Fall erhoben werden
 dürfen.
 
-**Frau Berg:** Der Förderverein plant eine Spendenaktion. Er hätte gern eine Liste mit Namen, Adressen und
+**Frau Berg:** Der Förderverein, ein eigener Verein von Eltern und Freunden der Schule, plant eine
+Spendenaktion. Er hätte gern eine Liste mit Namen, Adressen und
 Zeugnisnoten aller Kinder.
 
 **Selin:** Noten? Wofür denn?
@@ -61,27 +62,28 @@ Zeugnisnoten aller Kinder.
 Die **Datenschutz-Grundverordnung (DSGVO)** ist ein Gesetz der EU. Sie gilt seit dem 25. Mai 2018 in
 allen EU-Ländern ([Text bei EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj)). Personenbezogene
 Daten sind nach Art. 4 Nr. 1 alle Informationen über eine bestimmte oder bestimmbare Person. Wer über
-ihre Verarbeitung entscheidet, ist der **Verantwortliche**, hier der Förderverein.
+ihre Verarbeitung entscheidet, ist der **Verantwortliche**: für die Noten die Schule, für seine eigene Liste der
+Förderverein.
 
-Grundsätze nach Art. 5 DSGVO:
-- Grundsatz | In einfachen Worten
-- Rechtmäßigkeit, Transparenz | Nur mit einer Rechtsgrundlage und so, dass die Person es nachvollziehen kann
-- Zweckbindung | Nur für den Zweck, für den die Daten erhoben wurden (wofür?)
-- Datenminimierung | Nur so viele Daten wie für den Zweck nötig (wie viel?)
-- Richtigkeit | Die Daten müssen stimmen
-- Speicherbegrenzung | Nicht länger speichern als nötig (wie lange?)
-- Integrität und Vertraulichkeit | Die Daten sicher aufbewahren
+Die Grundsätze nach Art. 5:
+
+- **Rechtmäßigkeit, Transparenz:** Nur mit Rechtsgrundlage und nachvollziehbar
+- **Zweckbindung:** Nur für den genannten Zweck (wofür?)
+- **Datenminimierung:** Nur so viele Daten wie nötig (wie viel?)
+- **Richtigkeit:** Die Daten müssen stimmen
+- **Speicherbegrenzung:** Nicht länger speichern als nötig (wie lange?)
+- **Integrität und Vertraulichkeit:** Die Daten sicher aufbewahren
 
 Der Verantwortliche muss zeigen können, dass er die Grundsätze einhält (Rechenschaftspflicht). Datenminimierung
 ist seine Pflicht; Datensparsamkeit ist dein eigenes Verhalten.
 
 Erlaubt ist eine Verarbeitung nur mit einer **Rechtsgrundlage** nach Art. 6, zum Beispiel einer Einwilligung,
 einem Vertrag oder einer gesetzlichen Aufgabe. Schulen arbeiten meist mit ihrer Aufgabe nach dem Schulgesetz.
-Eine Einwilligung kannst du jederzeit widerrufen (Art. 7). Für Online-Dienste wie soziale Netzwerke darfst
-du in Deutschland ab 16 selbst einwilligen, weil Deutschland keine niedrigere Grenze festgelegt hat; vorher
+Eine Einwilligung kannst du jederzeit für die Zukunft widerrufen (Art. 7). Stützt sich ein Online-Dienst wie ein soziales Netzwerk auf deine Einwilligung,
+darfst du in Deutschland ab 16 selbst einwilligen, weil Deutschland keine niedrigere Grenze festgelegt hat; vorher
 entscheiden deine Eltern (Art. 8).
 
-Du hast **Rechte**: Auskunft (Art. 15), Berichtigung (Art. 16), Löschung, wenn kein Grund mehr besteht
+Du hast unter anderem diese **Rechte**: Auskunft (Art. 15), Berichtigung (Art. 16), Löschung, wenn kein Grund mehr besteht
 (Art. 17), keine Entscheidung allein durch eine Maschine mit erheblicher Wirkung (Art. 22) und Beschwerde bei
 der Datenschutzaufsicht (Art. 77). Diese Seite ist keine Rechtsberatung.
 
@@ -119,10 +121,10 @@ Als Nächstes geht es um die Datenbank der Schulbibliothek: Was verrät sie übe
 
 ### Aufgabe mit-vierzehn
 
-- Aufgabe: Mit 14 darfst du in Deutschland selbst einwilligen, dass eine Messenger-App deine Daten nutzt.
+- Aufgabe: Mit 14 darfst du in Deutschland selbst einwilligen, wenn eine Messenger-App dafür deine Einwilligung braucht.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Für Online-Dienste gilt in Deutschland die Grenze von 16 Jahren, weil Deutschland keine niedrigere festgelegt hat. Mit 14 müssen die Eltern zustimmen.
+- Erklärung: Braucht ein Online-Dienst deine Einwilligung, gilt in Deutschland die Grenze von 16 Jahren, weil Deutschland keine niedrigere festgelegt hat. Mit 14 müssen die Eltern zustimmen.
 - Tipp der App: Welche Altersgrenze gilt in Deutschland für Online-Dienste?
 - Link: [../?via=tutor#mit-vierzehn](../?via=tutor#mit-vierzehn)
 

@@ -39,9 +39,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “What you need for law and data”
 
-This page is a recap: it goes over something the child should already know, and has at most two exercises to check it. Explain with the content of the page and ask whether the child has understood it. They can practise it in other apps; which ones, it says here: https://lernapps.net/apps/map/informatik/c/datenbanken-im-alltag/, https://lernapps.net/apps/map/informatik/c/sql-abfrage/
+This page is a recap: it goes over something the child should already know, and has at most two exercises to check it. Explain with the content of the page and ask whether the child has understood it. They can practise it in other apps; which ones, it says here: https://lernapps.net/apps/map/informatik/c/datenbanken-im-alltag/, https://lernapps.net/apps/map/informatik/c/sql-abfrage/, https://lernapps.net/apps/map/informatik/c/beziehungen-und-fremdschluessel/
 
-A short recap: databases in everyday life and SQL queries with SELECT, FROM and WHERE.
+A short recap: databases in everyday life, SQL queries with SELECT, FROM, WHERE and COUNT, and linked tables with JOIN.
 
 ### Class 9b in the school library
 
@@ -54,13 +54,17 @@ amounts of data?
 
 ### Can you do this already?
 
-For this you need two things from the app about databases. Check yourself quickly:
+For this you need three things from the app about databases. Check yourself quickly:
 
 - **Databases in everyday life:** I can give examples of where databases manage large amounts of data in
   everyday life, and explain what they are needed for.
   [Databases in everyday life](https://lernapps.net/informatik-datenbanken/en/ordnen/datenbanken/)
 - **SQL queries:** I can use SQL (SELECT, FROM, WHERE) to query chosen columns and records from a table.
+  This includes conditions with AND and counting with COUNT(*).
   [SQL queries](https://lernapps.net/informatik-datenbanken/en/anlegen/abfragen/)
+- **Relationships and foreign keys:** I can model relationships between entity types and turn them into
+  linked tables with foreign keys. With JOIN … ON you connect such tables.
+  [Relationships](https://lernapps.net/informatik-datenbanken/en/verknuepfen/beziehungen/)
 
 You know copyright and data protection from the chapters
 Me in the digital world and

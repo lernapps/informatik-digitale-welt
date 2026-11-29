@@ -1,6 +1,6 @@
-# Trips by city bike – for your AI tutor
+# Trips with the Stadtrad bike share – for your AI tutor
 
-You help a child learn. They work with the learning app “Life in the digital world: cases and judgements” of lernapps.net, right now on the page “Trips by city bike”, and are in an exercise there. Tasks are solved in the app, which checks the answers. You explain.
+You help a child learn. They work with the learning app “Life in the digital world: cases and judgements” of lernapps.net, right now on the page “Trips with the Stadtrad bike share”, and are in an exercise there. Tasks are solved in the app, which checks the answers. You explain.
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
@@ -37,23 +37,22 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - `klar-und-woertlich`: Write literally: no irony, no idioms. Unlike above, at the start you ask with two or three answers to choose from, and you always say “section x of y”.
 - `rechnen-anschaulich`: Show numbers of the page as amounts, e.g. “37 is 3 tens and 7 ones”, but never the result of a task. One step per message, never time pressure.
 
-## Context: the page “Trips by city bike”
+## Context: the page “Trips with the Stadtrad bike share”
 
-Big data: using SQL on 150,000 made-up bike-share trips to find an opportunity, to see how few features give a person away, and how to protect such data.
+Big data: using SQL on 100,000 made-up bike-share trips to find an opportunity, to see how few features give a person away, and how to protect such data.
 
 ### Nobody reads that many rows
 
-On the page before, you saw what a library loan database gives away about readers. After this page you can
-judge opportunities and dangers when very large amounts of data are collected and analysed.
+On the page before, you saw what a library loan database gives away about readers. After this page you can judge the opportunities and dangers of big data.
 
-**Ms Berg:** I've brought made-up data, built like that of a real bike-share system.
+**Ms Berg:** I've brought made-up data, built like that of a real bike-share system. I'll call it Stadtrad.
 
 **Ben:** How many trips are there?
 
 **Ms Berg:** Find out.
 
 The database *leihrad* has two tables. In **station** each station has *station_id*, *name* and *viertel*
-(district). In **fahrt** (trip) each row is one trip: *nutzer_id* (the person's ID number), *start_id*,
+(district). In **fahrt** (trip) each row is one trip: *fahrt_id*, *nutzer_id* (the person's ID number), *start_id*,
 *ziel_id* (destination), *wochentag* (weekday), *stunde* (the hour the trip starts) and *dauer_min*
 (minutes).
 
@@ -61,11 +60,11 @@ The database *leihrad* has two tables. In **station** each station has *station_
 
 ### What big data is
 
-- **big data**: Amounts of data so large (volume), arriving so fast (velocity) and so varied (variety) that only computers can analyse them.
+- **big data**: Amounts of data so large (volume), arriving so fast (velocity) and so varied (variety) that ordinary programs and methods are no longer enough.
 
 - **pseudonymised**: An ID number stands in place of the name. Anyone with extra knowledge can still find the person. So it is still personal data.
 
-The data is a made-up school year (36 weeks) with about 4,000 ID numbers. It only shows volume: real systems collect millions of trips, constantly and linked with other
+The data: a made-up school year, about 4,000 ID numbers. Real systems collect millions of trips, constantly and linked with other
 data. The ID number links all trips of one person. The data is **pseudonymised**, not anonymous.
 
 ### An opportunity: where are bikes needed?
@@ -83,7 +82,7 @@ Nothing more is needed: place, destination and time lead to one ID number.
 
 Does every row have the same ID number? Anyone who knows it finds **all** the other trips of this person
 under it: 381 in this school year, 21 of them at weekends. That creates a movement profile, even though there is
-no name in the data.
+no name in the data. Analysing real data about real people like this breaks their data protection.
 
 ### How to protect data like this
 
@@ -111,7 +110,7 @@ Explain your judgement to someone next to you.
 The cases of the chapter and what weighs most in them:
 - Case | What weighs most
 - Keep using a trial version | The licence does not allow it after the trial period.
-- List for the parents' association | Purpose limitation and no lawful basis
+- List for the school support association | Purpose limitation and no lawful basis
 - Storing loans forever | Storage limitation and the reading profile
 - Publishing all trips with ID numbers | Pseudonymised data makes people recognisable.
 

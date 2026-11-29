@@ -46,30 +46,29 @@
 <li><code>rechnen-anschaulich</code>: Zeig Zahlen der Seite als Menge, z. B. „37 sind 3 Zehner und 7 Einer“, aber nie das Ergebnis einer Aufgabe. Ein Schritt pro Nachricht, nie Zeitdruck.</li>
 </ul>
 <h2>Kontext: die Seite „Fahrten mit dem Stadtrad“</h2>
-<p>Big Data: mit SQL in 150 000 erfundenen Leihrad-Fahrten eine Chance finden und sehen, wie wenige Merkmale eine Person verraten, und wie man solche Daten schützt.</p>
+<p>Big Data: mit SQL in 100 000 erfundenen Leihrad-Fahrten eine Chance finden und sehen, wie wenige Merkmale eine Person verraten, und wie man solche Daten schützt.</p>
 <h3>So viele Zeilen liest niemand</h3>
-<p>Auf der Seite davor hast du gesehen, was eine Ausleihdatenbank über Leser verrät. Nach dieser Seite kannst
-du Chancen und Gefahren beurteilen, wenn sehr große Datenmengen gesammelt und ausgewertet werden.</p>
-<p><strong>Frau Berg:</strong> Ich habe erfundene Daten mitgebracht, aufgebaut wie die eines echten Leihrad-Systems.</p>
+<p>Auf der Seite davor hast du gesehen, was eine Ausleihdatenbank über Leser verrät. Nach dieser Seite kannst du Chancen und Gefahren großer Datenmengen beurteilen.</p>
+<p><strong>Frau Berg:</strong> Hier sind erfundene Daten, aufgebaut wie die des Leihrad-Systems Stadtrad.</p>
 <p><strong>Ben:</strong> Wie viele Fahrten sind das?</p>
 <p><strong>Frau Berg:</strong> Findet es heraus.</p>
 <p>Die Datenbank <em>leihrad</em> hat zwei Tabellen. In <strong>station</strong> steht jede Station mit <em>station_id</em>, <em>name</em> und
-<em>viertel</em>. In <strong>fahrt</strong> ist jede Zeile eine Fahrt: <em>nutzer_id</em> (die Kennnummer der Person), <em>start_id</em>,
+<em>viertel</em>. In <strong>fahrt</strong> ist jede Zeile eine Fahrt: <em>fahrt_id</em>, <em>nutzer_id</em> (die Kennnummer der Person), <em>start_id</em>,
 <em>ziel_id</em>, <em>wochentag</em>, <em>stunde</em> (die Stunde, in der die Fahrt beginnt) und <em>dauer_min</em>.</p>
 <ul>
 <li>Aufgabe <code>sql-uebung</code> (unten)</li>
 </ul>
 <h3>Was Big Data ist</h3>
 <ul>
-<li><p><strong>Big Data</strong>: Datenmengen, die so groß (Menge, Volume), so schnell neu (Tempo, Velocity) und so verschieden (Vielfalt, Variety) sind, dass nur Computer sie auswerten können.</p>
+<li><p><strong>Big Data</strong>: Datenmengen, die so groß (Menge, Volume), so schnell neu (Tempo, Velocity) und so verschieden (Vielfalt, Variety) sind, dass herkömmliche Programme und Methoden nicht mehr ausreichen.</p>
 </li>
 <li><p><strong>pseudonym</strong>: Statt des Namens steht eine Kennnummer. Wer Zusatzwissen hat, findet die Person trotzdem. Darum bleiben es Personendaten.</p>
 </li>
 </ul>
-<p>Die Daten sind ein erfundenes Schuljahr (36 Wochen) mit rund 4000 Kennnummern. Sie zeigen nur die Menge: Echte Systeme sammeln Millionen Fahrten, laufend und mit anderen Daten
+<p>Die Daten: ein erfundenes Schuljahr, rund 4000 Kennnummern. Echte Systeme sammeln Millionen Fahrten, laufend und mit anderen Daten
 verknüpft. Die Kennnummer verbindet alle Fahrten einer Person. Die Daten sind <strong>pseudonym</strong>, nicht anonym.</p>
 <h3>Eine Chance: Wo werden Räder gebraucht?</h3>
-<p>Die Stadt will wissen, wo morgens Räder bereitstehen müssen.</p>
+<p>Wo müssen morgens Räder bereitstehen? Der Bahnhof ist Station 1.</p>
 <ul>
 <li>Aufgabe <code>sql-uebung-2</code> (unten)</li>
 </ul>
@@ -81,7 +80,7 @@ Mehr braucht es nicht: Ort, Ziel und Uhrzeit führen zu einer Kennnummer.</p>
 </ul>
 <p>Steht in jeder Zeile dieselbe Kennnummer? Wer sie kennt, findet unter ihr <strong>alle</strong> anderen Fahrten dieser
 Person: in diesem Schuljahr 381, davon 21 am Wochenende. So entsteht ein Bewegungsprofil, obwohl kein Name in
-den Daten steht.</p>
+den Daten steht. Echte Daten über echte Menschen so auszuwerten, verletzt ihren Datenschutz.</p>
 <h3>So schützt man solche Daten</h3>
 <p>Die Wiedererkennung klappt nur, weil eine Kennnummer alle Fahrten verbindet. Das hilft dagegen:</p>
 <ul>

@@ -68,21 +68,21 @@ Lizenzmodelle für Software:
 - freie Software | Nutzen, untersuchen, ändern und weitergeben (vier Freiheiten). Der Quellcode ist offen.
 - Open Source | Der Quellcode ist offen, und die Lizenz erlaubt Weitergeben und Ändern.
 
-**Proprietär** heißt: Das Programm bleibt Eigentum des Herstellers. **Freeware, Shareware und Freemium**
-sind keine eigenen Lizenzen, sondern Arten, proprietäre Software anzubieten: Freeware kostet nichts, darf
+**Proprietär** heißt: Der Hersteller behält die Rechte und bestimmt allein, was du darfst. **Freeware, Shareware und Freemium**
+sind keine eigenen Lizenzen, sondern meist Arten, proprietäre Software anzubieten: Freeware kostet nichts, darf
 aber meist nicht verändert werden; Shareware darfst du eine Zeit lang testen und musst dann zahlen oder
 aufhören; bei Freemium ist die Grundversion gratis und Extras kosten, oft als In-App-Kauf.
 
 Freie Software und Open Source meinen fast dieselben Programme: „frei“ betont die Freiheit der Nutzer,
 „Open Source“ den offenen Quellcode. Manche freie Software hat ein **Copyleft**, zum Beispiel die Lizenz
-GPL: Wer eine veränderte Fassung weitergibt, muss sie wieder frei weitergeben.
+GPL: Wer eine veränderte Fassung weitergibt, muss sie unter derselben Lizenz und mit Quellcode weitergeben.
 
-**Creative Commons (CC)** bietet fertige Lizenzen für Bilder und Texte. Eine **Bearbeitung** ist jede
-Veränderung, auch Zuschneiden; **weitergeben** heißt auch drucken oder veröffentlichen.
+**Creative Commons (CC)** bietet fertige Lizenzen für Bilder und Texte; CC BY und CC0 kennst du aus Kapitel 1. Eine **Bearbeitung** ist eine
+Veränderung des Werks, meist auch Zuschneiden; **weitergeben** heißt auch drucken und verteilen oder veröffentlichen.
 
 Creative-Commons-Lizenzen für Bilder und Texte:
 - Kürzel | Bedeutung
-- BY | Urheberin oder Urheber nennen, Lizenz angeben
+- BY | Urheberin oder Urheber nennen, Lizenz angeben, Änderungen kennzeichnen
 - SA | Eine Bearbeitung nur unter derselben Lizenz weitergeben
 - NC | Nicht, um damit Geld zu verdienen
 - ND | Keine bearbeitete Fassung weitergeben
@@ -132,10 +132,11 @@ Als Nächstes will der Förderverein der Schule Daten aller Kinder sammeln. Was 
   - ✓ die Urheberin oder den Urheber nennen – Das verlangt BY.
   - ✓ die Lizenz angeben – Auch das gehört zu BY, damit andere wissen, was sie mit dem Bild dürfen.
   - ✓ das zugeschnittene Foto unter CC BY-SA weitergeben – Zuschneiden ist eine Bearbeitung. SA verlangt dafür dieselbe Lizenz.
+  - ✓ angeben, dass das Foto zugeschnitten wurde – Auch das verlangt BY bei CC 4.0. Andere sollen wissen, was am Original verändert wurde.
   - ✗ das Foto gar nicht verändern – Das verlangt ND. Bei BY-SA darfst du es bearbeiten.
   - ✗ nichts, weil CC-Fotos frei sind – Auch freie Lizenzen haben Bedingungen. Bei BY musst du mindestens die Urheberin oder den Urheber nennen.
-- Lösung: die Urheberin oder den Urheber nennen; die Lizenz angeben; das zugeschnittene Foto unter CC BY-SA weitergeben
-- Erklärung: BY heißt nennen, SA heißt gleiche Lizenz für die Bearbeitung. Zuschneiden ist eine Bearbeitung.
+- Lösung: die Urheberin oder den Urheber nennen; die Lizenz angeben; das zugeschnittene Foto unter CC BY-SA weitergeben; angeben, dass das Foto zugeschnitten wurde
+- Erklärung: BY heißt nennen und Änderungen kennzeichnen, SA heißt gleiche Lizenz für die Bearbeitung.
 - Link: [../?via=tutor#cc-by-sa](../?via=tutor#cc-by-sa)
 
 ### Aufgabe fehler-verbessern
@@ -145,7 +146,7 @@ Als Nächstes will der Förderverein der Schule Daten aller Kinder sammeln. Was 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ den Quellcode verbessern und die verbesserte Fassung weitergeben – Ändern und Weitergeben sind zwei der vier Freiheiten freier Software.
   - ✗ den Fehler nur melden, ändern darf nur der Hersteller – So ist es bei proprietärer Software. Freie Software darfst du selbst ändern.
-  - ✗ den Fehler nur für den eigenen Gebrauch beheben, nicht weitergeben – Freie Software erlaubt auch das Weitergeben. Bei einem Copyleft unter derselben Lizenz.
+  - ✗ den Fehler beheben, aber nicht weitergeben dürfen – Freie Software erlaubt auch das Weitergeben. Bei einem Copyleft unter derselben Lizenz.
 - Lösung: den Quellcode verbessern und die verbesserte Fassung weitergeben
 - Erklärung: Bei freier Software darfst du den Quellcode untersuchen, ändern und die Verbesserung weitergeben.
 - Link: [../?via=tutor#fehler-verbessern](../?via=tutor#fehler-verbessern)

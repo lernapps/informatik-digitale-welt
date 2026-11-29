@@ -39,37 +39,36 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Fahrten mit dem Stadtrad“
 
-Big Data: mit SQL in 150 000 erfundenen Leihrad-Fahrten eine Chance finden und sehen, wie wenige Merkmale eine Person verraten, und wie man solche Daten schützt.
+Big Data: mit SQL in 100 000 erfundenen Leihrad-Fahrten eine Chance finden und sehen, wie wenige Merkmale eine Person verraten, und wie man solche Daten schützt.
 
 ### So viele Zeilen liest niemand
 
-Auf der Seite davor hast du gesehen, was eine Ausleihdatenbank über Leser verrät. Nach dieser Seite kannst
-du Chancen und Gefahren beurteilen, wenn sehr große Datenmengen gesammelt und ausgewertet werden.
+Auf der Seite davor hast du gesehen, was eine Ausleihdatenbank über Leser verrät. Nach dieser Seite kannst du Chancen und Gefahren großer Datenmengen beurteilen.
 
-**Frau Berg:** Ich habe erfundene Daten mitgebracht, aufgebaut wie die eines echten Leihrad-Systems.
+**Frau Berg:** Hier sind erfundene Daten, aufgebaut wie die des Leihrad-Systems Stadtrad.
 
 **Ben:** Wie viele Fahrten sind das?
 
 **Frau Berg:** Findet es heraus.
 
 Die Datenbank *leihrad* hat zwei Tabellen. In **station** steht jede Station mit *station_id*, *name* und
-*viertel*. In **fahrt** ist jede Zeile eine Fahrt: *nutzer_id* (die Kennnummer der Person), *start_id*,
+*viertel*. In **fahrt** ist jede Zeile eine Fahrt: *fahrt_id*, *nutzer_id* (die Kennnummer der Person), *start_id*,
 *ziel_id*, *wochentag*, *stunde* (die Stunde, in der die Fahrt beginnt) und *dauer_min*.
 
 - Aufgabe `sql-uebung` (unten)
 
 ### Was Big Data ist
 
-- **Big Data**: Datenmengen, die so groß (Menge, Volume), so schnell neu (Tempo, Velocity) und so verschieden (Vielfalt, Variety) sind, dass nur Computer sie auswerten können.
+- **Big Data**: Datenmengen, die so groß (Menge, Volume), so schnell neu (Tempo, Velocity) und so verschieden (Vielfalt, Variety) sind, dass herkömmliche Programme und Methoden nicht mehr ausreichen.
 
 - **pseudonym**: Statt des Namens steht eine Kennnummer. Wer Zusatzwissen hat, findet die Person trotzdem. Darum bleiben es Personendaten.
 
-Die Daten sind ein erfundenes Schuljahr (36 Wochen) mit rund 4000 Kennnummern. Sie zeigen nur die Menge: Echte Systeme sammeln Millionen Fahrten, laufend und mit anderen Daten
+Die Daten: ein erfundenes Schuljahr, rund 4000 Kennnummern. Echte Systeme sammeln Millionen Fahrten, laufend und mit anderen Daten
 verknüpft. Die Kennnummer verbindet alle Fahrten einer Person. Die Daten sind **pseudonym**, nicht anonym.
 
 ### Eine Chance: Wo werden Räder gebraucht?
 
-Die Stadt will wissen, wo morgens Räder bereitstehen müssen.
+Wo müssen morgens Räder bereitstehen? Der Bahnhof ist Station 1.
 
 - Aufgabe `sql-uebung-2` (unten)
 
@@ -82,7 +81,7 @@ Mehr braucht es nicht: Ort, Ziel und Uhrzeit führen zu einer Kennnummer.
 
 Steht in jeder Zeile dieselbe Kennnummer? Wer sie kennt, findet unter ihr **alle** anderen Fahrten dieser
 Person: in diesem Schuljahr 381, davon 21 am Wochenende. So entsteht ein Bewegungsprofil, obwohl kein Name in
-den Daten steht.
+den Daten steht. Echte Daten über echte Menschen so auszuwerten, verletzt ihren Datenschutz.
 
 ### So schützt man solche Daten
 

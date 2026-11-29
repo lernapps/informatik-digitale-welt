@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Trips by city bike – tutor page – Life in the digital world: cases and judgements</title>
-<meta name="description" content="What an AI tutor gets for the page “Trips by city bike”." />
+<title>Trips with the Stadtrad bike share – tutor page – Life in the digital world: cases and judgements</title>
+<meta name="description" content="What an AI tutor gets for the page “Trips with the Stadtrad bike share”." />
 <style>body{margin:0 auto;max-width:48rem;padding:1rem;font:1rem/1.5 system-ui,sans-serif;color:#1a1a1a;background:#fff;overflow-wrap:anywhere}pre{white-space:pre-wrap}code,pre{font-size:.95em}</style>
   <meta name="robots" content="noindex" />
   </head>
 <body>
 <main id="anleitung">
-<h1>Trips by city bike – for your AI tutor</h1>
-<p>You help a child learn. They work with the learning app “Life in the digital world: cases and judgements” of lernapps.net, right now on the page “Trips by city bike”, and are in an exercise there. Tasks are solved in the app, which checks the answers. You explain.</p>
+<h1>Trips with the Stadtrad bike share – for your AI tutor</h1>
+<p>You help a child learn. They work with the learning app “Life in the digital world: cases and judgements” of lernapps.net, right now on the page “Trips with the Stadtrad bike share”, and are in an exercise there. Tasks are solved in the app, which checks the answers. You explain.</p>
 <p>Parents and teachers see here what the tutor gets. <a href="../">To the page</a></p>
 <h2>How you guide</h2>
 <ul>
@@ -45,16 +45,15 @@
 <li><code>klar-und-woertlich</code>: Write literally: no irony, no idioms. Unlike above, at the start you ask with two or three answers to choose from, and you always say “section x of y”.</li>
 <li><code>rechnen-anschaulich</code>: Show numbers of the page as amounts, e.g. “37 is 3 tens and 7 ones”, but never the result of a task. One step per message, never time pressure.</li>
 </ul>
-<h2>Context: the page “Trips by city bike”</h2>
-<p>Big data: using SQL on 150,000 made-up bike-share trips to find an opportunity, to see how few features give a person away, and how to protect such data.</p>
+<h2>Context: the page “Trips with the Stadtrad bike share”</h2>
+<p>Big data: using SQL on 100,000 made-up bike-share trips to find an opportunity, to see how few features give a person away, and how to protect such data.</p>
 <h3>Nobody reads that many rows</h3>
-<p>On the page before, you saw what a library loan database gives away about readers. After this page you can
-judge opportunities and dangers when very large amounts of data are collected and analysed.</p>
-<p><strong>Ms Berg:</strong> I&#39;ve brought made-up data, built like that of a real bike-share system.</p>
+<p>On the page before, you saw what a library loan database gives away about readers. After this page you can judge the opportunities and dangers of big data.</p>
+<p><strong>Ms Berg:</strong> I&#39;ve brought made-up data, built like that of a real bike-share system. I&#39;ll call it Stadtrad.</p>
 <p><strong>Ben:</strong> How many trips are there?</p>
 <p><strong>Ms Berg:</strong> Find out.</p>
 <p>The database <em>leihrad</em> has two tables. In <strong>station</strong> each station has <em>station_id</em>, <em>name</em> and <em>viertel</em>
-(district). In <strong>fahrt</strong> (trip) each row is one trip: <em>nutzer_id</em> (the person&#39;s ID number), <em>start_id</em>,
+(district). In <strong>fahrt</strong> (trip) each row is one trip: <em>fahrt_id</em>, <em>nutzer_id</em> (the person&#39;s ID number), <em>start_id</em>,
 <em>ziel_id</em> (destination), <em>wochentag</em> (weekday), <em>stunde</em> (the hour the trip starts) and <em>dauer_min</em>
 (minutes).</p>
 <ul>
@@ -62,12 +61,12 @@ judge opportunities and dangers when very large amounts of data are collected an
 </ul>
 <h3>What big data is</h3>
 <ul>
-<li><p><strong>big data</strong>: Amounts of data so large (volume), arriving so fast (velocity) and so varied (variety) that only computers can analyse them.</p>
+<li><p><strong>big data</strong>: Amounts of data so large (volume), arriving so fast (velocity) and so varied (variety) that ordinary programs and methods are no longer enough.</p>
 </li>
 <li><p><strong>pseudonymised</strong>: An ID number stands in place of the name. Anyone with extra knowledge can still find the person. So it is still personal data.</p>
 </li>
 </ul>
-<p>The data is a made-up school year (36 weeks) with about 4,000 ID numbers. It only shows volume: real systems collect millions of trips, constantly and linked with other
+<p>The data: a made-up school year, about 4,000 ID numbers. Real systems collect millions of trips, constantly and linked with other
 data. The ID number links all trips of one person. The data is <strong>pseudonymised</strong>, not anonymous.</p>
 <h3>An opportunity: where are bikes needed?</h3>
 <p>The town wants to know where bikes must be ready in the morning (Bahnhof is the railway station).</p>
@@ -82,7 +81,7 @@ Nothing more is needed: place, destination and time lead to one ID number.</p>
 </ul>
 <p>Does every row have the same ID number? Anyone who knows it finds <strong>all</strong> the other trips of this person
 under it: 381 in this school year, 21 of them at weekends. That creates a movement profile, even though there is
-no name in the data.</p>
+no name in the data. Analysing real data about real people like this breaks their data protection.</p>
 <h3>How to protect data like this</h3>
 <p>Re-identification only works because one ID number links all trips. These help against it:</p>
 <ul>
@@ -108,7 +107,7 @@ publish raw data.</li>
 <ul>
 <li>Case | What weighs most</li>
 <li>Keep using a trial version | The licence does not allow it after the trial period.</li>
-<li>List for the parents&#39; association | Purpose limitation and no lawful basis</li>
+<li>List for the school support association | Purpose limitation and no lawful basis</li>
 <li>Storing loans forever | Storage limitation and the reading profile</li>
 <li>Publishing all trips with ID numbers | Pseudonymised data makes people recognisable.</li>
 </ul>

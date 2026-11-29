@@ -70,9 +70,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - self-assessment of the chapter
 - “What you need for law and data”
 - “Programs for the school newspaper”
-- “The parents' association wants data”
+- “The school support association wants data”
 - “What the loan database gives away”
-- “Trips by city bike”
+- “Trips with the Stadtrad bike share”
 
 ## The tasks of this self-assessment
 

@@ -166,7 +166,8 @@
       },
       "recap": [
         "informatik/datenbanken-im-alltag",
-        "informatik/sql-abfrage"
+        "informatik/sql-abfrage",
+        "informatik/beziehungen-und-fremdschluessel"
       ]
     },
     {
@@ -183,7 +184,7 @@
       "path": "recht/dsgvo/",
       "title": {
         "de": "Der Förderverein will Daten",
-        "en": "The parents' association wants data"
+        "en": "The school support association wants data"
       },
       "competencies": [
         "datenschutzrecht"
@@ -203,7 +204,7 @@
       "path": "recht/stadtrad/",
       "title": {
         "de": "Fahrten mit dem Stadtrad",
-        "en": "Trips by city bike"
+        "en": "Trips with the Stadtrad bike share"
       },
       "competencies": [
         "big-data"

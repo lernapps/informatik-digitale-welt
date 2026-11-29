@@ -70,17 +70,17 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - self-assessment of the chapter
 - “What you need for law and data”
 - “Programs for the school newspaper” · Tasks A1, A2
-- “The parents' association wants data” · Tasks A3, A4
+- “The school support association wants data” · Tasks A3, A4
 - “What the loan database gives away” · Tasks A5, A6
-- “Trips by city bike” · Tasks A7, A8
+- “Trips with the Stadtrad bike share” · Tasks A7, A8
 
 ## The tasks of this self-assessment
 
 - A1: exercise modell-erlaubt of the page “Programs for the school newspaper” (always the same task, on its page too: right may be remembered)
 - A2: exercise cc-by-sa of the page “Programs for the school newspaper” (always the same task, on its page too: right may be remembered)
-- A3: exercise fall-grundsatz of the page “The parents' association wants data” (always the same task, on its page too: right may be remembered)
-- A4: exercise mit-vierzehn of the page “The parents' association wants data” (always the same task, on its page too: right may be remembered)
+- A3: exercise fall-grundsatz of the page “The school support association wants data” (always the same task, on its page too: right may be remembered)
+- A4: exercise mit-vierzehn of the page “The school support association wants data” (always the same task, on its page too: right may be remembered)
 - A5: exercise sql-uebung of the page “What the loan database gives away”
 - A6: exercise nutzen-risiko of the page “What the loan database gives away” (always the same task, on its page too: right may be remembered)
-- A7: exercise sql-uebung-2 of the page “Trips by city bike”
-- A8: exercise schutz-wirkung of the page “Trips by city bike” (always the same task, on its page too: right may be remembered)
+- A7: exercise sql-uebung-2 of the page “Trips with the Stadtrad bike share”
+- A8: exercise schutz-wirkung of the page “Trips with the Stadtrad bike share” (always the same task, on its page too: right may be remembered)

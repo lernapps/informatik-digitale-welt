@@ -39,9 +39,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Das brauchst du für Recht und Daten“
 
-Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/informatik/c/datenbanken-im-alltag/, https://lernapps.net/apps/map/informatik/c/sql-abfrage/
+Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/informatik/c/datenbanken-im-alltag/, https://lernapps.net/apps/map/informatik/c/sql-abfrage/, https://lernapps.net/apps/map/informatik/c/beziehungen-und-fremdschluessel/
 
-Kurz wiederholt: Datenbanken im Alltag und SQL-Abfragen mit SELECT, FROM und WHERE.
+Kurz wiederholt: Datenbanken im Alltag, SQL-Abfragen mit SELECT, FROM, WHERE und COUNT und verknüpfte Tabellen mit JOIN.
 
 ### Die 9b in der Schulbibliothek
 
@@ -54,13 +54,17 @@ Datenschutzrecht, und was steckt in großen Datenmengen?
 
 ### Kannst du das schon?
 
-Dafür brauchst du zwei Dinge aus der App über Datenbanken. Prüfe dich kurz selbst:
+Dafür brauchst du drei Dinge aus der App über Datenbanken. Prüfe dich kurz selbst:
 
 - **Datenbanken im Alltag:** Ich kann Beispiele nennen, wo im Alltag Datenbanken große Datenbestände
   verwalten, und erklären, wozu man sie braucht.
   [Datenbanken im Alltag](https://lernapps.net/informatik-datenbanken/ordnen/datenbanken/)
 - **SQL-Abfragen:** Ich kann mit SQL (SELECT, FROM, WHERE) gezielt Spalten und Datensätze aus einer Tabelle
-  abfragen. [SQL-Abfragen](https://lernapps.net/informatik-datenbanken/anlegen/abfragen/)
+  abfragen. Dazu gehören Bedingungen mit AND und das Zählen mit COUNT(*).
+  [SQL-Abfragen](https://lernapps.net/informatik-datenbanken/anlegen/abfragen/)
+- **Beziehungen und Fremdschlüssel:** Ich kann Beziehungen zwischen Objekttypen modellieren und sie in
+  verknüpften Tabellen mit Fremdschlüsseln umsetzen. Mit JOIN … ON verbindest du solche Tabellen.
+  [Beziehungen](https://lernapps.net/informatik-datenbanken/verknuepfen/beziehungen/)
 
 Urheberrecht und Datenschutz kennst du aus den Kapiteln
 Ich in der digitalen Welt und

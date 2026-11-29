@@ -68,21 +68,21 @@ Licence models for software:
 - free software | Use, study, change and pass it on (four freedoms). The source code is open.
 - open source | The source code is open, and the licence allows passing it on and changing it.
 
-**Proprietary** means: the program stays the maker's property. **Freeware, shareware and freemium** are
-not licences of their own but ways of offering proprietary software: freeware costs nothing but usually
+**Proprietary** means: the maker keeps the rights and alone decides what you may do. **Freeware, shareware and freemium** are
+not licences of their own but usually ways of offering proprietary software: freeware costs nothing but usually
 may not be changed; shareware you may test for a while and must then pay for or stop using; with freemium
 the basic version is free and extras cost money, often as in-app purchases.
 
 Free software and open source mean almost the same programs: “free” stresses the users' freedom, “open
 source” the open source code. Some free software has a **copyleft**, for example the GPL licence: anyone
-who passes on a changed version must pass it on freely again.
+who passes on a changed version must pass it on under the same licence, with the source code.
 
-**Creative Commons (CC)** offers ready-made licences for pictures and texts. An **adaptation** is any
-change, including cropping; **passing on** also means printing or publishing.
+**Creative Commons (CC)** offers ready-made licences for pictures and texts; you know CC BY and CC0 from chapter 1. An **adaptation** is a
+change to the work, usually including cropping; **passing on** also means printing and handing out, or publishing.
 
 Creative Commons licences for pictures and texts:
 - Code | Meaning
-- BY | Name the creator, state the licence
+- BY | Name the creator, state the licence, mark changes
 - SA | Pass on an adaptation only under the same licence
 - NC | Not to earn money with it
 - ND | Do not pass on a changed version
@@ -104,7 +104,7 @@ Creative Commons licences are meant for pictures, texts and music, not for softw
 
 Explain your judgement to someone next to you.
 
-Next, the school's parents' association wants to collect data about all the children. What does data
+Next, the school's school support association wants to collect data about all the children. What does data
 protection law allow?
 
 ### Exercise frei-gleich-kostenlos
@@ -133,10 +133,11 @@ protection law allow?
   - ✓ name the creator – BY requires this.
   - ✓ state the licence – This is part of BY too, so that others know what they may do with the picture.
   - ✓ pass on the cropped photo under CC BY-SA – Cropping is an adaptation. SA requires the same licence for it.
+  - ✓ state that the photo was cropped – BY in CC 4.0 requires this too. Others should know what was changed from the original.
   - ✗ not change the photo at all – ND requires that. With BY-SA you may adapt it.
   - ✗ nothing, because CC photos are free – Free licences have conditions too. With BY you must at least name the creator.
-- Solution: name the creator; state the licence; pass on the cropped photo under CC BY-SA
-- Explanation: BY means naming, SA means the same licence for the adaptation. Cropping is an adaptation.
+- Solution: name the creator; state the licence; pass on the cropped photo under CC BY-SA; state that the photo was cropped
+- Explanation: BY means naming and marking changes, SA means the same licence for the adaptation.
 - Link: [../?via=tutor#cc-by-sa](../?via=tutor#cc-by-sa)
 
 ### Exercise fehler-verbessern
@@ -146,7 +147,7 @@ protection law allow?
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ improve the source code and pass on the improved version – Changing and passing on are two of the four freedoms of free software.
   - ✗ only report the bug; only the maker may change it – That is how it works with proprietary software. You may change free software yourself.
-  - ✗ fix the bug only for Mia's own use, but not pass it on – Free software also allows passing it on. With a copyleft, under the same licence.
+  - ✗ fix the bug, but not be allowed to pass it on – Free software also allows passing it on. With a copyleft, under the same licence.
 - Solution: improve the source code and pass on the improved version
 - Explanation: With free software you may study the source code, change it and pass on the improvement.
 - Link: [../?via=tutor#fehler-verbessern](../?via=tutor#fehler-verbessern)
