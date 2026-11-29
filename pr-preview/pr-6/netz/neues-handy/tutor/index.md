@@ -44,7 +44,7 @@ Umweltbilanz digitaler Geräte: wie Herstellung, Nutzung und Entsorgung eines Sm
 ### Ein Sprung im Bildschirm
 
 Auf den Seiten davor ging es um Nachrichten. Jetzt geht es um das Gerät selbst. Du weißt schon, dass ein
-Handy aus Prozessor, Speicher, Bildschirm und Akku besteht. Nach dieser Seite kannst du beschreiben, wie
+Handy einen Prozessor, Speicher und Ein- und Ausgabegeräte wie den Bildschirm hat. In diesen Teilen stecken Rohstoffe. Nach dieser Seite kannst du beschreiben, wie
 Herstellung, Nutzung und Entsorgung die Umwelt belasten, und das mit Papier vergleichen.
 
 **Mia:** Mein Handy ist runtergefallen, der Bildschirm hat einen Sprung. 😩
@@ -53,21 +53,22 @@ Herstellung, Nutzung und Entsorgung die Umwelt belasten, und das mit Papier verg
 
 **Jona:** In den Müll? Da sind doch Rohstoffe drin.
 
-- Aufgabe `lebensweg-ordnen` (unten)
+- Aufgabe `laden-groesste-last` (unten)
 
 ### Der Lebensweg eines Smartphones
 
-Bild: Vier Kästen mit Pfeilen von links nach rechts: ein Berg mit Gestein und Spitzhacke, eine Fabrik mit Schornstein, ein Smartphone am Ladekabel, eine grüne Sammeltonne mit Kreislaufpfeilen. Bildunterschrift: Die vier Stationen im Leben eines Smartphones. Das Bild zeigt die Reihenfolge, keine Mengen. Beschriftungen: 1 Rohstoffe, 2 Herstellung, 3 Nutzung, 4 Rückgabe und Verwertung
+Bild: Vier Kästen mit Pfeilen von links nach rechts: ein Berg mit Gestein und Spitzhacke, eine Fabrik mit Schornstein, ein Smartphone am Ladekabel, eine grüne Sammeltonne mit Kreislaufpfeilen. Bildunterschrift: Die vier Stationen im Leben eines Smartphones. Station 4 ist die Sammelstelle, nicht der Hausmüll. Das Bild zeigt die Reihenfolge, keine Mengen. Beschriftungen: 1 Rohstoffe, 2 Herstellung, 3 Nutzung, 4 Rückgabe und Verwertung
 
 Nach dem Umweltbundesamt verursacht beim Smartphone die **Herstellung** im ganzen Lebensweg die größten
 Umweltwirkungen. Darum hilft es am meisten, ein Handy **lange zu nutzen**, es reparieren zu lassen oder
 ein gebrauchtes zu kaufen.
 
 Bei der **Nutzung** braucht das Handy Strom, und auch Videos und Nachrichten im Netz laufen über
-Rechenzentren, die Strom brauchen.
+Rechenzentren, die Strom brauchen. Ein altes Handy bekommt irgendwann keine Sicherheits-Updates mehr und ist dann
+leichter angreifbar.
 
 Am Ende gehört ein Handy **nie in den Hausmüll**. Es enthält Rohstoffe wie Kupfer, Aluminium und Gold. Du
-kannst es kostenlos beim Wertstoffhof abgeben, viele Geschäfte nehmen es zurück. Lösch vorher deine Daten.
+kannst es kostenlos beim Wertstoffhof, der Sammelstelle deiner Stadt, abgeben, viele Geschäfte nehmen es zurück. Lösch vorher deine Daten.
 2021 wurden in Deutschland aber nur 38,6 % der alten Elektrogeräte gesammelt, Ziel waren 65 %.
 
 **Merke: Und Papier?**
@@ -75,8 +76,6 @@ kannst es kostenlos beim Wertstoffhof abgeben, viele Geschäfte nehmen es zurüc
 Auch Papier belastet die Umwelt: Seine Herstellung braucht viel Holz, Energie und Wasser. Recyclingpapier aus Altpapier braucht nach dem Umweltbundesamt nur etwa die Hälfte der Energie und rund ein Drittel des Wassers. Ob Heft oder Tablet: Was du lange und oft nutzt, belastet je Nutzung weniger.
 
 ### Übung
-
-- Aufgabe `laden-groesste-last` (unten)
 
 - Aufgabe `altes-handy` (unten)
 
@@ -97,22 +96,13 @@ Die Fälle des Kapitels und was in ihnen am meisten wiegt:
 
 In allen Fällen hilft es, kurz innezuhalten: Wer liest mit, wer steckt dahinter, stimmt es, und was kostet es? So triffst du im Netz und mit deinen Geräten begründete Entscheidungen.
 
-### Aufgabe lebensweg-ordnen
-
-- Aufgabe: Welchen Weg geht ein Handy? Bring die Stationen in die richtige Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Rohstoffe aus Gestein gewinnen, 2. Das Handy in einer Fabrik herstellen, 3. Das Handy nutzen und laden, 4. Das Handy zurückgeben und verwerten
-- Erklärung: Jedes Gerät beginnt mit Rohstoffen, wird hergestellt, genutzt und am Ende im besten Fall zurückgegeben, damit die Rohstoffe wieder genutzt werden.
-- Tipp der App: Was muss es geben, bevor eine Fabrik etwas bauen kann?
-- Link: [../?via=tutor#lebensweg-ordnen](../?via=tutor#lebensweg-ordnen)
-
 ### Aufgabe laden-groesste-last
 
 - Aufgabe: Beim Smartphone belastet das Laden die Umwelt mehr als alles andere im Lebensweg.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: Die größten Umweltwirkungen verursacht beim Smartphone die Herstellung. Darum zählt, wie lange du ein Gerät nutzt.
-- Tipp der App: Welche Station nennt das Umweltbundesamt?
+- Tipp der App: Was muss passieren, bevor du ein Handy überhaupt laden kannst?
 - Link: [../?via=tutor#laden-groesste-last](../?via=tutor#laden-groesste-last)
 
 ### Aufgabe altes-handy

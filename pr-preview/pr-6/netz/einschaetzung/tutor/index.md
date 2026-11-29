@@ -50,7 +50,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Meine Daten gehören mir“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du für deine Daten“
 - „Selins Datenspur“
 - „Jonas neue Quiz-App“
 - „Weg oder weitergegeben“
@@ -59,7 +59,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Kommunizieren und urteilen im Netz“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du fürs Netz“
 - „Alis Einladung“ · Aufgaben A1, A2
 - „Vier Nachrichten an Lea“ · Aufgaben A3, A4
 - „Die Kettenmeldung“ · Aufgaben A5, A6
@@ -73,5 +73,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A4: Aufgabe was-hilft-ben der Seite „Vier Nachrichten an Lea“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe frage-pruefschritt der Seite „Die Kettenmeldung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe gute-treffer der Seite „Die Kettenmeldung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A7: Aufgabe lebensweg-ordnen der Seite „Ein neues Handy?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A7: Aufgabe recyclingpapier der Seite „Ein neues Handy?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A8: Aufgabe altes-handy der Seite „Ein neues Handy?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

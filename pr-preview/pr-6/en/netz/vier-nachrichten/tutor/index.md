@@ -48,23 +48,30 @@ dangers and know what to do.
 
 **Lea:** I got four weird messages today. 😕
 
-1. An email from “Customer service”, sender domain spielkonto-hilfe.example: “Dear customer, your account will
+1. An email from “Customer service” with a sender address Lea does not know: “Dear customer, your account will
    be blocked in 24 hours. Confirm your password now using this link.”
 2. A text message: “Congratulations, you've won! Tap here to get your prize.”
 3. From “Kim, 13”, a profile Lea does not know: “You're really nice. Send me a photo of you? But don't
    tell anyone.”
-4. In a group, three children have been making fun of Ben for weeks.
+4. In a group that Lea is in too, three children have been making fun of Ben for weeks.
 
 - Exercise `was-ist-seltsam` (below)
 
 ### Spot it and act right
 
-Four dangers, how to spot them and what to do:
-- Danger | How to spot it | What to do
-- phishing | often a general greeting, time pressure or threat, link for entering data | don't click, enter nothing; check in your real account yourself
-- subscription trap | a prize or free offer, one tap is enough | don't tap; set up a third-party billing block with your parents
-- fake profile | unknown, very nice, wants photos, a meeting or a secret | break off contact, block and report, tell someone you trust
-- cyberbullying | someone is insulted, shown up or left out over a long time | don't write back, take screenshots as proof, block and report, tell adults
+Four dangers and how to spot them:
+- Danger | How to spot it
+- phishing | often a general greeting, time pressure or threat, link for entering data
+- subscription trap | a prize or free offer, one tap is enough
+- fake profile | unknown, very nice, wants photos, a meeting or a secret
+- cyberbullying | someone is insulted, shown up or left out over a long time
+
+What to do about each danger:
+- Danger | What to do
+- phishing | don't click, enter nothing; check in your real account yourself
+- subscription trap | don't tap; set up a third-party billing block with your parents
+- fake profile | break off contact, block and report, tell someone you trust
+- cyberbullying | don't write back, take screenshots as proof, block and report, tell adults
 
 - **phishing**: A fake message or page tries to get you to give away passwords or other data.
 
@@ -95,7 +102,7 @@ The next day an exciting news item goes round the class chat. Is it true?
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ It threatens to block the account and asks for the password. – Pressure and asking for the password are typical signs of a scam. A real provider does not ask like this.
   - ✗ It arrives in the afternoon. – The time says nothing about whether a message is real.
-  - ✗ It is written in German. – Real and fake messages exist in every language. The language gives nothing away here.
+  - ✗ It is written in English. – Real and fake messages exist in every language. The language gives nothing away here.
 - Solution: It threatens to block the account and asks for the password.
 - Explanation: Someone who puts on pressure and asks for your password usually wants your account. Real providers never ask for your password by email.
 - Link: [../?via=tutor#was-ist-seltsam](../?via=tutor#was-ist-seltsam)
@@ -104,7 +111,7 @@ The next day an exciting news item goes round the class chat. Is it true?
 
 - Task: Which danger is in which message? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: “Your parcel is waiting. Enter your bank details here.” – phishing; “Free ringtone! Just enter your phone number.” – subscription trap; An unknown account uses photos of Selin and writes to the class. – fake profile; For weeks children have been posting nasty pictures of Tom. – cyberbullying
+- Solution: “Your parcel is waiting. Enter your bank details here.” – phishing; “Free ringtone! Just tap here.” – subscription trap; An unknown account: “I'm 12 like you. Send me photos, but don't tell anyone.” – fake profile; For weeks children have been posting nasty pictures of Tom. – cyberbullying
 - Explanation: Phishing wants data, a subscription trap wants money, a fake profile pretends to be someone else, and cyberbullying hurts someone over a long time.
 - The app's hint: For each message ask: does it want data, money, closeness, or does it hurt someone again and again?
 - Link: [../?via=tutor#nachricht-gefahr](../?via=tutor#nachricht-gefahr)

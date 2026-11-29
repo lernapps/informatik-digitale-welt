@@ -44,7 +44,7 @@ Environmental impact of digital devices: how making, using and disposing of a sm
 ### A crack in the screen
 
 The pages before were about messages. Now it is about the device itself. You already know that a phone is
-made of a processor, memory, a screen and a battery. After this page you can describe how making, using
+has a processor, memory and input and output devices such as the screen. These parts contain raw materials. After this page you can describe how making, using
 and disposing of it affect the environment, and compare that with paper.
 
 **Mia:** My phone fell down, the screen has a crack. 😩
@@ -53,21 +53,22 @@ and disposing of it affect the environment, and compare that with paper.
 
 **Jona:** In the bin? There are raw materials in it.
 
-- Exercise `lebensweg-ordnen` (below)
+- Exercise `laden-groesste-last` (below)
 
 ### The life cycle of a smartphone
 
-Picture: Four boxes with arrows from left to right: a mountain with rock and a pickaxe, a factory with a chimney, a smartphone on a charging cable, a green collection bin with recycling arrows. Caption: The four stations in a smartphone's life. The picture shows the order, not amounts. Labels: 1 raw materials, 2 making, 3 use, 4 return and recycling
+Picture: Four boxes with arrows from left to right: a mountain with rock and a pickaxe, a factory with a chimney, a smartphone on a charging cable, a green collection bin with recycling arrows. Caption: The four stations in a smartphone's life. Station 4 is the collection point, not the household rubbish. The picture shows the order, not amounts. Labels: 1 raw materials, 2 making, 3 use, 4 return and recycling
 
 According to the German Environment Agency, **making** a smartphone causes the biggest environmental
 impact in its whole life cycle. So what helps most is **using** a phone **for a long time**, having it
 repaired or buying a used one.
 
 During **use** the phone needs electricity, and videos and messages online also run through data centres
-that need electricity.
+that need electricity. At some point an old phone no longer gets security updates and is then easier
+to attack.
 
 At the end a phone **never** belongs **in the household rubbish**. It contains raw materials such as
-copper, aluminium and gold. You can hand it in for free at a recycling centre, and many shops take it
+copper, aluminium and gold. You can hand it in for free at a recycling centre, your town's collection point, and many shops take it
 back. Delete your data first. But in 2021 only 38.6 % of old electrical devices in Germany were collected;
 the target was 65 %.
 
@@ -76,8 +77,6 @@ the target was 65 %.
 Paper affects the environment too: making it needs a lot of wood, energy and water. According to the German Environment Agency, recycled paper made from waste paper needs only about half the energy and around a third of the water. Whether exercise book or tablet: what you use often and for a long time has less impact per use.
 
 ### Practice
-
-- Exercise `laden-groesste-last` (below)
 
 - Exercise `altes-handy` (below)
 
@@ -98,22 +97,13 @@ The cases of the chapter and what weighs most in them:
 
 In all the cases it helps to pause for a moment: who reads along, who is behind it, is it true, and what does it cost? That way you make reasoned decisions online and with your devices.
 
-### Exercise lebensweg-ordnen
-
-- Task: What path does a phone take? Put the stations in the right order.
-- Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. getting raw materials from rock, 2. making the phone in a factory, 3. using and charging the phone, 4. returning and recycling the phone
-- Explanation: Every device starts with raw materials, is made, used and at the end ideally returned, so that the raw materials can be used again.
-- The app's hint: What has to exist before a factory can build something?
-- Link: [../?via=tutor#lebensweg-ordnen](../?via=tutor#lebensweg-ordnen)
-
 ### Exercise laden-groesste-last
 
 - Task: With a smartphone, charging affects the environment more than anything else in its life cycle.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
 - Explanation: Making a smartphone causes the biggest environmental impact. That is why how long you use a device matters.
-- The app's hint: Which station does the German Environment Agency name?
+- The app's hint: What has to happen before you can charge a phone at all?
 - Link: [../?via=tutor#laden-groesste-last](../?via=tutor#laden-groesste-last)
 
 ### Exercise altes-handy

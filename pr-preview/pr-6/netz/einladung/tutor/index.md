@@ -46,7 +46,7 @@ Digitale Kommunikation: E-Mail, Messenger-Gruppe und soziales Netzwerk nach Chan
 Du weißt schon, dass E-Mail und Web verschiedene Dienste im Internet sind. Nach dieser Seite kannst du
 E-Mail, Messenger und soziale Netzwerke nach Chancen und Risiken vergleichen.
 
-**Ali:** Party am Samstag um 15 Uhr bei mir, Birkenweg 7! Wie lade ich am besten alle ein?
+**Ali:** Geburtstagsparty am Samstag um 15 Uhr bei mir, Birkenweg 7! Wie lade ich am besten alle ein?
 
 **Ben:** Mach einfach einen Beitrag für alle, dann sieht es jeder.
 
@@ -59,11 +59,17 @@ E-Mail, Messenger und soziale Netzwerke nach Chancen und Risiken vergleichen.
 Bei jedem Weg helfen zwei Fragen: **Wer kann mitlesen?** Und **wie leicht wird es weitergegeben?** Was
 einmal im Netz ist, kannst du schwer zurückholen.
 
-E-Mail, Messenger-Gruppe und öffentlicher Beitrag:
-- Weg | Chance | Risiko
-- E-Mail | Geht nur an die Adressen, die du eintippst. Gut für lange Texte und Anhänge. | Eine falsche Adresse, und Fremde lesen mit. Jede Mail lässt sich weiterleiten.
-- Messenger-Gruppe | Schnell. Alle Mitglieder lesen sofort mit und können antworten. | Jedes Mitglied kann weiterleiten. Wichtiges geht zwischen vielen Nachrichten unter.
-- öffentlicher Beitrag im sozialen Netzwerk | Erreicht sehr viele auf einmal. | Auch Fremde sehen ihn, teilen ihn weiter und finden ihn noch lange.
+Chancen von E-Mail, Messenger-Gruppe und öffentlichem Beitrag:
+- Weg | Chance
+- E-Mail | Geht nur an die Adressen, die du eintippst. Gut für lange Texte und Anhänge.
+- Messenger-Gruppe | Schnell. Alle Mitglieder lesen sofort mit und können antworten.
+- öffentlicher Beitrag im sozialen Netzwerk | Erreicht sehr viele auf einmal.
+
+Risiken von E-Mail, Messenger-Gruppe und öffentlichem Beitrag:
+- Weg | Risiko
+- E-Mail | Eine falsche Adresse, und Fremde lesen mit. Jede Mail lässt sich weiterleiten.
+- Messenger-Gruppe | Jedes Mitglied kann weiterleiten. Wichtiges geht zwischen vielen Nachrichten unter.
+- öffentlicher Beitrag im sozialen Netzwerk | Auch Fremde sehen ihn, teilen ihn weiter und finden ihn noch lange.
 
 ### Übung
 
@@ -73,7 +79,7 @@ E-Mail, Messenger-Gruppe und öffentlicher Beitrag:
 
 - Aufgabe `urteil-aufgabe` (unten)
 
-Erklär dein Urteil jemandem neben dir. Ali lädt am Ende in der Klassengruppe ein.
+Erklär dein Urteil jemandem neben dir. Ali lädt am Ende im Klassenchat ein.
 
 Kurz danach bekommt Lea vier seltsame Nachrichten. Welche davon sind gefährlich?
 
@@ -83,7 +89,7 @@ Kurz danach bekommt Lea vier seltsame Nachrichten. Welche davon sind gefährlich
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ ein Beitrag im sozialen Netzwerk für alle – Einen öffentlichen Beitrag können auch Fremde sehen. Die Adresse wäre dann nicht nur in der Klasse.
-  - ✗ eine Nachricht in der Klassengruppe – In der Gruppe sind nur die Mitglieder der 7b. Das passt, solange niemand weiterleitet.
+  - ✗ eine Nachricht im Klassenchat – In der Gruppe sind nur die Mitglieder der 7b. Das passt, solange niemand weiterleitet.
   - ✗ eine E-Mail an jedes Kind der Klasse – Die E-Mail geht nur an die Adressen, die Ali eintippt. Das ist mühsam, aber genau.
 - Lösung: ein Beitrag im sozialen Netzwerk für alle
 - Erklärung: Ein öffentlicher Beitrag erreicht viele, auch Fremde. Für eine Adresse ist das zu viel.
@@ -93,7 +99,7 @@ Kurz danach bekommt Lea vier seltsame Nachrichten. Welche davon sind gefährlich
 
 - Aufgabe: Ordne die Wege danach, wie viele Menschen die Nachricht sehen können: von wenigen zu vielen.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. E-Mail an eine Person, 2. Nachricht in der Klassengruppe, 3. öffentlicher Beitrag im sozialen Netzwerk
+- Lösung: 1. E-Mail an eine Person, 2. Nachricht im Klassenchat, 3. öffentlicher Beitrag im sozialen Netzwerk
 - Erklärung: Die E-Mail erreicht nur die eingetippte Adresse, die Gruppe ihre Mitglieder, der öffentliche Beitrag alle.
 - Tipp der App: Wer kann bei jedem Weg mitlesen?
 - Link: [../?via=tutor#wer-sieht-es](../?via=tutor#wer-sieht-es)

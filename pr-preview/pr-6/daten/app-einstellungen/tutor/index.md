@@ -84,7 +84,7 @@ Schütze dein Konto außerdem mit einem
 
 Erklär dein Urteil jemandem neben dir.
 
-Als Nächstes fällt Bens Tablet ins Wasser, und eine Klassenliste geht herum. Beides hat mit Schutz zu tun,
+Als Nächstes fällt Bens Tablet ins Wasser, und die Telefonliste der Klasse geht herum. Beides hat mit Schutz zu tun,
 aber nicht mit demselben.
 
 ### Aufgabe ablehnen-geht-nicht

@@ -99,7 +99,7 @@ Finally, it is about the device on which all these messages arrive: Mia's phone 
 
 - Task: Which step of the checklist does each question belong to? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: Does it say who wrote it? – source; Does the school say the same on its website? – facts; Does the photo really show this school? – pictures; Is the news item from today or from three years ago? – up to date
+- Solution: Does it say who wrote it? – source; Does the school say the same on its website? – facts; Does the photo really show this school? – pictures; When was the news item written? – up to date
 - Explanation: Each question checks something different. Only all four together show whether a news item is believable. Its length says nothing.
 - The app's hint: For each question ask what it checks, who, what, which picture or when.
 - Link: [../?via=tutor#frage-pruefschritt](../?via=tutor#frage-pruefschritt)
@@ -111,7 +111,7 @@ Finally, it is about the device on which all these messages arrive: Mia's phone 
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ the school's website – The school knows best whether it is closed. It is a reliable place.
   - ✓ the town's website – The town would announce a closure. What it says has a known source.
-  - ✗ a result marked “Ad” – Ads are paid advertising. They are at the top because someone paid for it, not because they are true.
+  - ✗ a result marked “Ad” – Ads are paid advertising. They are at the top because someone paid for them, not because they are true.
   - ✗ a video from an unknown account with no date – With no source and no date, you cannot check it. It does not help you.
 - Solution: the school's website; the town's website
 - Explanation: Good results have a known, fitting source and a date. Ads are advertising, not evidence.

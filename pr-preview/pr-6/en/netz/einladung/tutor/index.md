@@ -46,7 +46,7 @@ Digital communication: comparing email, messenger groups and social networks by 
 You already know that email and the web are different internet services. After this page you can compare
 email, messengers and social networks by their opportunities and risks.
 
-**Ali:** Party on Saturday at 3 pm at my place, Birkenweg 7! What's the best way to invite everyone?
+**Ali:** Birthday party on Saturday at 3 pm at my place, Birkenweg 7! What's the best way to invite everyone?
 
 **Ben:** Just make a post for everyone, then everybody sees it.
 
@@ -59,11 +59,17 @@ email, messengers and social networks by their opportunities and risks.
 For every way, two questions help: **who can read along?** And **how easily is it passed on?** Once
 something is online, it is hard to get back.
 
-Email, messenger group and public post:
-- Way | Opportunity | Risk
-- email | Goes only to the addresses you type in. Good for long texts and attachments. | One wrong address, and strangers read along. Any email can be forwarded.
-- messenger group | Fast. All members read it at once and can reply. | Every member can forward it. Important things get lost among many messages.
-- public post on a social network | Reaches a great many people at once. | Strangers see it too, share it on and can find it for a long time.
+Opportunities of email, messenger group and public post:
+- Way | Opportunity
+- email | Goes only to the addresses you type in. Good for long texts and attachments.
+- messenger group | Fast. All members read it at once and can reply.
+- public post on a social network | Reaches a great many people at once.
+
+Risks of email, messenger group and public post:
+- Way | Risk
+- email | One wrong address, and strangers read along. Any email can be forwarded.
+- messenger group | Every member can forward it. Important things get lost among many messages.
+- public post on a social network | Strangers see it too, share it on and can find it for a long time.
 
 ### Practice
 
@@ -73,7 +79,7 @@ Email, messenger group and public post:
 
 - Exercise `urteil-aufgabe` (below)
 
-Explain your judgement to someone next to you. In the end, Ali invites people in the class group.
+Explain your judgement to someone next to you. In the end, Ali invites people in the class chat.
 
 Shortly afterwards, Lea gets four strange messages. Which of them are dangerous?
 
@@ -83,7 +89,7 @@ Shortly afterwards, Lea gets four strange messages. Which of them are dangerous?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ a public post on a social network – Strangers can see a public post too. Then the address would not stay in the class.
-  - ✗ a message in the class group – Only members of class 7b are in the group. That works as long as nobody forwards it.
+  - ✗ a message in the class chat – Only members of class 7b are in the group. That works as long as nobody forwards it.
   - ✗ an email to each child in the class – The email only goes to the addresses Ali types in. That is more work, but exact.
 - Solution: a public post on a social network
 - Explanation: A public post reaches many people, strangers too. That is too many for an address.
@@ -93,7 +99,7 @@ Shortly afterwards, Lea gets four strange messages. Which of them are dangerous?
 
 - Task: Put the ways in order of how many people can see the message: from few to many.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. email to one person, 2. message in the class group, 3. public post on a social network
+- Solution: 1. email to one person, 2. message in the class chat, 3. public post on a social network
 - Explanation: The email reaches only the address typed in, the group its members, and the public post everyone.
 - The app's hint: Who can read along with each way?
 - Link: [../?via=tutor#wer-sieht-es](../?via=tutor#wer-sieht-es)

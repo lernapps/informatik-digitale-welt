@@ -48,23 +48,30 @@ Gefahren im Netz erkennen und weißt, wie du dich verhältst.
 
 **Lea:** Ich hab heute vier komische Nachrichten bekommen. 😕
 
-1. Eine E-Mail von „Kundenservice“, Absender-Domain spielkonto-hilfe.example: „Sehr geehrter Kunde, Ihr Konto
+1. Eine E-Mail von „Kundenservice“ mit einer Absenderadresse, die Lea nicht kennt: „Sehr geehrter Kunde, Ihr Konto
    wird in 24 Stunden gesperrt. Bestätigen Sie jetzt Ihr Passwort über diesen Link.“
 2. Eine SMS: „Glückwunsch, du hast gewonnen! Tippe hier und hol dir deinen Preis.“
 3. Von „Kim, 13“, einem Profil, das Lea nicht kennt: „Du bist echt nett. Schick mir ein Foto von dir?
    Sag's aber niemandem.“
-4. In einer Gruppe machen sich seit Wochen drei Kinder über Ben lustig.
+4. In einer Gruppe, in der auch Lea ist, machen sich seit Wochen drei Kinder über Ben lustig.
 
 - Aufgabe `was-ist-seltsam` (unten)
 
 ### Erkennen und richtig handeln
 
-Vier Gefahren, woran du sie erkennst und was du tust:
-- Gefahr | Woran du sie erkennst | Was du tust
-- Phishing | oft allgemeine Anrede, Zeitdruck oder Drohung, Link zum Eingeben von Daten | nicht klicken, nichts eingeben; im echten Konto selbst nachsehen
-- Abofalle | Gewinn oder Gratis-Angebot, ein Tippen genügt | nicht tippen; mit den Eltern eine Drittanbietersperre einrichten
-- falsches Profil | unbekannt, sehr nett, will Fotos, ein Treffen oder ein Geheimnis | Kontakt abbrechen, blockieren und melden, einer Vertrauensperson erzählen
-- Cybermobbing | jemand wird über längere Zeit beleidigt, bloßgestellt oder ausgeschlossen | nicht zurückschreiben, Bildschirmfotos als Beweis, blockieren und melden, Erwachsenen Bescheid sagen
+Vier Gefahren und woran du sie erkennst:
+- Gefahr | Woran du sie erkennst
+- Phishing | oft allgemeine Anrede, Zeitdruck oder Drohung, Link zum Eingeben von Daten
+- Abofalle | Gewinn oder Gratis-Angebot, ein Tippen genügt
+- falsches Profil | unbekannt, sehr nett, will Fotos, ein Treffen oder ein Geheimnis
+- Cybermobbing | jemand wird über längere Zeit beleidigt, bloßgestellt oder ausgeschlossen
+
+Was du bei jeder Gefahr tust:
+- Gefahr | Was du tust
+- Phishing | nicht klicken, nichts eingeben; im echten Konto selbst nachsehen
+- Abofalle | nicht tippen; mit den Eltern eine Drittanbietersperre einrichten
+- falsches Profil | Kontakt abbrechen, blockieren und melden, einer Vertrauensperson erzählen
+- Cybermobbing | nicht zurückschreiben, Bildschirmfotos als Beweis, blockieren und melden, Erwachsenen Bescheid sagen
 
 - **Phishing**: Eine gefälschte Nachricht oder Seite soll dich dazu bringen, Passwörter oder andere Daten preiszugeben.
 
@@ -104,7 +111,7 @@ Am nächsten Tag geht im Klassenchat eine aufregende Meldung herum. Stimmt sie?
 
 - Aufgabe: Welche Gefahr steckt in welcher Nachricht? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Dein Paket wartet. Gib hier deine Bankdaten ein.“ – Phishing; „Gratis-Klingelton! Nur Handynummer eingeben.“ – Abofalle; Ein fremdes Konto nutzt Fotos von Selin und schreibt der Klasse. – falsches Profil; Seit Wochen posten Kinder gemeine Bilder von Tom. – Cybermobbing
+- Lösung: „Dein Paket wartet. Gib hier deine Bankdaten ein.“ – Phishing; „Gratis-Klingelton! Einfach hier tippen.“ – Abofalle; Ein unbekanntes Konto: „Ich bin 12 wie du. Schick mir Fotos, aber sag's keinem.“ – falsches Profil; Seit Wochen posten Kinder gemeine Bilder von Tom. – Cybermobbing
 - Erklärung: Phishing will Daten, eine Abofalle Geld, ein falsches Profil gibt sich als jemand anderes aus, Cybermobbing verletzt jemanden über längere Zeit.
 - Tipp der App: Frag bei jeder Nachricht: Will sie Daten, Geld, Nähe, oder trifft sie jemanden immer wieder?
 - Link: [../?via=tutor#nachricht-gefahr](../?via=tutor#nachricht-gefahr)

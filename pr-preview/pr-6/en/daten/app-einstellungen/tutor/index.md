@@ -84,7 +84,7 @@ Also protect your account with a
 
 Explain your judgement to someone next to you.
 
-Next, Ben's tablet falls into water, and a class list gets passed around. Both are about protection, but
+Next, Ben's tablet falls into water, and the class phone list gets passed around. Both are about protection, but
 not about the same thing.
 
 ### Exercise ablehnen-geht-nicht

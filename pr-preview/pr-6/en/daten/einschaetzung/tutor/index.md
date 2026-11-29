@@ -50,7 +50,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 ### Chapter “My data belongs to me”
 
 - self-assessment of the chapter
-- “What you need here”
+- “What you need for your data”
 - “Selin's data trail” · Tasks A1, A2
 - “Jona's new quiz app” · Tasks A3, A4
 - “Lost or passed on” · Tasks A5, A6
@@ -59,7 +59,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 ### Chapter “Communicating and judging online”
 
 - self-assessment of the chapter
-- “What you need here”
+- “What you need for going online”
 - “Ali's invitation”
 - “Four messages to Lea”
 - “The chain message”

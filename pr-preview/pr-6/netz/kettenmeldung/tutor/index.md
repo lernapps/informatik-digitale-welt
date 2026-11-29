@@ -47,7 +47,9 @@ Auf der Seite davor hast du gefährliche Nachrichten erkannt. Nach dieser Seite 
 Meldung glaubwürdig ist, und gezielt nach Belegen suchen.
 
 **Tom:** EILMELDUNG!!! Ab Montag sind alle Schulen der Stadt eine Woche zu! Leitet das an alle weiter!!!
-Dazu schickt Tom ein Foto von einem geschlossenen Schultor.
+
+*Dazu schickt Tom ein Foto von einem geschlossenen Schultor. So eine Nachricht, die dich auffordert, sie an
+alle weiterzuleiten, heißt **Kettenmeldung**.*
 
 **Ali:** Echt jetzt? 🎉
 
@@ -61,7 +63,7 @@ Dazu schickt Tom ein Foto von einem geschlossenen Schultor.
 
 **Merke: Prüfliste zum Mitnehmen (nach klicksafe)**
 
-1. **Quelle:** Wer hat das veröffentlicht? Steht ein Name oder ein Impressum dabei?
+1. **Quelle:** Wer hat das veröffentlicht? Steht ein Name oder ein Impressum (die Angabe, wer eine Seite betreibt) dabei?
 2. **Fakten:** Berichten auch verlässliche Stellen darüber, etwa die Schule oder die Stadt?
 3. **Bilder:** Passt das Bild zur Meldung? Es kann alt sein, von einem anderen Ort stammen oder mit
    KI gemacht sein.
@@ -100,7 +102,7 @@ Zum Schluss geht es um das Gerät, auf dem all diese Nachrichten ankommen: Mias 
 
 - Aufgabe: Zu welchem Schritt der Prüfliste gehört jede Frage? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Steht ein Name dabei, wer das geschrieben hat? – Quelle; Schreibt die Schule auf ihrer Webseite dasselbe? – Fakten; Zeigt das Foto wirklich diese Schule? – Bilder; Ist die Meldung von heute oder von vor drei Jahren? – Aktualität
+- Lösung: Steht ein Name dabei, wer das geschrieben hat? – Quelle; Schreibt die Schule auf ihrer Webseite dasselbe? – Fakten; Zeigt das Foto wirklich diese Schule? – Bilder; Wann wurde die Meldung geschrieben? – Aktualität
 - Erklärung: Jede Frage prüft etwas anderes. Erst alle vier zusammen zeigen, ob eine Meldung glaubwürdig ist. Wie lang sie ist, sagt nichts.
 - Tipp der App: Frag bei jeder Frage, was sie prüft, wer, was, welches Bild oder wann.
 - Link: [../?via=tutor#frage-pruefschritt](../?via=tutor#frage-pruefschritt)

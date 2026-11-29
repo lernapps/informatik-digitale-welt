@@ -43,7 +43,7 @@ Datenschutz und Datensicherheit unterscheiden: an zwei Fällen der 7b, mit Merks
 
 ### Zwei Pannen in einer Woche
 
-Auf der Seite davor hat Jona Daten mit Einstellungen geschützt. Nach dieser Seite kannst du
+Auf der Seite davor ging es darum, Daten mit Einstellungen zu schützen. Nach dieser Seite kannst du
 Datenschutz und Datensicherheit unterscheiden.
 
 **Ben:** Mein Tablet ist beim Ausflug in den See gefallen. Alle Fotos sind weg. 😭
@@ -88,7 +88,7 @@ Als Nächstes macht Tom beim Schulfest ein lustiges Foto von Lea. Darf Tom es in
 
 ### Aufgabe gleiches-problem
 
-- Aufgabe: Ben und Tom haben dasselbe Problem mit Daten.
+- Aufgabe: Mit Bens Fotos und mit Leas Telefonnummer ist dasselbe passiert.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: Bens Fotos sind weg. Die Telefonliste ist noch da, aber jetzt haben sie Menschen, die sie nicht haben sollten.
@@ -108,7 +108,7 @@ Als Nächstes macht Tom beim Schulfest ein lustiges Foto von Lea. Darf Tom es in
 
 - Aufgabe: Geht es um Datenschutz oder um Datensicherheit? Ordne jeden Fall zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eine Spiele-App verkauft Standorte ohne zu fragen. – Datenschutz: ohne Erlaubnis genutzt; Ein Schadprogramm verändert Dateien auf dem Schulcomputer. – Datensicherheit: Daten verändert; Mia schickt Fotos einer Freundin herum, ohne zu fragen. – Datenschutz: ohne Erlaubnis weitergegeben; Ein Stromausfall löscht eine nicht gespeicherte Datei. – Datensicherheit: Daten verloren
+- Lösung: Eine Spiele-App wertet Standorte aus, ohne zu fragen. – Datenschutz: ohne Erlaubnis genutzt; Ein Schadprogramm verändert Dateien auf dem Schulcomputer. – Datensicherheit: Daten verändert; Mia schickt Fotos einer Freundin herum, ohne zu fragen. – Datenschutz: ohne Erlaubnis weitergegeben; Ein Stromausfall löscht eine nicht gespeicherte Datei. – Datensicherheit: Daten verloren
 - Erklärung: Werden Daten ohne Erlaubnis genutzt oder weitergegeben, geht es um Datenschutz. Gehen Daten verloren oder werden verändert, geht es um Datensicherheit.
 - Tipp der App: Frag bei jedem Fall: Sind die Daten weg oder kaputt? Oder hat sie jemand ohne Erlaubnis bekommen?
 - Link: [../?via=tutor#fall-zuordnen](../?via=tutor#fall-zuordnen)

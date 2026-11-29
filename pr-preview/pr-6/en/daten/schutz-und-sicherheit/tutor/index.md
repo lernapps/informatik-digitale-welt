@@ -43,7 +43,7 @@ Telling data protection and data security apart: with two cases of class 7b and 
 
 ### Two mishaps in one week
 
-On the page before, Jona protected data with settings. After this page you can tell data protection
+The page before was about protecting data with settings. After this page you can tell data protection
 and data security apart.
 
 **Ben:** My tablet fell into the lake on the trip. All the photos are gone. 😭
@@ -87,7 +87,7 @@ Next, Tom takes a funny photo of Lea at the school fair. May Tom post it in the 
 
 ### Exercise gleiches-problem
 
-- Task: Ben and Tom have the same problem with data.
+- Task: The same thing has happened to Ben's photos and to Lea's phone number.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
 - Explanation: Ben's photos are gone. The phone list still exists, but now people have it who should not have it.
@@ -107,7 +107,7 @@ Next, Tom takes a funny photo of Lea at the school fair. May Tom post it in the 
 
 - Task: Is it about data protection or data security? Match each case.
 - Answer format: match each item on the left with one on the right
-- Solution: A game app sells locations without asking. – data protection: used without permission; Malware changes files on the school computer. – data security: data changed; Mia sends photos of a friend around without asking. – data protection: passed on without permission; A power cut wipes a file that was not saved. – data security: data lost
+- Solution: A game app analyses locations without asking. – data protection: used without permission; Malware changes files on the school computer. – data security: data changed; Mia sends photos of a friend around without asking. – data protection: passed on without permission; A power cut wipes a file that was not saved. – data security: data lost
 - Explanation: When data is used or passed on without permission, it is about data protection. When data is lost or changed, it is about data security.
 - The app's hint: For each case ask: is the data gone or damaged? Or did someone get it without permission?
 - Link: [../?via=tutor#fall-zuordnen](../?via=tutor#fall-zuordnen)
