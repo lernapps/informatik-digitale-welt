@@ -10,8 +10,8 @@
   },
   "devDependencies": {
     "@duckdb/duckdb-wasm": "1.32.0",
-    "@lernapps/app-templates": "^0.37.0",
-    "@lernapps/tooling": "^0.21.2",
+    "@lernapps/app-templates": "^0.38.0",
+    "@lernapps/tooling": "^0.22.0",
     "typescript": "6.0.3",
     "vite-plus": "1.4.0",
     "vue-tsc": "3.3.11"
